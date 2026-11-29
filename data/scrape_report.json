@@ -1,31 +1,31 @@
 {
- "run_at": "2026-11-28T21:17:01+00:00",
+ "run_at": "2026-11-29T11:17:01+00:00",
  "sources": {
   "freestufftimes": {
    "listing_pages": 4,
    "detail_links": 41,
-   "parsed": 6,
-   "skipped_seen": 35,
-   "kept": 5,
+   "parsed": 33,
+   "skipped_seen": 8,
+   "kept": 32,
    "dropped": {},
    "errors": [],
    "samples": [
     {
-     "title": "Gear Diary's 2026 Holiday Gift Guide Giveaway",
-     "entry_url": "https://geardiary.com/2026/11/27/2026-holiday-gift-guide-hub/?ksref=yvdj6ny",
+     "title": "Dirt & Derby Sweepstakes",
+     "entry_url": "https://www.fordderbysweepstakes.com/login",
      "rules_url": null,
-     "ends_guess": "2026-12-24",
-     "ends_text": "Last day to enter: Thu, Dec 24",
-     "frequency_guess": "daily",
+     "ends_guess": "2026-11-29",
+     "ends_text": "Last day to enter: Sun, Nov 29",
+     "frequency_guess": "once",
      "min_age_guess": null,
      "snippet": "Skip to the contests\n Free Stuff\nBirthday Freebies\nClass Action Settlements\n Contests\nOne Entry\nDaily\nInstant Win Games\nWeekly\nOther\nUnlimited\nMonthly\n10 entries\nMy Saved Posts\n Hot Deals\n Money\nHigh Interest Savings\nCredit Card Bonuses\n What I Got\n About\nAbout Free Stuff Times\nContact\nSocial\nFacebook\nInstagram\nTelegram\nPinterest\nFacebook Contests\nFree Stuff RSS Feed\nApps\niPhone\niPad\nAndroid\nEmail\nSubscribe to the Free Stuff Newsletter\n Search for:\n Dark mode\n Menu\n Search for:\nFree Stuff\nBirthday Freebies\nClass Action Settlements\nMoney\nHigh Interest Savings\nCredit Card Bonuses\nContests\nOne Entry\nDaily\nInstant Win Games\nWeekly\nOther\nUnlimited\nMonthly\n10 entries\nMy Saved Posts\nBrowse by prize"
     },
     {
-     "title": "Lunchbox Packs Lunch Is On Us Giveaway",
-     "entry_url": "https://www.lunchboxpacks.com/pages/bfcm-giveaway",
+     "title": "Fandango's Destined For Adventure Sweepstakes",
+     "entry_url": "https://destinedforadventuresweepstakes.entertowinprizes.com/",
      "rules_url": null,
-     "ends_guess": "2026-11-30",
-     "ends_text": "Last day to enter: Mon, Nov 30",
+     "ends_guess": "2026-11-29",
+     "ends_text": "Last day to enter: Sun, Nov 29",
      "frequency_guess": "daily",
      "min_age_guess": null,
      "snippet": "Skip to the contests\n Free Stuff\nBirthday Freebies\nClass Action Settlements\n Contests\nOne Entry\nDaily\nInstant Win Games\nWeekly\nOther\nUnlimited\nMonthly\n10 entries\nMy Saved Posts\n Hot Deals\n Money\nHigh Interest Savings\nCredit Card Bonuses\n What I Got\n About\nAbout Free Stuff Times\nContact\nSocial\nFacebook\nInstagram\nTelegram\nPinterest\nFacebook Contests\nFree Stuff RSS Feed\nApps\niPhone\niPad\nAndroid\nEmail\nSubscribe to the Free Stuff Newsletter\n Search for:\n Dark mode\n Menu\n Search for:\nFree Stuff\nBirthday Freebies\nClass Action Settlements\nMoney\nHigh Interest Savings\nCredit Card Bonuses\nContests\nOne Entry\nDaily\nInstant Win Games\nWeekly\nOther\nUnlimited\nMonthly\n10 entries\nMy Saved Posts\nBrowse by prize"
@@ -65,9 +65,9 @@
   },
   "thefreebieguy": {
    "listing_pages": 2,
-   "detail_links": 281,
+   "detail_links": 276,
    "parsed": 0,
-   "skipped_seen": 281,
+   "skipped_seen": 276,
    "kept": 0,
    "dropped": {},
    "errors": [],
@@ -75,41 +75,41 @@
   },
   "winprizesonline": {
    "listing_pages": 2,
-   "detail_links": 20,
-   "parsed": 8,
+   "detail_links": 21,
+   "parsed": 9,
    "skipped_seen": 12,
-   "kept": 4,
+   "kept": 3,
    "dropped": {},
    "errors": [],
    "samples": [
     {
-     "title": "Winter Wonderland Wardrobe Giveaway",
+     "title": "Choice Lips Kissmas Giveaway",
      "entry_url": null,
      "rules_url": null,
-     "ends_guess": "2026-11-29",
-     "ends_text": "Expires\n 11-29-2026",
+     "ends_guess": "2026-12-04",
+     "ends_text": "Expires\n 12-04-2026",
      "frequency_guess": "daily",
      "min_age_guess": 18,
-     "snippet": "﻿\nSkip to content\n Community\n |\n Tips & Blog\n |\n Power Sweeper\n WinPrizesOnline\n All Sweepstakes\n Ending Soon\n New Entries\n Most Popular\n Instant Win\n Winners Circle\n Tips & Blog\n Community\n ★ Power Sweeper\n Log In\n Join Free →\n Power Sweeper — your personal sweepstakes manager. Track entries, set reminders and win more. \n Upgrade Now → \n ✕\nJoin WinPrizesOnline — Enter More Sweepstakes\n ×\nSign up free and enjoy:\nEntry Tracking\n — know exactly when you can enter again\nDaily Newsletter\n with the latest sweepstakes & picks\nSave Favorites\n to your personal list\nJoin the \nWPO community\n — comment, rate & more\n Already a member? Log In\n Register Free →\n No thanks\n Home\n ›\n Sweepstakes\n ›\n Winter W"
+     "snippet": "﻿\nSkip to content\n Community\n |\n Tips & Blog\n |\n Power Sweeper\n WinPrizesOnline\n All Sweepstakes\n Ending Soon\n New Entries\n Most Popular\n Instant Win\n Winners Circle\n Tips & Blog\n Community\n ★ Power Sweeper\n Log In\n Join Free →\n Power Sweeper — your personal sweepstakes manager. Track entries, set reminders and win more. \n Upgrade Now → \n ✕\nJoin WinPrizesOnline — Enter More Sweepstakes\n ×\nSign up free and enjoy:\nEntry Tracking\n — know exactly when you can enter again\nDaily Newsletter\n with the latest sweepstakes & picks\nSave Favorites\n to your personal list\nJoin the \nWPO community\n — comment, rate & more\n Already a member? Log In\n Register Free →\n No thanks\n Home\n ›\n Sweepstakes\n ›\n Choice L"
     },
     {
-     "title": "FITAID Weekend Giveaway",
+     "title": "Cello Cheese Gather Round Giveaway",
      "entry_url": null,
      "rules_url": null,
-     "ends_guess": "2026-11-30",
-     "ends_text": "Expires\n 11-30-2026",
+     "ends_guess": "2026-12-01",
+     "ends_text": "Expires\n 12-01-2026",
      "frequency_guess": "daily",
      "min_age_guess": 18,
-     "snippet": "﻿\nSkip to content\n Community\n |\n Tips & Blog\n |\n Power Sweeper\n WinPrizesOnline\n All Sweepstakes\n Ending Soon\n New Entries\n Most Popular\n Instant Win\n Winners Circle\n Tips & Blog\n Community\n ★ Power Sweeper\n Log In\n Join Free →\n Power Sweeper — your personal sweepstakes manager. Track entries, set reminders and win more. \n Upgrade Now → \n ✕\nJoin WinPrizesOnline — Enter More Sweepstakes\n ×\nSign up free and enjoy:\nEntry Tracking\n — know exactly when you can enter again\nDaily Newsletter\n with the latest sweepstakes & picks\nSave Favorites\n to your personal list\nJoin the \nWPO community\n — comment, rate & more\n Already a member? Log In\n Register Free →\n No thanks\n Home\n ›\n Sweepstakes\n ›\n FITAID W"
+     "snippet": "﻿\nSkip to content\n Community\n |\n Tips & Blog\n |\n Power Sweeper\n WinPrizesOnline\n All Sweepstakes\n Ending Soon\n New Entries\n Most Popular\n Instant Win\n Winners Circle\n Tips & Blog\n Community\n ★ Power Sweeper\n Log In\n Join Free →\n Power Sweeper — your personal sweepstakes manager. Track entries, set reminders and win more. \n Upgrade Now → \n ✕\nJoin WinPrizesOnline — Enter More Sweepstakes\n ×\nSign up free and enjoy:\nEntry Tracking\n — know exactly when you can enter again\nDaily Newsletter\n with the latest sweepstakes & picks\nSave Favorites\n to your personal list\nJoin the \nWPO community\n — comment, rate & more\n Already a member? Log In\n Register Free →\n No thanks\n Home\n ›\n Sweepstakes\n ›\n Cello Ch"
     }
    ],
    "retry_later": {
-    "no entry link found": 4
+    "no entry link found": 6
    },
    "no_entry_samples": [
     {
-     "source_url": "https://www.winprizesonline.com/Winter-Wonderland-Wardrobe-Giveaway/",
-     "title": "Winter Wonderland Wardrobe Giveaway",
+     "source_url": "https://www.winprizesonline.com/Choice-Lips-Kissmas-Giveaway/",
+     "title": "Choice Lips Kissmas Giveaway",
      "entry_link_hints": [
       {
        "href": "https://www.winprizesonline.com/Go-For-The-Gold-Sweepstakes/",
@@ -129,8 +129,8 @@
      ]
     },
     {
-     "source_url": "https://www.winprizesonline.com/FITAID-Weekend-Giveaway/",
-     "title": "FITAID Weekend Giveaway",
+     "source_url": "https://www.winprizesonline.com/Cello-Cheese-Gather-Round-Giveaway/",
+     "title": "Cello Cheese Gather Round Giveaway",
      "entry_link_hints": [
       {
        "href": "https://www.winprizesonline.com/Go-For-The-Gold-Sweepstakes/",
@@ -152,6 +152,6 @@
    ]
   }
  },
- "total_candidates": 881,
- "details_budget_left": 136
+ "total_candidates": 902,
+ "details_budget_left": 108
 }
