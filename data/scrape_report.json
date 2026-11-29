@@ -1,65 +1,34 @@
 {
- "run_at": "2026-11-29T11:17:01+00:00",
+ "run_at": "2026-11-29T21:17:02+00:00",
  "sources": {
   "freestufftimes": {
    "listing_pages": 4,
    "detail_links": 41,
-   "parsed": 33,
-   "skipped_seen": 8,
-   "kept": 32,
+   "parsed": 4,
+   "skipped_seen": 37,
+   "kept": 4,
    "dropped": {},
    "errors": [],
    "samples": [
     {
-     "title": "Dirt & Derby Sweepstakes",
-     "entry_url": "https://www.fordderbysweepstakes.com/login",
+     "title": "Win the COYZU 20-Head Full-Body Massage Gun",
+     "entry_url": "https://gleam.io/FAR86/-win-the-coyzu-20head-fullbody-massage-gun-",
      "rules_url": null,
-     "ends_guess": "2026-11-29",
-     "ends_text": "Last day to enter: Sun, Nov 29",
+     "ends_guess": "2026-12-29",
+     "ends_text": "Last day to enter: Tue, Dec 29",
      "frequency_guess": "once",
      "min_age_guess": null,
      "snippet": "Skip to the contests\n Free Stuff\nBirthday Freebies\nClass Action Settlements\n Contests\nOne Entry\nDaily\nInstant Win Games\nWeekly\nOther\nUnlimited\nMonthly\n10 entries\nMy Saved Posts\n Hot Deals\n Money\nHigh Interest Savings\nCredit Card Bonuses\n What I Got\n About\nAbout Free Stuff Times\nContact\nSocial\nFacebook\nInstagram\nTelegram\nPinterest\nFacebook Contests\nFree Stuff RSS Feed\nApps\niPhone\niPad\nAndroid\nEmail\nSubscribe to the Free Stuff Newsletter\n Search for:\n Dark mode\n Menu\n Search for:\nFree Stuff\nBirthday Freebies\nClass Action Settlements\nMoney\nHigh Interest Savings\nCredit Card Bonuses\nContests\nOne Entry\nDaily\nInstant Win Games\nWeekly\nOther\nUnlimited\nMonthly\n10 entries\nMy Saved Posts\nBrowse by prize"
     },
     {
-     "title": "Fandango's Destined For Adventure Sweepstakes",
-     "entry_url": "https://destinedforadventuresweepstakes.entertowinprizes.com/",
-     "rules_url": null,
-     "ends_guess": "2026-11-29",
-     "ends_text": "Last day to enter: Sun, Nov 29",
-     "frequency_guess": "daily",
+     "title": "Cb2 $1,000 Text To Join Sweepstakes",
+     "entry_url": "https://www.cb2.com/cb2-text-to-join-sweeps-rules",
+     "rules_url": "https://www.cb2.com/cb2-text-to-join-sweeps-rules",
+     "ends_guess": "2027-01-05",
+     "ends_text": "Last day to enter: Tue, Jan 5, 2027",
+     "frequency_guess": "once",
      "min_age_guess": null,
      "snippet": "Skip to the contests\n Free Stuff\nBirthday Freebies\nClass Action Settlements\n Contests\nOne Entry\nDaily\nInstant Win Games\nWeekly\nOther\nUnlimited\nMonthly\n10 entries\nMy Saved Posts\n Hot Deals\n Money\nHigh Interest Savings\nCredit Card Bonuses\n What I Got\n About\nAbout Free Stuff Times\nContact\nSocial\nFacebook\nInstagram\nTelegram\nPinterest\nFacebook Contests\nFree Stuff RSS Feed\nApps\niPhone\niPad\nAndroid\nEmail\nSubscribe to the Free Stuff Newsletter\n Search for:\n Dark mode\n Menu\n Search for:\nFree Stuff\nBirthday Freebies\nClass Action Settlements\nMoney\nHigh Interest Savings\nCredit Card Bonuses\nContests\nOne Entry\nDaily\nInstant Win Games\nWeekly\nOther\nUnlimited\nMonthly\n10 entries\nMy Saved Posts\nBrowse by prize"
-    }
-   ],
-   "retry_later": {
-    "no entry link found": 1
-   },
-   "no_entry_samples": [
-    {
-     "source_url": "https://www.freestufftimes.com/contests/28/old-trapper-football-championship-giveaway/",
-     "title": "Old Trapper Football Championship Giveaway",
-     "entry_link_hints": [
-      {
-       "href": "https://www.freestufftimes.com/contests/category/one-entry/",
-       "text": "One Entry",
-       "onsite": true
-      },
-      {
-       "href": "https://apps.apple.com/us/app/free-stuff-times-freebies/id347844436",
-       "text": "iPhone",
-       "onsite": false
-      },
-      {
-       "href": "https://play.google.com/store/apps/details?id=com.mobileapps.freestufftimes",
-       "text": "Android",
-       "onsite": false
-      },
-      {
-       "href": "https://www.freestufftimes.com/site-map",
-       "text": "Site Map",
-       "onsite": true
-      }
-     ]
     }
    ]
   },
@@ -76,45 +45,50 @@
   "winprizesonline": {
    "listing_pages": 2,
    "detail_links": 21,
-   "parsed": 9,
-   "skipped_seen": 12,
+   "parsed": 5,
+   "skipped_seen": 16,
    "kept": 3,
    "dropped": {},
    "errors": [],
    "samples": [
     {
-     "title": "Choice Lips Kissmas Giveaway",
+     "title": "Soonhari Holiday Sweepstakes",
      "entry_url": null,
+     "rules_url": null,
+     "ends_guess": "2026-12-18",
+     "ends_text": "Expires\n 12-18-2026",
+     "frequency_guess": "daily",
+     "min_age_guess": 21,
+     "snippet": "﻿\nSkip to content\n Community\n |\n Tips & Blog\n |\n Power Sweeper\n WinPrizesOnline\n All Sweepstakes\n Ending Soon\n New Entries\n Most Popular\n Instant Win\n Winners Circle\n Tips & Blog\n Community\n ★ Power Sweeper\n Log In\n Join Free →\n Power Sweeper — your personal sweepstakes manager. Track entries, set reminders and win more. \n Upgrade Now → \n ✕\nJoin WinPrizesOnline — Enter More Sweepstakes\n ×\nSign up free and enjoy:\nEntry Tracking\n — know exactly when you can enter again\nDaily Newsletter\n with the latest sweepstakes & picks\nSave Favorites\n to your personal list\nJoin the \nWPO community\n — comment, rate & more\n Already a member? Log In\n Register Free →\n No thanks\n Home\n ›\n Sweepstakes\n ›\n Soonhari"
+    },
+    {
+     "title": "ASUS Extreme PC Makeover Sweepstakes",
+     "entry_url": "https://gleam.io/t2wMp/asus-extreme-pc-makeover-agent-computer-edition",
      "rules_url": null,
      "ends_guess": "2026-12-04",
      "ends_text": "Expires\n 12-04-2026",
      "frequency_guess": "daily",
      "min_age_guess": 18,
-     "snippet": "﻿\nSkip to content\n Community\n |\n Tips & Blog\n |\n Power Sweeper\n WinPrizesOnline\n All Sweepstakes\n Ending Soon\n New Entries\n Most Popular\n Instant Win\n Winners Circle\n Tips & Blog\n Community\n ★ Power Sweeper\n Log In\n Join Free →\n Power Sweeper — your personal sweepstakes manager. Track entries, set reminders and win more. \n Upgrade Now → \n ✕\nJoin WinPrizesOnline — Enter More Sweepstakes\n ×\nSign up free and enjoy:\nEntry Tracking\n — know exactly when you can enter again\nDaily Newsletter\n with the latest sweepstakes & picks\nSave Favorites\n to your personal list\nJoin the \nWPO community\n — comment, rate & more\n Already a member? Log In\n Register Free →\n No thanks\n Home\n ›\n Sweepstakes\n ›\n Choice L"
-    },
-    {
-     "title": "Cello Cheese Gather Round Giveaway",
-     "entry_url": null,
-     "rules_url": null,
-     "ends_guess": "2026-12-01",
-     "ends_text": "Expires\n 12-01-2026",
-     "frequency_guess": "daily",
-     "min_age_guess": 18,
-     "snippet": "﻿\nSkip to content\n Community\n |\n Tips & Blog\n |\n Power Sweeper\n WinPrizesOnline\n All Sweepstakes\n Ending Soon\n New Entries\n Most Popular\n Instant Win\n Winners Circle\n Tips & Blog\n Community\n ★ Power Sweeper\n Log In\n Join Free →\n Power Sweeper — your personal sweepstakes manager. Track entries, set reminders and win more. \n Upgrade Now → \n ✕\nJoin WinPrizesOnline — Enter More Sweepstakes\n ×\nSign up free and enjoy:\nEntry Tracking\n — know exactly when you can enter again\nDaily Newsletter\n with the latest sweepstakes & picks\nSave Favorites\n to your personal list\nJoin the \nWPO community\n — comment, rate & more\n Already a member? Log In\n Register Free →\n No thanks\n Home\n ›\n Sweepstakes\n ›\n Cello Ch"
+     "snippet": "﻿\nSkip to content\n Community\n |\n Tips & Blog\n |\n Power Sweeper\n WinPrizesOnline\n All Sweepstakes\n Ending Soon\n New Entries\n Most Popular\n Instant Win\n Winners Circle\n Tips & Blog\n Community\n ★ Power Sweeper\n Log In\n Join Free →\n Power Sweeper — your personal sweepstakes manager. Track entries, set reminders and win more. \n Upgrade Now → \n ✕\nJoin WinPrizesOnline — Enter More Sweepstakes\n ×\nSign up free and enjoy:\nEntry Tracking\n — know exactly when you can enter again\nDaily Newsletter\n with the latest sweepstakes & picks\nSave Favorites\n to your personal list\nJoin the \nWPO community\n — comment, rate & more\n Already a member? Log In\n Register Free →\n No thanks\n Home\n ›\n Sweepstakes\n ›\n ASUS Ext"
     }
    ],
    "retry_later": {
-    "no entry link found": 6
+    "no entry link found": 2
    },
    "no_entry_samples": [
     {
-     "source_url": "https://www.winprizesonline.com/Choice-Lips-Kissmas-Giveaway/",
-     "title": "Choice Lips Kissmas Giveaway",
+     "source_url": "https://www.winprizesonline.com/Soonhari-Holiday-Sweepstakes/",
+     "title": "Soonhari Holiday Sweepstakes",
      "entry_link_hints": [
       {
-       "href": "https://www.winprizesonline.com/Go-For-The-Gold-Sweepstakes/",
-       "text": "Go For The Gold Sweepstakes",
-       "onsite": true
+       "href": "https://soonhariusa.com",
+       "text": "Soonhari",
+       "onsite": false
+      },
+      {
+       "href": "https://soonhariusa.com",
+       "text": "soonhariusa.com",
+       "onsite": false
       },
       {
        "href": "https://www.winprizesonline.com/daily/sweepstakes/",
@@ -129,8 +103,8 @@
      ]
     },
     {
-     "source_url": "https://www.winprizesonline.com/Cello-Cheese-Gather-Round-Giveaway/",
-     "title": "Cello Cheese Gather Round Giveaway",
+     "source_url": "https://www.winprizesonline.com/ExtraMile-Black-Friday-Sweepstakes/",
+     "title": "ExtraMile Black Friday Sweepstakes",
      "entry_link_hints": [
       {
        "href": "https://www.winprizesonline.com/Go-For-The-Gold-Sweepstakes/",
@@ -152,6 +126,6 @@
    ]
   }
  },
- "total_candidates": 902,
- "details_budget_left": 108
+ "total_candidates": 908,
+ "details_budget_left": 141
 }

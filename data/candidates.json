@@ -1,6 +1,6 @@
 {
- "updated": "2026-11-29T11:17:01+00:00",
- "count": 902,
+ "updated": "2026-11-29T21:17:02+00:00",
+ "count": 908,
  "candidates": {
   "https://fordderbysweepstakes.com/login": {
    "title": "Dirt & Derby Sweepstakes",
@@ -917,6 +917,169 @@
    "first_seen": "2026-11-29",
    "last_seen": "2026-11-29"
   },
+  "https://gleam.io/FAR86/-win-the-coyzu-20head-fullbody-massage-gun-": {
+   "title": "Win the COYZU 20-Head Full-Body Massage Gun",
+   "source_url": "https://www.freestufftimes.com/contests/29/win-the-coyzu-20-head-full-body-massage-gun/",
+   "entry_url": "https://gleam.io/FAR86/-win-the-coyzu-20head-fullbody-massage-gun-",
+   "rules_url": null,
+   "ends_guess": "2026-12-29",
+   "ends_text": "Last day to enter: Tue, Dec 29",
+   "ends_how": "inferred",
+   "frequency_guess": "once",
+   "min_age_guess": null,
+   "value_guess": 3000,
+   "category_guess": "gift_card",
+   "flags": {
+    "us_mentioned": false,
+    "foreign_only": false,
+    "nj_excluded": false,
+    "purchase_required": false,
+    "local_only": false,
+    "social_entry": false
+   },
+   "review_flags": [
+    "end_date_inferred",
+    "excluded_prize_hint"
+   ],
+   "key": "https://gleam.io/FAR86/-win-the-coyzu-20head-fullbody-massage-gun-",
+   "source": "freestufftimes",
+   "first_seen": "2026-11-29",
+   "last_seen": "2026-11-29"
+  },
+  "https://cb2.com/cb2-text-to-join-sweeps-rules": {
+   "title": "Cb2 $1,000 Text To Join Sweepstakes",
+   "source_url": "https://www.freestufftimes.com/contests/29/cb2-1000-text-to-join-sweepstakes/",
+   "entry_url": "https://www.cb2.com/cb2-text-to-join-sweeps-rules",
+   "rules_url": "https://www.cb2.com/cb2-text-to-join-sweeps-rules",
+   "ends_guess": "2027-01-05",
+   "ends_text": "Last day to enter: Tue, Jan 5, 2027",
+   "ends_how": "explicit",
+   "frequency_guess": "once",
+   "min_age_guess": null,
+   "value_guess": 3000,
+   "category_guess": "gift_card",
+   "flags": {
+    "us_mentioned": true,
+    "foreign_only": false,
+    "nj_excluded": false,
+    "purchase_required": false,
+    "local_only": false,
+    "social_entry": false
+   },
+   "review_flags": [],
+   "key": "https://cb2.com/cb2-text-to-join-sweeps-rules",
+   "source": "freestufftimes",
+   "first_seen": "2026-11-29",
+   "last_seen": "2026-11-29"
+  },
+  "https://floridapanthers.formstack.com/forms/yuengling_flyaway_sweepstakes": {
+   "title": "Florida Panthers Yuengling Flyaway Sweepstakes",
+   "source_url": "https://www.freestufftimes.com/contests/29/florida-panthers-yuengling-flyaway-sweepstakes/",
+   "entry_url": "https://floridapanthers.formstack.com/forms/yuengling_flyaway_sweepstakes",
+   "rules_url": null,
+   "ends_guess": "2026-12-31",
+   "ends_text": "Last day to enter: Thu, Dec 31",
+   "ends_how": "inferred",
+   "frequency_guess": "once",
+   "min_age_guess": null,
+   "value_guess": 3000,
+   "category_guess": "gift_card",
+   "flags": {
+    "us_mentioned": false,
+    "foreign_only": false,
+    "nj_excluded": false,
+    "purchase_required": false,
+    "local_only": false,
+    "social_entry": false
+   },
+   "review_flags": [
+    "end_date_inferred"
+   ],
+   "key": "https://floridapanthers.formstack.com/forms/yuengling_flyaway_sweepstakes",
+   "source": "freestufftimes",
+   "first_seen": "2026-11-29",
+   "last_seen": "2026-11-29"
+  },
+  "https://lcbaguides.com/sweepstakes": {
+   "title": "GUIDED Louisiana Fishing Sweepstakes",
+   "source_url": "https://www.freestufftimes.com/contests/29/guided-louisiana-fishing-sweepstakes/",
+   "entry_url": "https://www.lcbaguides.com/sweepstakes",
+   "rules_url": null,
+   "ends_guess": "2026-12-31",
+   "ends_text": "Last day to enter: Thu, Dec 31",
+   "ends_how": "inferred",
+   "frequency_guess": "once",
+   "min_age_guess": null,
+   "value_guess": 4000,
+   "category_guess": "gift_card",
+   "flags": {
+    "us_mentioned": false,
+    "foreign_only": false,
+    "nj_excluded": false,
+    "purchase_required": false,
+    "local_only": false,
+    "social_entry": false
+   },
+   "review_flags": [
+    "end_date_inferred"
+   ],
+   "key": "https://lcbaguides.com/sweepstakes",
+   "source": "freestufftimes",
+   "first_seen": "2026-11-29",
+   "last_seen": "2026-11-29"
+  },
+  "https://gleam.io/t2wMp/asus-extreme-pc-makeover-agent-computer-edition": {
+   "title": "ASUS Extreme PC Makeover Sweepstakes",
+   "source_url": "https://www.winprizesonline.com/ASUS-Extreme-PC-Makeover-Sweepstakes/",
+   "entry_url": "https://gleam.io/t2wMp/asus-extreme-pc-makeover-agent-computer-edition",
+   "rules_url": null,
+   "ends_guess": "2026-12-04",
+   "ends_text": "Expires\n 12-04-2026",
+   "ends_how": "explicit",
+   "frequency_guess": "daily",
+   "min_age_guess": 18,
+   "value_guess": 62075,
+   "category_guess": "trip",
+   "flags": {
+    "us_mentioned": false,
+    "foreign_only": false,
+    "nj_excluded": false,
+    "purchase_required": false,
+    "local_only": false,
+    "social_entry": false
+   },
+   "review_flags": [],
+   "key": "https://gleam.io/t2wMp/asus-extreme-pc-makeover-agent-computer-edition",
+   "source": "winprizesonline",
+   "first_seen": "2026-11-29",
+   "last_seen": "2026-11-29"
+  },
+  "https://untns.share.hsforms.com/": {
+   "title": "Janome Holiday Sweepstakes",
+   "source_url": "https://www.winprizesonline.com/Janome-Holiday-Sweepstakes/",
+   "entry_url": "https://untns.share.hsforms.com",
+   "rules_url": null,
+   "ends_guess": "2026-12-13",
+   "ends_text": "Expires\n 12-13-2026",
+   "ends_how": "explicit",
+   "frequency_guess": "daily",
+   "min_age_guess": 21,
+   "value_guess": 62075,
+   "category_guess": "trip",
+   "flags": {
+    "us_mentioned": false,
+    "foreign_only": false,
+    "nj_excluded": false,
+    "purchase_required": false,
+    "local_only": false,
+    "social_entry": false
+   },
+   "review_flags": [],
+   "key": "https://untns.share.hsforms.com/",
+   "source": "winprizesonline",
+   "first_seen": "2026-11-29",
+   "last_seen": "2026-11-29"
+  },
   "https://app.viralsweep.com/sweeps/full/e9a898-238156?framed=1": {
    "title": "Seven Devils Canyon Ghost Rifle Giveaway",
    "source_url": "https://www.freestufftimes.com/contests/11/seven-devils-canyon-ghost-rifle-giveaway/",
@@ -1169,15 +1332,15 @@
   },
   "https://rejuvenation.com/pages/holiday-home-sweepstakes-2026": {
    "title": "Rejuvenation Holiday Home Sweepstakes",
-   "source_url": "https://www.freestufftimes.com/contests/28/rejuvenation-holiday-home-sweepstakes-2/",
+   "source_url": "https://www.winprizesonline.com/Rejuvenation-Holiday-Home-Sweepstakes/",
    "entry_url": "https://www.rejuvenation.com/pages/holiday-home-sweepstakes-2026/",
    "rules_url": null,
    "ends_guess": "2026-12-25",
-   "ends_text": "Last day to enter: Fri, Dec 25",
-   "ends_how": "inferred",
-   "frequency_guess": "once",
-   "min_age_guess": null,
-   "value_guess": 3000,
+   "ends_text": "Expires\n 12-25-2026",
+   "ends_how": "explicit",
+   "frequency_guess": "daily",
+   "min_age_guess": 18,
+   "value_guess": 62075,
    "category_guess": "gift_card",
    "flags": {
     "us_mentioned": false,
@@ -1187,13 +1350,11 @@
     "local_only": false,
     "social_entry": false
    },
-   "review_flags": [
-    "end_date_inferred"
-   ],
+   "review_flags": [],
    "key": "https://rejuvenation.com/pages/holiday-home-sweepstakes-2026",
-   "source": "freestufftimes",
+   "source": "winprizesonline",
    "first_seen": "2026-11-28",
-   "last_seen": "2026-11-28"
+   "last_seen": "2026-11-29"
   },
   "https://app.viralsweep.com/sweeps/full/c834b9-241764?framed=1": {
    "title": "Oliso Holiday Giveaway",
