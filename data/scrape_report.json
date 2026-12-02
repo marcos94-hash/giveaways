@@ -1,34 +1,34 @@
 {
- "run_at": "2026-12-01T21:17:01+00:00",
+ "run_at": "2026-12-02T11:17:02+00:00",
  "sources": {
   "freestufftimes": {
    "listing_pages": 4,
-   "detail_links": 41,
-   "parsed": 22,
-   "skipped_seen": 19,
-   "kept": 19,
+   "detail_links": 38,
+   "parsed": 36,
+   "skipped_seen": 2,
+   "kept": 34,
    "dropped": {
-    "social-media-only entry": 3
+    "social-media-only entry": 2
    },
    "errors": [],
    "samples": [
     {
-     "title": "Win a $350 Crutchfield Gift Card",
-     "entry_url": "https://www.crutchfield.com/S-OHwD3o2vxof/promo/sweeps.aspx#f2763308",
+     "title": "Kraft Parmesan Cheese Parmsgiving Sweepstakes",
+     "entry_url": "https://kraftnaturalcheese.com/parmsgiving/",
      "rules_url": null,
-     "ends_guess": "2026-12-31",
-     "ends_text": "Last day to enter: Thu, Dec 31",
+     "ends_guess": "2026-12-02",
+     "ends_text": "Last day to enter: Wed, Dec 2",
      "frequency_guess": "once",
      "min_age_guess": null,
      "snippet": "Skip to the contests\n Free Stuff\nBirthday Freebies\nClass Action Settlements\n Contests\nOne Entry\nDaily\nInstant Win Games\nWeekly\nOther\nUnlimited\nMonthly\n10 entries\nMy Saved Posts\n Hot Deals\n Money\nHigh Interest Savings\nCredit Card Bonuses\n What I Got\n About\nAbout Free Stuff Times\nContact\nSocial\nFacebook\nInstagram\nTelegram\nPinterest\nFacebook Contests\nFree Stuff RSS Feed\nApps\niPhone\niPad\nAndroid\nEmail\nSubscribe to the Free Stuff Newsletter\n Search for:\n Dark mode\n Menu\n Search for:\nFree Stuff\nBirthday Freebies\nClass Action Settlements\nMoney\nHigh Interest Savings\nCredit Card Bonuses\nContests\nOne Entry\nDaily\nInstant Win Games\nWeekly\nOther\nUnlimited\nMonthly\n10 entries\nMy Saved Posts\nBrowse by prize"
     },
     {
-     "title": "Christmas and Holiday Book Festival Giveaway",
-     "entry_url": "https://kingsumo.com/g/m447gnm/christmas-and-holiday-book-festival-giveaway/vxdk9zv",
+     "title": "Sports Illustrated Resorts Sweepstakes",
+     "entry_url": "https://gameon.sportsillustratedresorts.com/sweepstakes-2026",
      "rules_url": null,
-     "ends_guess": "2026-12-31",
-     "ends_text": "Last day to enter: Thu, Dec 31",
-     "frequency_guess": "once",
+     "ends_guess": "2026-12-02",
+     "ends_text": "Last day to enter: Wed, Dec 2",
+     "frequency_guess": "daily",
      "min_age_guess": null,
      "snippet": "Skip to the contests\n Free Stuff\nBirthday Freebies\nClass Action Settlements\n Contests\nOne Entry\nDaily\nInstant Win Games\nWeekly\nOther\nUnlimited\nMonthly\n10 entries\nMy Saved Posts\n Hot Deals\n Money\nHigh Interest Savings\nCredit Card Bonuses\n What I Got\n About\nAbout Free Stuff Times\nContact\nSocial\nFacebook\nInstagram\nTelegram\nPinterest\nFacebook Contests\nFree Stuff RSS Feed\nApps\niPhone\niPad\nAndroid\nEmail\nSubscribe to the Free Stuff Newsletter\n Search for:\n Dark mode\n Menu\n Search for:\nFree Stuff\nBirthday Freebies\nClass Action Settlements\nMoney\nHigh Interest Savings\nCredit Card Bonuses\nContests\nOne Entry\nDaily\nInstant Win Games\nWeekly\nOther\nUnlimited\nMonthly\n10 entries\nMy Saved Posts\nBrowse by prize"
     }
@@ -36,83 +36,73 @@
   },
   "thefreebieguy": {
    "listing_pages": 2,
-   "detail_links": 253,
-   "parsed": 9,
-   "skipped_seen": 244,
-   "kept": 9,
+   "detail_links": 251,
+   "parsed": 2,
+   "skipped_seen": 249,
+   "kept": 2,
    "dropped": {},
    "errors": [],
    "samples": [
     {
-     "title": "Win a $100, $250 or $500 Prepaid Mastercard in the Grizzly Holiday Instant Win Game!",
-     "entry_url": "https://www.grizzlynicotinepouches.com/secure/promotions/holiday-promo.html",
+     "title": "Win FREE Round-Trip Southwest Airlines Tickets for 2 in the Peet’s Coffee Home for the Holidays Giveaway!",
+     "entry_url": "https://www.peets.com/pages/holiday-giveaway",
      "rules_url": null,
-     "ends_guess": "2026-12-31",
-     "ends_text": "ENDING – \nDecember 31, 2026",
-     "frequency_guess": "daily",
-     "min_age_guess": 21,
+     "ends_guess": "2026-12-14",
+     "ends_text": "ENDING – \nDecember 14, 2026",
+     "frequency_guess": "once",
+     "min_age_guess": 19,
      "snippet": "Home\nContact Us\nJoin Our Facebook Group\nJoin Our Telegram Group\nTFG Instagram\nEmail Newsletter\nSubmit a Deal\nTips\nMake Money from Home\nClass Action Settlements\nBest Cash Back Apps\nGrocery Surplus Stores Near Me (HUGE LIST)\nStudent Discounts\nWalmart Shopping Tips & Tricks\nWhere To Sell Used Stuff\nDeals\nAll Category Deals\nAll Store Deals\nBlack Friday & Cyber Monday Deals\nAdidas Deals\nAmazon Deals\nAmazon Deals\nAmazon Prime Membership Benefits + Free 30-Day Trial\nFree Amazon Prime Student 6-Month Trial\nAmazon Baby Registry\nAmazon Wedding Registry\nAmazon Pet Deals\nAmazon Snack Deals\nBaby Deals\nBack To School Deals\nBeauty & Personal Care Deals\nBest Buy Deals\nClearance Shopping\nCoach Deals\nCrocs De"
     },
     {
-     "title": "Win a $3,000 Trip for 4 to Universal Studios Hollywood from Mobil 1!",
-     "entry_url": "https://loveofdriving.mobil.com/",
-     "rules_url": null,
-     "ends_guess": "2026-12-07",
-     "ends_text": "ENDING – \nDecember 7, 2026",
-     "frequency_guess": "once",
-     "min_age_guess": 21,
+     "title": "Win a Smart TV, Gift Cards & More in the 12 Days of INSP Holiday Sweepstakes!",
+     "entry_url": "https://www.insp.com/sweepstakes/12-days-of-insp-day-1/",
+     "rules_url": "https://www.insp.com/sweepstakes-rules/",
+     "ends_guess": "2026-12-13",
+     "ends_text": "ENDING – \nDecember 13, 2026",
+     "frequency_guess": "daily",
+     "min_age_guess": 18,
      "snippet": "Home\nContact Us\nJoin Our Facebook Group\nJoin Our Telegram Group\nTFG Instagram\nEmail Newsletter\nSubmit a Deal\nTips\nMake Money from Home\nClass Action Settlements\nBest Cash Back Apps\nGrocery Surplus Stores Near Me (HUGE LIST)\nStudent Discounts\nWalmart Shopping Tips & Tricks\nWhere To Sell Used Stuff\nDeals\nAll Category Deals\nAll Store Deals\nBlack Friday & Cyber Monday Deals\nAdidas Deals\nAmazon Deals\nAmazon Deals\nAmazon Prime Membership Benefits + Free 30-Day Trial\nFree Amazon Prime Student 6-Month Trial\nAmazon Baby Registry\nAmazon Wedding Registry\nAmazon Pet Deals\nAmazon Snack Deals\nBaby Deals\nBack To School Deals\nBeauty & Personal Care Deals\nBest Buy Deals\nClearance Shopping\nCoach Deals\nCrocs De"
     }
    ]
   },
   "winprizesonline": {
    "listing_pages": 2,
-   "detail_links": 19,
-   "parsed": 6,
-   "skipped_seen": 13,
-   "kept": 2,
+   "detail_links": 20,
+   "parsed": 9,
+   "skipped_seen": 11,
+   "kept": 6,
    "dropped": {},
    "errors": [],
    "samples": [
     {
-     "title": "Nutella Fill Your Playbook Sweepstakes",
-     "entry_url": null,
+     "title": "Kodiak Canvas Ultimate Basecamp Giveaway",
+     "entry_url": "https://kodiakcanvas.com/pages/2027-ultimate-basecamp-giveaway",
      "rules_url": null,
-     "ends_guess": "2027-03-31",
-     "ends_text": "Expires\n 03-31-2027",
+     "ends_guess": "2027-05-31",
+     "ends_text": "Expires\n 05-31-2027",
      "frequency_guess": "daily",
-     "min_age_guess": 18,
-     "snippet": "﻿\nSkip to content\n Community\n |\n Tips & Blog\n |\n Power Sweeper\n WinPrizesOnline\n All Sweepstakes\n Ending Soon\n New Entries\n Most Popular\n Instant Win\n Winners Circle\n Tips & Blog\n Community\n ★ Power Sweeper\n Log In\n Join Free →\n Power Sweeper — your personal sweepstakes manager. Track entries, set reminders and win more. \n Upgrade Now → \n ✕\nJoin WinPrizesOnline — Enter More Sweepstakes\n ×\nSign up free and enjoy:\nEntry Tracking\n — know exactly when you can enter again\nDaily Newsletter\n with the latest sweepstakes & picks\nSave Favorites\n to your personal list\nJoin the \nWPO community\n — comment, rate & more\n Already a member? Log In\n Register Free →\n No thanks\n Home\n ›\n Sweepstakes\n ›\n Nutella "
+     "min_age_guess": null,
+     "snippet": "﻿\nSkip to content\n Community\n |\n Tips & Blog\n |\n Power Sweeper\n WinPrizesOnline\n All Sweepstakes\n Ending Soon\n New Entries\n Most Popular\n Instant Win\n Winners Circle\n Tips & Blog\n Community\n ★ Power Sweeper\n Log In\n Join Free →\n Power Sweeper — your personal sweepstakes manager. Track entries, set reminders and win more. \n Upgrade Now → \n ✕\nJoin WinPrizesOnline — Enter More Sweepstakes\n ×\nSign up free and enjoy:\nEntry Tracking\n — know exactly when you can enter again\nDaily Newsletter\n with the latest sweepstakes & picks\nSave Favorites\n to your personal list\nJoin the \nWPO community\n — comment, rate & more\n Already a member? Log In\n Register Free →\n No thanks\n Home\n ›\n Sweepstakes\n ›\n Kodiak C"
     },
     {
-     "title": "KOA Holiday Gift Guide Sweepstakes",
-     "entry_url": null,
+     "title": "Whole Latte Love December Giveaway",
+     "entry_url": "https://gleam.io/8bGHO/whole-latte-love-december-giveaway-win-a-eureka-mignon-libra-ap-grinder-bundle",
      "rules_url": null,
-     "ends_guess": "2026-12-30",
-     "ends_text": "Expires\n 12-30-2026",
+     "ends_guess": "2026-12-31",
+     "ends_text": "Expires\n 12-31-2026",
      "frequency_guess": "daily",
      "min_age_guess": 18,
-     "snippet": "﻿\nSkip to content\n Community\n |\n Tips & Blog\n |\n Power Sweeper\n WinPrizesOnline\n All Sweepstakes\n Ending Soon\n New Entries\n Most Popular\n Instant Win\n Winners Circle\n Tips & Blog\n Community\n ★ Power Sweeper\n Log In\n Join Free →\n Power Sweeper — your personal sweepstakes manager. Track entries, set reminders and win more. \n Upgrade Now → \n ✕\nJoin WinPrizesOnline — Enter More Sweepstakes\n ×\nSign up free and enjoy:\nEntry Tracking\n — know exactly when you can enter again\nDaily Newsletter\n with the latest sweepstakes & picks\nSave Favorites\n to your personal list\nJoin the \nWPO community\n — comment, rate & more\n Already a member? Log In\n Register Free →\n No thanks\n Home\n ›\n Sweepstakes\n ›\n KOA Holi"
+     "snippet": "﻿\nSkip to content\n Community\n |\n Tips & Blog\n |\n Power Sweeper\n WinPrizesOnline\n All Sweepstakes\n Ending Soon\n New Entries\n Most Popular\n Instant Win\n Winners Circle\n Tips & Blog\n Community\n ★ Power Sweeper\n Log In\n Join Free →\n Power Sweeper — your personal sweepstakes manager. Track entries, set reminders and win more. \n Upgrade Now → \n ✕\nJoin WinPrizesOnline — Enter More Sweepstakes\n ×\nSign up free and enjoy:\nEntry Tracking\n — know exactly when you can enter again\nDaily Newsletter\n with the latest sweepstakes & picks\nSave Favorites\n to your personal list\nJoin the \nWPO community\n — comment, rate & more\n Already a member? Log In\n Register Free →\n No thanks\n Home\n ›\n Sweepstakes\n ›\n Whole La"
     }
    ],
    "retry_later": {
-    "no entry link found": 4
+    "no entry link found": 3
    },
    "no_entry_samples": [
     {
-     "source_url": "https://www.winprizesonline.com/Nutella-Fill-Your-Playbook-Sweepstakes/",
-     "title": "Nutella Fill Your Playbook Sweepstakes",
+     "source_url": "https://www.winprizesonline.com/Coffee-Bar-Upgrade-Sweepstakes/",
+     "title": "Coffee Bar Upgrade Sweepstakes",
      "entry_link_hints": [
-      {
-       "href": "https://nutella.com",
-       "text": "Nutella",
-       "onsite": false
-      },
-      {
-       "href": "https://nutella.com",
-       "text": "nutella.com",
-       "onsite": false
-      },
       {
        "href": "https://www.winprizesonline.com/daily/sweepstakes/",
        "text": "Daily Entry",
@@ -126,8 +116,8 @@
      ]
     },
     {
-     "source_url": "https://www.winprizesonline.com/KOA-Holiday-Gift-Guide-Sweepstakes/",
-     "title": "KOA Holiday Gift Guide Sweepstakes",
+     "source_url": "https://www.winprizesonline.com/Great-Clips-Holiday-Hair-Care-Sweepstakes/",
+     "title": "Great Clips Holiday Hair Care Sweepstakes",
      "entry_link_hints": [
       {
        "href": "https://www.winprizesonline.com/daily/sweepstakes/",
@@ -144,6 +134,6 @@
    ]
   }
  },
- "total_candidates": 795,
- "details_budget_left": 113
+ "total_candidates": 797,
+ "details_budget_left": 103
 }
