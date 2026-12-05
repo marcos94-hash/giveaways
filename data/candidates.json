@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-05T11:17:01+00:00",
- "count": 893,
+ "updated": "2026-12-05T21:17:01+00:00",
+ "count": 901,
  "candidates": {
   "https://overlandvehiclesystems.com/trailer-giveaway": {
    "title": "OVS Military Trailer Giveaway",
@@ -1017,6 +1017,220 @@
    },
    "review_flags": [],
    "key": "https://capellacheese.com/pages/giveaways",
+   "source": "winprizesonline",
+   "first_seen": "2026-12-05",
+   "last_seen": "2026-12-05"
+  },
+  "https://tunespeak.com/campaign/6aff79327580fe0001bc160d": {
+   "title": "Win a Trip to Bethel Music Worship School",
+   "source_url": "https://www.freestufftimes.com/contests/05/win-a-trip-to-bethel-music-worship-school/",
+   "entry_url": "https://www.tunespeak.com/campaign/6aff79327580fe0001bc160d",
+   "rules_url": null,
+   "ends_guess": "2027-01-01",
+   "ends_text": "Last day to enter: Fri, Jan 1, 2027",
+   "ends_how": "explicit",
+   "frequency_guess": "daily",
+   "min_age_guess": null,
+   "value_guess": 3000,
+   "category_guess": "trip",
+   "flags": {
+    "us_mentioned": false,
+    "foreign_only": false,
+    "nj_excluded": false,
+    "purchase_required": false,
+    "local_only": false,
+    "social_entry": false
+   },
+   "review_flags": [],
+   "key": "https://tunespeak.com/campaign/6aff79327580fe0001bc160d",
+   "source": "freestufftimes",
+   "first_seen": "2026-12-05",
+   "last_seen": "2026-12-05"
+  },
+  "https://tartecosmetics.com/pages/shape-tape-sweeps": {
+   "title": "December Shape Tape A Day Giveaway",
+   "source_url": "https://www.freestufftimes.com/contests/05/december-shape-tape-a-day-giveaway/",
+   "entry_url": "https://tartecosmetics.com/pages/shape-tape-sweeps",
+   "rules_url": null,
+   "ends_guess": "2026-12-31",
+   "ends_text": "Last day to enter: Thu, Dec 31",
+   "ends_how": "inferred",
+   "frequency_guess": "daily",
+   "min_age_guess": null,
+   "value_guess": 4340,
+   "category_guess": "gift_card",
+   "flags": {
+    "us_mentioned": false,
+    "foreign_only": false,
+    "nj_excluded": false,
+    "purchase_required": false,
+    "local_only": false,
+    "social_entry": false
+   },
+   "review_flags": [
+    "end_date_inferred"
+   ],
+   "key": "https://tartecosmetics.com/pages/shape-tape-sweeps",
+   "source": "freestufftimes",
+   "first_seen": "2026-12-05",
+   "last_seen": "2026-12-05"
+  },
+  "https://thewildlandco.com/win-free-land": {
+   "title": "Wild Land Co Christmas Free Land Giveaway",
+   "source_url": "https://www.freestufftimes.com/contests/05/wild-land-co-christmas-free-land-giveaway/",
+   "entry_url": "https://thewildlandco.com/win-free-land/",
+   "rules_url": null,
+   "ends_guess": "2026-12-31",
+   "ends_text": "Last day to enter: Thu, Dec 31",
+   "ends_how": "inferred",
+   "frequency_guess": "once",
+   "min_age_guess": null,
+   "value_guess": 8000,
+   "category_guess": "gift_card",
+   "flags": {
+    "us_mentioned": false,
+    "foreign_only": false,
+    "nj_excluded": false,
+    "purchase_required": false,
+    "local_only": false,
+    "social_entry": false
+   },
+   "review_flags": [
+    "end_date_inferred"
+   ],
+   "key": "https://thewildlandco.com/win-free-land",
+   "source": "freestufftimes",
+   "first_seen": "2026-12-05",
+   "last_seen": "2026-12-05"
+  },
+  "https://discoverpuertorico.com/parranda-mode-on-giveaway": {
+   "title": "Puerto Rico PARRANDA MODE: ON SWEEPSTAKES",
+   "source_url": "https://www.freestufftimes.com/contests/05/puerto-rico-parranda-mode-on-sweepstakes/",
+   "entry_url": "https://www.discoverpuertorico.com/parranda-mode-on-giveaway",
+   "rules_url": null,
+   "ends_guess": "2026-12-17",
+   "ends_text": "Last day to enter: Thu, Dec 17",
+   "ends_how": "inferred",
+   "frequency_guess": "once",
+   "min_age_guess": null,
+   "value_guess": 3000,
+   "category_guess": "gift_card",
+   "flags": {
+    "us_mentioned": true,
+    "foreign_only": false,
+    "nj_excluded": false,
+    "purchase_required": false,
+    "local_only": false,
+    "social_entry": false
+   },
+   "review_flags": [
+    "end_date_inferred"
+   ],
+   "key": "https://discoverpuertorico.com/parranda-mode-on-giveaway",
+   "source": "freestufftimes",
+   "first_seen": "2026-12-05",
+   "last_seen": "2026-12-05"
+  },
+  "https://app.viralsweep.com/sweeps/full/ac5354-238960?framed=1": {
+   "title": "Merry Maker Mingle Giveaway",
+   "source_url": "https://www.winprizesonline.com/Merry-Maker-Mingle-Giveaway/",
+   "entry_url": "https://app.viralsweep.com/sweeps/full/ac5354-238960?framed=1",
+   "rules_url": null,
+   "ends_guess": "2026-12-24",
+   "ends_text": "Expires\n 12-24-2026",
+   "ends_how": "explicit",
+   "frequency_guess": "daily",
+   "min_age_guess": 18,
+   "value_guess": 24100,
+   "category_guess": "other",
+   "flags": {
+    "us_mentioned": false,
+    "foreign_only": false,
+    "nj_excluded": false,
+    "purchase_required": false,
+    "local_only": false,
+    "social_entry": false
+   },
+   "review_flags": [],
+   "key": "https://app.viralsweep.com/sweeps/full/ac5354-238960?framed=1",
+   "source": "winprizesonline",
+   "first_seen": "2026-12-05",
+   "last_seen": "2026-12-05"
+  },
+  "https://androidheadlines.com/holiday-tech-giveaway-2026": {
+   "title": "Android Headlines Holiday Tech Sweepstakes",
+   "source_url": "https://www.winprizesonline.com/Android-Headlines-Holiday-Tech-Sweepstakes/",
+   "entry_url": "https://www.androidheadlines.com/holiday-tech-giveaway-2026",
+   "rules_url": null,
+   "ends_guess": "2027-01-10",
+   "ends_text": "Expires\n 01-10-2027",
+   "ends_how": "explicit",
+   "frequency_guess": "daily",
+   "min_age_guess": 18,
+   "value_guess": 15000,
+   "category_guess": "electronics",
+   "flags": {
+    "us_mentioned": false,
+    "foreign_only": false,
+    "nj_excluded": false,
+    "purchase_required": false,
+    "local_only": false,
+    "social_entry": false
+   },
+   "review_flags": [],
+   "key": "https://androidheadlines.com/holiday-tech-giveaway-2026",
+   "source": "winprizesonline",
+   "first_seen": "2026-12-05",
+   "last_seen": "2026-12-05"
+  },
+  "https://marinfrenchcheese.com/pages/everything-but-the-guests-giveaway": {
+   "title": "Everything But the Guests Sweepstakes",
+   "source_url": "https://www.winprizesonline.com/Everything-But-the-Guests-Sweepstakes/",
+   "entry_url": "https://marinfrenchcheese.com/pages/everything-but-the-guests-giveaway",
+   "rules_url": null,
+   "ends_guess": "2026-12-16",
+   "ends_text": "Expires\n 12-16-2026",
+   "ends_how": "explicit",
+   "frequency_guess": "daily",
+   "min_age_guess": 18,
+   "value_guess": 24100,
+   "category_guess": "other",
+   "flags": {
+    "us_mentioned": false,
+    "foreign_only": false,
+    "nj_excluded": false,
+    "purchase_required": false,
+    "local_only": false,
+    "social_entry": false
+   },
+   "review_flags": [],
+   "key": "https://marinfrenchcheese.com/pages/everything-but-the-guests-giveaway",
+   "source": "winprizesonline",
+   "first_seen": "2026-12-05",
+   "last_seen": "2026-12-05"
+  },
+  "https://imexrc.com/pages/imexrc-giveaways": {
+   "title": "IMEX End of Year Giveaway",
+   "source_url": "https://www.winprizesonline.com/IMEX-End-of-Year-Giveaway/",
+   "entry_url": "https://www.imexrc.com/pages/imexrc-giveaways",
+   "rules_url": null,
+   "ends_guess": "2026-12-31",
+   "ends_text": "Expires\n 12-31-2026",
+   "ends_how": "explicit",
+   "frequency_guess": "daily",
+   "min_age_guess": 18,
+   "value_guess": 15000,
+   "category_guess": "other",
+   "flags": {
+    "us_mentioned": false,
+    "foreign_only": false,
+    "nj_excluded": false,
+    "purchase_required": false,
+    "local_only": false,
+    "social_entry": false
+   },
+   "review_flags": [],
+   "key": "https://imexrc.com/pages/imexrc-giveaways",
    "source": "winprizesonline",
    "first_seen": "2026-12-05",
    "last_seen": "2026-12-05"
@@ -2283,16 +2497,16 @@
   },
   "https://allenbrothers.com/pages/ultimate-tailgate-giveaway-dec-2026": {
    "title": "Allen Brothers Ultimate Tailgate Giveaway",
-   "source_url": "https://www.freestufftimes.com/contests/04/allen-brothers-ultimate-tailgate-giveaway/",
+   "source_url": "https://www.winprizesonline.com/Allen-Brothers-Ultimate-Tailgate-Giveaway/",
    "entry_url": "https://www.allenbrothers.com/pages/ultimate-tailgate-giveaway-dec-2026",
    "rules_url": null,
    "ends_guess": "2026-12-07",
-   "ends_text": "Last day to enter: Mon, Dec 7",
-   "ends_how": "inferred",
-   "frequency_guess": "once",
-   "min_age_guess": null,
-   "value_guess": 3000,
-   "category_guess": "gift_card",
+   "ends_text": "Expires\n 12-07-2026",
+   "ends_how": "explicit",
+   "frequency_guess": "daily",
+   "min_age_guess": 18,
+   "value_guess": 15000,
+   "category_guess": "other",
    "flags": {
     "us_mentioned": false,
     "foreign_only": false,
@@ -2301,13 +2515,11 @@
     "local_only": false,
     "social_entry": false
    },
-   "review_flags": [
-    "end_date_inferred"
-   ],
+   "review_flags": [],
    "key": "https://allenbrothers.com/pages/ultimate-tailgate-giveaway-dec-2026",
-   "source": "freestufftimes",
+   "source": "winprizesonline",
    "first_seen": "2026-12-04",
-   "last_seen": "2026-12-04"
+   "last_seen": "2026-12-05"
   },
   "https://trailsense.enwild.com/giveaway": {
    "title": "Enwild Darn Tough Socks for Life Giveaway",
@@ -9618,17 +9830,17 @@
    "last_seen": "2026-11-25"
   },
   "https://amtrakdowneaster.com/25-year-giveaway": {
-   "title": "Amtrak Downeaster 25th Anniversary Giveaway",
-   "source_url": "https://www.freestufftimes.com/contests/25/amtrak-downeaster-25th-anniversary-giveaway/",
+   "title": "Win a Amtrak Downeaster Adventure for Four!",
+   "source_url": "https://thefreebieguy.com/sweepstakes/win-a-500-gift-card-in-amtrak-downeaster-25th-anniversary-giveaway/",
    "entry_url": "https://amtrakdowneaster.com/25-year-giveaway/",
-   "rules_url": null,
+   "rules_url": "https://amtrakdowneaster.com/giveaway-terms-and-conditions/",
    "ends_guess": "2026-12-15",
-   "ends_text": "Last day to enter: Tue, Dec 15",
-   "ends_how": "inferred",
+   "ends_text": "ENDING – \nDecember 15, 2026",
+   "ends_how": "explicit",
    "frequency_guess": "once",
-   "min_age_guess": null,
-   "value_guess": 3000,
-   "category_guess": "gift_card",
+   "min_age_guess": 18,
+   "value_guess": 500,
+   "category_guess": "cash",
    "flags": {
     "us_mentioned": false,
     "foreign_only": false,
@@ -9637,13 +9849,11 @@
     "local_only": false,
     "social_entry": false
    },
-   "review_flags": [
-    "end_date_inferred"
-   ],
+   "review_flags": [],
    "key": "https://amtrakdowneaster.com/25-year-giveaway",
-   "source": "freestufftimes",
+   "source": "thefreebieguy",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-11-25"
+   "last_seen": "2026-12-05"
   },
   "https://valpak.com/kraken": {
    "title": "Valpak Kraken Sweepstakes",
