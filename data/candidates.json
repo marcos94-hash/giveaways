@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-06T11:17:02+00:00",
- "count": 907,
+ "updated": "2026-12-06T21:17:01+00:00",
+ "count": 920,
  "candidates": {
   "https://nestedwhitetailgear.com/pages/whitetailhuntgiveaway": {
    "title": "Ultimate Buffalo County Whitetail Hunt Giveaway",
@@ -111,17 +111,17 @@
    "last_seen": "2026-12-06"
   },
   "https://dosequis.com/en-us/xx-sweepstakes/holidaygifts2026": {
-   "title": "Dos Equis Holiday Gifts Promotion",
-   "source_url": "https://www.freestufftimes.com/contests/06/dos-equis-holiday-gifts-promotion/",
-   "entry_url": "https://www.dosequis.com/en-us/xx-sweepstakes/holidaygifts2026/?",
+   "title": "Dos Equis Holiday Sweepstakes",
+   "source_url": "https://www.winprizesonline.com/Dos-Equis-Holiday-Sweepstakes/",
+   "entry_url": "https://www.dosequis.com/en-us/xx-sweepstakes/holidaygifts2026/",
    "rules_url": null,
    "ends_guess": "2026-12-31",
-   "ends_text": "Last day to enter: Thu, Dec 31",
-   "ends_how": "inferred",
+   "ends_text": "Expires\n 12-31-2026",
+   "ends_how": "explicit",
    "frequency_guess": "daily",
-   "min_age_guess": null,
-   "value_guess": 6100,
-   "category_guess": "gift_card",
+   "min_age_guess": 21,
+   "value_guess": 50240,
+   "category_guess": "cash",
    "flags": {
     "us_mentioned": false,
     "foreign_only": false,
@@ -130,11 +130,9 @@
     "local_only": false,
     "social_entry": false
    },
-   "review_flags": [
-    "end_date_inferred"
-   ],
+   "review_flags": [],
    "key": "https://dosequis.com/en-us/xx-sweepstakes/holidaygifts2026",
-   "source": "freestufftimes",
+   "source": "winprizesonline",
    "first_seen": "2026-12-06",
    "last_seen": "2026-12-06"
   },
@@ -682,6 +680,358 @@
    },
    "review_flags": [],
    "key": "https://holiday.hollandamerica.com/",
+   "source": "winprizesonline",
+   "first_seen": "2026-12-06",
+   "last_seen": "2026-12-06"
+  },
+  "https://bookthrone.com/terms-of-surrender-giveaway": {
+   "title": "Terms of Surrender  Series Starter Giveaway",
+   "source_url": "https://www.freestufftimes.com/contests/06/terms-of-surrender-series-starter-giveaway/",
+   "entry_url": "https://www.bookthrone.com/terms-of-surrender-giveaway",
+   "rules_url": "https://www.bookthrone.com/terms-of-surrender-giveaway",
+   "ends_guess": "2026-12-16",
+   "ends_text": "Last day to enter: Wed, Dec 16",
+   "ends_how": "inferred",
+   "frequency_guess": "daily",
+   "min_age_guess": null,
+   "value_guess": 3000,
+   "category_guess": "gift_card",
+   "flags": {
+    "us_mentioned": false,
+    "foreign_only": false,
+    "nj_excluded": false,
+    "purchase_required": false,
+    "local_only": false,
+    "social_entry": false
+   },
+   "review_flags": [
+    "end_date_inferred"
+   ],
+   "key": "https://bookthrone.com/terms-of-surrender-giveaway",
+   "source": "freestufftimes",
+   "first_seen": "2026-12-06",
+   "last_seen": "2026-12-06"
+  },
+  "https://bagibike.com/pages/giveaway": {
+   "title": "Bagi Bike E-Bike Giveaway",
+   "source_url": "https://www.freestufftimes.com/contests/06/bagi-bike-e-bike-giveaway/",
+   "entry_url": "https://bagibike.com/pages/giveaway",
+   "rules_url": null,
+   "ends_guess": "2026-12-31",
+   "ends_text": "Last day to enter: Thu, Dec 31",
+   "ends_how": "inferred",
+   "frequency_guess": "once",
+   "min_age_guess": null,
+   "value_guess": 3000,
+   "category_guess": "gift_card",
+   "flags": {
+    "us_mentioned": false,
+    "foreign_only": false,
+    "nj_excluded": false,
+    "purchase_required": false,
+    "local_only": false,
+    "social_entry": false
+   },
+   "review_flags": [
+    "end_date_inferred"
+   ],
+   "key": "https://bagibike.com/pages/giveaway",
+   "source": "freestufftimes",
+   "first_seen": "2026-12-06",
+   "last_seen": "2026-12-06"
+  },
+  "https://goldtonemusicgroup.com/goldtone/giveaway.php": {
+   "title": "Goldtone OB-2JM Giveaway",
+   "source_url": "https://www.freestufftimes.com/contests/06/goldtone-ob-2jm-giveaway/",
+   "entry_url": "https://goldtonemusicgroup.com/goldtone/giveaway.php",
+   "rules_url": null,
+   "ends_guess": "2026-12-15",
+   "ends_text": "Last day to enter: Tue, Dec 15",
+   "ends_how": "inferred",
+   "frequency_guess": "once",
+   "min_age_guess": null,
+   "value_guess": 3000,
+   "category_guess": "gift_card",
+   "flags": {
+    "us_mentioned": false,
+    "foreign_only": false,
+    "nj_excluded": false,
+    "purchase_required": false,
+    "local_only": false,
+    "social_entry": false
+   },
+   "review_flags": [
+    "end_date_inferred"
+   ],
+   "key": "https://goldtonemusicgroup.com/goldtone/giveaway.php",
+   "source": "freestufftimes",
+   "first_seen": "2026-12-06",
+   "last_seen": "2026-12-06"
+  },
+  "https://warrenmiller.com/sweepstakes": {
+   "title": "Warren Miller 2026 North America Tour Sweepstakes",
+   "source_url": "https://www.freestufftimes.com/contests/06/warren-miller-2026-north-america-tour-sweepstakes/",
+   "entry_url": "https://warrenmiller.com/sweepstakes",
+   "rules_url": null,
+   "ends_guess": "2026-12-31",
+   "ends_text": "Last day to enter: Thu, Dec 31",
+   "ends_how": "inferred",
+   "frequency_guess": "once",
+   "min_age_guess": null,
+   "value_guess": 10500,
+   "category_guess": "cash",
+   "flags": {
+    "us_mentioned": false,
+    "foreign_only": false,
+    "nj_excluded": false,
+    "purchase_required": false,
+    "local_only": false,
+    "social_entry": false
+   },
+   "review_flags": [
+    "end_date_inferred"
+   ],
+   "key": "https://warrenmiller.com/sweepstakes",
+   "source": "freestufftimes",
+   "first_seen": "2026-12-06",
+   "last_seen": "2026-12-06"
+  },
+  "https://app.wyng.com/JarritosDGKGiveaway": {
+   "title": "Jarritos DGK Giveaway",
+   "source_url": "https://www.freestufftimes.com/contests/06/jarritos-dgk-giveaway/",
+   "entry_url": "https://app.wyng.com/JarritosDGKGiveaway",
+   "rules_url": null,
+   "ends_guess": "2026-12-14",
+   "ends_text": "Last day to enter: Mon, Dec 14",
+   "ends_how": "inferred",
+   "frequency_guess": "once",
+   "min_age_guess": null,
+   "value_guess": 3000,
+   "category_guess": "gift_card",
+   "flags": {
+    "us_mentioned": false,
+    "foreign_only": false,
+    "nj_excluded": false,
+    "purchase_required": false,
+    "local_only": false,
+    "social_entry": false
+   },
+   "review_flags": [
+    "end_date_inferred"
+   ],
+   "key": "https://app.wyng.com/JarritosDGKGiveaway",
+   "source": "freestufftimes",
+   "first_seen": "2026-12-06",
+   "last_seen": "2026-12-06"
+  },
+  "https://sumocitrus.com/?rpid=22&rpr=620843": {
+   "title": "Sumo Citrus Countdown to the Sweetest Season Giveaway",
+   "source_url": "https://www.freestufftimes.com/contests/06/sumo-citrus-countdown-to-the-sweetest-season-giveaway/",
+   "entry_url": "https://sumocitrus.com?rpid=22&rpr=620843",
+   "rules_url": null,
+   "ends_guess": "2026-12-31",
+   "ends_text": "Last day to enter: Thu, Dec 31",
+   "ends_how": "inferred",
+   "frequency_guess": "once",
+   "min_age_guess": null,
+   "value_guess": 3000,
+   "category_guess": "gift_card",
+   "flags": {
+    "us_mentioned": false,
+    "foreign_only": false,
+    "nj_excluded": false,
+    "purchase_required": false,
+    "local_only": false,
+    "social_entry": false
+   },
+   "review_flags": [
+    "end_date_inferred"
+   ],
+   "key": "https://sumocitrus.com/?rpid=22&rpr=620843",
+   "source": "freestufftimes",
+   "first_seen": "2026-12-06",
+   "last_seen": "2026-12-06"
+  },
+  "https://tomthechef.com/r/pnkuwsoj": {
+   "title": "Tom the Chef Winter Giveaway",
+   "source_url": "https://www.freestufftimes.com/contests/06/tom-the-chef-winter-giveaway/",
+   "entry_url": "https://www.tomthechef.com/r/pnkuwsoj",
+   "rules_url": null,
+   "ends_guess": "2027-01-28",
+   "ends_text": "Last day to enter: Thu, Jan 28, 2027",
+   "ends_how": "explicit",
+   "frequency_guess": "daily",
+   "min_age_guess": null,
+   "value_guess": 3000,
+   "category_guess": "electronics",
+   "flags": {
+    "us_mentioned": true,
+    "foreign_only": false,
+    "nj_excluded": false,
+    "purchase_required": false,
+    "local_only": false,
+    "social_entry": false
+   },
+   "review_flags": [],
+   "key": "https://tomthechef.com/r/pnkuwsoj",
+   "source": "freestufftimes",
+   "first_seen": "2026-12-06",
+   "last_seen": "2026-12-06"
+  },
+  "https://gleam.io/GhMjA/-win-the-gilded-evergreen-mantel-bundle-?gsr=GhMjA-patnoJGLbc": {
+   "title": "Win the Gilded Evergreen Mantel Bundle",
+   "source_url": "https://www.freestufftimes.com/contests/06/win-the-gilded-evergreen-mantel-bundle/",
+   "entry_url": "https://gleam.io/GhMjA/-win-the-gilded-evergreen-mantel-bundle-?gsr=GhMjA-patnoJGLbc",
+   "rules_url": null,
+   "ends_guess": "2027-01-06",
+   "ends_text": "Last day to enter: Wed, Jan 6, 2027",
+   "ends_how": "explicit",
+   "frequency_guess": "once",
+   "min_age_guess": null,
+   "value_guess": 3000,
+   "category_guess": "gift_card",
+   "flags": {
+    "us_mentioned": false,
+    "foreign_only": false,
+    "nj_excluded": false,
+    "purchase_required": false,
+    "local_only": false,
+    "social_entry": false
+   },
+   "review_flags": [],
+   "key": "https://gleam.io/GhMjA/-win-the-gilded-evergreen-mantel-bundle-?gsr=GhMjA-patnoJGLbc",
+   "source": "freestufftimes",
+   "first_seen": "2026-12-06",
+   "last_seen": "2026-12-06"
+  },
+  "https://kwikfill.com/account/giveaway": {
+   "title": "The 2026 Kwik Fill Celebrate the Season Giveaway",
+   "source_url": "https://www.freestufftimes.com/contests/06/the-2026-kwik-fill-celebrate-the-season-giveaway/",
+   "entry_url": "https://www.kwikfill.com/account/giveaway",
+   "rules_url": null,
+   "ends_guess": "2027-01-03",
+   "ends_text": "Last day to enter: Sun, Jan 3, 2027",
+   "ends_how": "explicit",
+   "frequency_guess": "daily",
+   "min_age_guess": null,
+   "value_guess": 500000,
+   "category_guess": "gift_card",
+   "flags": {
+    "us_mentioned": false,
+    "foreign_only": false,
+    "nj_excluded": false,
+    "purchase_required": false,
+    "local_only": false,
+    "social_entry": false
+   },
+   "review_flags": [],
+   "key": "https://kwikfill.com/account/giveaway",
+   "source": "freestufftimes",
+   "first_seen": "2026-12-06",
+   "last_seen": "2026-12-06"
+  },
+  "https://georgethompson.com/pages/golden-ticket": {
+   "title": "George Thompson Diamond Golden Ticket Giveaway",
+   "source_url": "https://www.freestufftimes.com/contests/06/george-thompson-diamond-golden-ticket-giveaway/",
+   "entry_url": "https://www.georgethompson.com/pages/golden-ticket",
+   "rules_url": null,
+   "ends_guess": "2026-12-24",
+   "ends_text": "Last day to enter: Thu, Dec 24",
+   "ends_how": "inferred",
+   "frequency_guess": "daily",
+   "min_age_guess": null,
+   "value_guess": 3000,
+   "category_guess": "gift_card",
+   "flags": {
+    "us_mentioned": false,
+    "foreign_only": false,
+    "nj_excluded": false,
+    "purchase_required": false,
+    "local_only": false,
+    "social_entry": false
+   },
+   "review_flags": [
+    "end_date_inferred"
+   ],
+   "key": "https://georgethompson.com/pages/golden-ticket",
+   "source": "freestufftimes",
+   "first_seen": "2026-12-06",
+   "last_seen": "2026-12-06"
+  },
+  "https://culturecheesemag.com/giveaway/win-a-vermont-cheese-haul-for-the-holidays": {
+   "title": "Vermont Cheese Haul Giveaway",
+   "source_url": "https://www.winprizesonline.com/Vermont-Cheese-Haul-Giveaway/",
+   "entry_url": "https://culturecheesemag.com/giveaway/win-a-vermont-cheese-haul-for-the-holidays/",
+   "rules_url": null,
+   "ends_guess": "2026-12-14",
+   "ends_text": "Expires\n 12-14-2026",
+   "ends_how": "explicit",
+   "frequency_guess": "daily",
+   "min_age_guess": 18,
+   "value_guess": 1721530,
+   "category_guess": "other",
+   "flags": {
+    "us_mentioned": false,
+    "foreign_only": false,
+    "nj_excluded": false,
+    "purchase_required": false,
+    "local_only": false,
+    "social_entry": false
+   },
+   "review_flags": [],
+   "key": "https://culturecheesemag.com/giveaway/win-a-vermont-cheese-haul-for-the-holidays",
+   "source": "winprizesonline",
+   "first_seen": "2026-12-06",
+   "last_seen": "2026-12-06"
+  },
+  "https://troxusmobility.com/pages/giveaway": {
+   "title": "Troxus Ride iQ e-bike Sweepstakes",
+   "source_url": "https://www.winprizesonline.com/Troxus-Ride-iQ-e-bike-Sweepstakes/",
+   "entry_url": "https://www.troxusmobility.com/pages/giveaway",
+   "rules_url": null,
+   "ends_guess": "2026-12-29",
+   "ends_text": "Expires\n 12-29-2026",
+   "ends_how": "explicit",
+   "frequency_guess": "daily",
+   "min_age_guess": 18,
+   "value_guess": 1721530,
+   "category_guess": "other",
+   "flags": {
+    "us_mentioned": false,
+    "foreign_only": false,
+    "nj_excluded": false,
+    "purchase_required": false,
+    "local_only": false,
+    "social_entry": false
+   },
+   "review_flags": [],
+   "key": "https://troxusmobility.com/pages/giveaway",
+   "source": "winprizesonline",
+   "first_seen": "2026-12-06",
+   "last_seen": "2026-12-06"
+  },
+  "https://sweepwidget.com/c/103189-wtpamy2v": {
+   "title": "Sweat Labs Christmas Giveaway",
+   "source_url": "https://www.winprizesonline.com/Sweat-Labs-Christmas-Giveaway/",
+   "entry_url": "https://sweepwidget.com/c/103189-wtpamy2v",
+   "rules_url": null,
+   "ends_guess": "2026-12-25",
+   "ends_text": "Expires\n 12-25-2026",
+   "ends_how": "explicit",
+   "frequency_guess": "daily",
+   "min_age_guess": 18,
+   "value_guess": 1721530,
+   "category_guess": "other",
+   "flags": {
+    "us_mentioned": false,
+    "foreign_only": false,
+    "nj_excluded": false,
+    "purchase_required": false,
+    "local_only": false,
+    "social_entry": false
+   },
+   "review_flags": [],
+   "key": "https://sweepwidget.com/c/103189-wtpamy2v",
    "source": "winprizesonline",
    "first_seen": "2026-12-06",
    "last_seen": "2026-12-06"

@@ -1,32 +1,34 @@
 {
- "run_at": "2026-12-06T11:17:02+00:00",
+ "run_at": "2026-12-06T21:17:01+00:00",
  "sources": {
   "freestufftimes": {
    "listing_pages": 4,
    "detail_links": 41,
-   "parsed": 24,
-   "skipped_seen": 17,
-   "kept": 24,
-   "dropped": {},
+   "parsed": 11,
+   "skipped_seen": 30,
+   "kept": 10,
+   "dropped": {
+    "social-media-only entry": 1
+   },
    "errors": [],
    "samples": [
     {
-     "title": "Ryan Seacrest’s Italy’s Treasures Sweepstakes",
-     "entry_url": "https://onairwithryan.iheart.com/promotions/ryan-seacrests-italys-treasures-sweepstakes-1932412/",
-     "rules_url": null,
-     "ends_guess": null,
-     "ends_text": null,
+     "title": "Terms of Surrender  Series Starter Giveaway",
+     "entry_url": "https://www.bookthrone.com/terms-of-surrender-giveaway",
+     "rules_url": "https://www.bookthrone.com/terms-of-surrender-giveaway",
+     "ends_guess": "2026-12-16",
+     "ends_text": "Last day to enter: Wed, Dec 16",
      "frequency_guess": "daily",
      "min_age_guess": null,
      "snippet": "Skip to the contests\n Free Stuff\nBirthday Freebies\nClass Action Settlements\n Contests\nOne Entry\nDaily\nInstant Win Games\nWeekly\nOther\nUnlimited\nMonthly\n10 entries\nMy Saved Posts\n Hot Deals\n Money\nHigh Interest Savings\nCredit Card Bonuses\n What I Got\n About\nAbout Free Stuff Times\nContact\nSocial\nFacebook\nInstagram\nTelegram\nPinterest\nFacebook Contests\nFree Stuff RSS Feed\nApps\niPhone\niPad\nAndroid\nEmail\nSubscribe to the Free Stuff Newsletter\n Search for:\n Dark mode\n Menu\n Search for:\nFree Stuff\nBirthday Freebies\nClass Action Settlements\nMoney\nHigh Interest Savings\nCredit Card Bonuses\nContests\nOne Entry\nDaily\nInstant Win Games\nWeekly\nOther\nUnlimited\nMonthly\n10 entries\nMy Saved Posts\nBrowse by prize"
     },
     {
-     "title": "Ultimate Buffalo County Whitetail Hunt Giveaway",
-     "entry_url": "https://nestedwhitetailgear.com/pages/whitetailhuntgiveaway",
+     "title": "Bagi Bike E-Bike Giveaway",
+     "entry_url": "https://bagibike.com/pages/giveaway",
      "rules_url": null,
-     "ends_guess": null,
-     "ends_text": null,
-     "frequency_guess": "daily",
+     "ends_guess": "2026-12-31",
+     "ends_text": "Last day to enter: Thu, Dec 31",
+     "frequency_guess": "once",
      "min_age_guess": null,
      "snippet": "Skip to the contests\n Free Stuff\nBirthday Freebies\nClass Action Settlements\n Contests\nOne Entry\nDaily\nInstant Win Games\nWeekly\nOther\nUnlimited\nMonthly\n10 entries\nMy Saved Posts\n Hot Deals\n Money\nHigh Interest Savings\nCredit Card Bonuses\n What I Got\n About\nAbout Free Stuff Times\nContact\nSocial\nFacebook\nInstagram\nTelegram\nPinterest\nFacebook Contests\nFree Stuff RSS Feed\nApps\niPhone\niPad\nAndroid\nEmail\nSubscribe to the Free Stuff Newsletter\n Search for:\n Dark mode\n Menu\n Search for:\nFree Stuff\nBirthday Freebies\nClass Action Settlements\nMoney\nHigh Interest Savings\nCredit Card Bonuses\nContests\nOne Entry\nDaily\nInstant Win Games\nWeekly\nOther\nUnlimited\nMonthly\n10 entries\nMy Saved Posts\nBrowse by prize"
     }
@@ -45,51 +47,41 @@
   "winprizesonline": {
    "listing_pages": 2,
    "detail_links": 21,
-   "parsed": 10,
-   "skipped_seen": 11,
+   "parsed": 9,
+   "skipped_seen": 12,
    "kept": 4,
    "dropped": {},
    "errors": [],
    "samples": [
     {
-     "title": "Robby Layton Sweepstakes",
+     "title": "Sear and Be Merry Sweepstakes",
      "entry_url": null,
      "rules_url": null,
-     "ends_guess": "2027-01-13",
-     "ends_text": "Expires\n 01-13-2027",
+     "ends_guess": "2026-12-12",
+     "ends_text": "Expires\n 12-12-2026",
      "frequency_guess": "daily",
      "min_age_guess": 18,
-     "snippet": "﻿\nSkip to content\n Community\n |\n Tips & Blog\n |\n Power Sweeper\n WinPrizesOnline\n All Sweepstakes\n Ending Soon\n New Entries\n Most Popular\n Instant Win\n Winners Circle\n Tips & Blog\n Community\n ★ Power Sweeper\n Log In\n Join Free →\n Power Sweeper — your personal sweepstakes manager. Track entries, set reminders and win more. \n Upgrade Now → \n ✕\nJoin WinPrizesOnline — Enter More Sweepstakes\n ×\nSign up free and enjoy:\nEntry Tracking\n — know exactly when you can enter again\nDaily Newsletter\n with the latest sweepstakes & picks\nSave Favorites\n to your personal list\nJoin the \nWPO community\n — comment, rate & more\n Already a member? Log In\n Register Free →\n No thanks\n Home\n ›\n Sweepstakes\n ›\n Robby La"
+     "snippet": "﻿\nSkip to content\n Community\n |\n Tips & Blog\n |\n Power Sweeper\n WinPrizesOnline\n All Sweepstakes\n Ending Soon\n New Entries\n Most Popular\n Instant Win\n Winners Circle\n Tips & Blog\n Community\n ★ Power Sweeper\n Log In\n Join Free →\n Power Sweeper — your personal sweepstakes manager. Track entries, set reminders and win more. \n Upgrade Now → \n ✕\nJoin WinPrizesOnline — Enter More Sweepstakes\n ×\nSign up free and enjoy:\nEntry Tracking\n — know exactly when you can enter again\nDaily Newsletter\n with the latest sweepstakes & picks\nSave Favorites\n to your personal list\nJoin the \nWPO community\n — comment, rate & more\n Already a member? Log In\n Register Free →\n No thanks\n Home\n ›\n Sweepstakes\n ›\n Sear and"
     },
     {
-     "title": "Cubot Christmas Giveaway",
-     "entry_url": "https://gleam.io/RYuk0/cubot-christmas-giveaway-2026",
+     "title": "Vermont Cheese Haul Giveaway",
+     "entry_url": "https://culturecheesemag.com/giveaway/win-a-vermont-cheese-haul-for-the-holidays/",
      "rules_url": null,
-     "ends_guess": "2026-12-25",
-     "ends_text": "Expires\n 12-25-2026",
+     "ends_guess": "2026-12-14",
+     "ends_text": "Expires\n 12-14-2026",
      "frequency_guess": "daily",
      "min_age_guess": 18,
-     "snippet": "﻿\nSkip to content\n Community\n |\n Tips & Blog\n |\n Power Sweeper\n WinPrizesOnline\n All Sweepstakes\n Ending Soon\n New Entries\n Most Popular\n Instant Win\n Winners Circle\n Tips & Blog\n Community\n ★ Power Sweeper\n Log In\n Join Free →\n Power Sweeper — your personal sweepstakes manager. Track entries, set reminders and win more. \n Upgrade Now → \n ✕\nJoin WinPrizesOnline — Enter More Sweepstakes\n ×\nSign up free and enjoy:\nEntry Tracking\n — know exactly when you can enter again\nDaily Newsletter\n with the latest sweepstakes & picks\nSave Favorites\n to your personal list\nJoin the \nWPO community\n — comment, rate & more\n Already a member? Log In\n Register Free →\n No thanks\n Home\n ›\n Sweepstakes\n ›\n Cubot Ch"
+     "snippet": "﻿\nSkip to content\n Community\n |\n Tips & Blog\n |\n Power Sweeper\n WinPrizesOnline\n All Sweepstakes\n Ending Soon\n New Entries\n Most Popular\n Instant Win\n Winners Circle\n Tips & Blog\n Community\n ★ Power Sweeper\n Log In\n Join Free →\n Power Sweeper — your personal sweepstakes manager. Track entries, set reminders and win more. \n Upgrade Now → \n ✕\nJoin WinPrizesOnline — Enter More Sweepstakes\n ×\nSign up free and enjoy:\nEntry Tracking\n — know exactly when you can enter again\nDaily Newsletter\n with the latest sweepstakes & picks\nSave Favorites\n to your personal list\nJoin the \nWPO community\n — comment, rate & more\n Already a member? Log In\n Register Free →\n No thanks\n Home\n ›\n Sweepstakes\n ›\n Vermont "
     }
    ],
    "retry_later": {
-    "no entry link found": 6
+    "no entry link found": 5
    },
    "no_entry_samples": [
     {
-     "source_url": "https://www.winprizesonline.com/Robby-Layton-Sweepstakes/",
-     "title": "Robby Layton Sweepstakes",
+     "source_url": "https://www.winprizesonline.com/Sear-and-Be-Merry-Sweepstakes/",
+     "title": "Sear and Be Merry Sweepstakes",
      "entry_link_hints": [
-      {
-       "href": "https://robbylayton.com",
-       "text": "Robby Layton",
-       "onsite": false
-      },
-      {
-       "href": "https://robbylayton.com",
-       "text": "robbylayton.com",
-       "onsite": false
-      },
       {
        "href": "https://www.winprizesonline.com/daily/sweepstakes/",
        "text": "Daily Entry",
@@ -103,8 +95,8 @@
      ]
     },
     {
-     "source_url": "https://www.winprizesonline.com/VICI-Winter-Wardrobe-Sweepstakes/",
-     "title": "VICI Winter Wardrobe Sweepstakes",
+     "source_url": "https://www.winprizesonline.com/Jumbo-Chocolate-Santa-Giveaway/",
+     "title": "Jumbo Chocolate Santa Giveaway",
      "entry_link_hints": [
       {
        "href": "https://www.winprizesonline.com/daily/sweepstakes/",
@@ -121,6 +113,6 @@
    ]
   }
  },
- "total_candidates": 907,
- "details_budget_left": 116
+ "total_candidates": 920,
+ "details_budget_left": 130
 }
