@@ -1,31 +1,33 @@
 {
- "run_at": "2026-12-08T21:17:02+00:00",
+ "run_at": "2026-12-09T11:17:01+00:00",
  "sources": {
   "freestufftimes": {
    "listing_pages": 4,
-   "detail_links": 41,
-   "parsed": 17,
-   "skipped_seen": 24,
-   "kept": 17,
-   "dropped": {},
+   "detail_links": 40,
+   "parsed": 37,
+   "skipped_seen": 3,
+   "kept": 35,
+   "dropped": {
+    "social-media-only entry": 2
+   },
    "errors": [],
    "samples": [
     {
-     "title": "VENUSTAS Heated Insulated Vest Giveaway",
-     "entry_url": "https://nuttyhiker.com?rpid=19&rpr=3245",
+     "title": "Five Days of Wellness Giveaway",
+     "entry_url": "https://sweepwidget.com/c/104024-9cylhr7t",
      "rules_url": null,
-     "ends_guess": "2026-12-18",
-     "ends_text": "Last day to enter: Fri, Dec 18",
-     "frequency_guess": "once",
+     "ends_guess": null,
+     "ends_text": null,
+     "frequency_guess": "daily",
      "min_age_guess": null,
      "snippet": "Skip to the contests\n Free Stuff\nBirthday Freebies\nClass Action Settlements\n Contests\nOne Entry\nDaily\nInstant Win Games\nWeekly\nOther\nUnlimited\nMonthly\n10 entries\nMy Saved Posts\n Hot Deals\n Money\nHigh Interest Savings\nCredit Card Bonuses\n What I Got\n About\nAbout Free Stuff Times\nContact\nSocial\nFacebook\nInstagram\nTelegram\nPinterest\nFacebook Contests\nFree Stuff RSS Feed\nApps\niPhone\niPad\nAndroid\nEmail\nSubscribe to the Free Stuff Newsletter\n Search for:\n Dark mode\n Menu\n Search for:\nFree Stuff\nBirthday Freebies\nClass Action Settlements\nMoney\nHigh Interest Savings\nCredit Card Bonuses\nContests\nOne Entry\nDaily\nInstant Win Games\nWeekly\nOther\nUnlimited\nMonthly\n10 entries\nMy Saved Posts\nBrowse by prize"
     },
     {
-     "title": "Rug Branch \"12 Days of Rugs\" Giveaway",
-     "entry_url": "https://www.rugbranch.com/pages/12-days-of-rugs",
+     "title": "Ohio Power Tool's 6th Bucket of Christmas",
+     "entry_url": "https://gleam.io/ISx1B/ohio-power-tool-12-buckets-of-christmas-26-bucket-6?gsr=ISx1B-pd486K4jVo",
      "rules_url": null,
-     "ends_guess": "2026-12-20",
-     "ends_text": "Last day to enter: Sun, Dec 20",
+     "ends_guess": "2026-12-09",
+     "ends_text": "Last day to enter: Wed, Dec 9",
      "frequency_guess": "daily",
      "min_age_guess": null,
      "snippet": "Skip to the contests\n Free Stuff\nBirthday Freebies\nClass Action Settlements\n Contests\nOne Entry\nDaily\nInstant Win Games\nWeekly\nOther\nUnlimited\nMonthly\n10 entries\nMy Saved Posts\n Hot Deals\n Money\nHigh Interest Savings\nCredit Card Bonuses\n What I Got\n About\nAbout Free Stuff Times\nContact\nSocial\nFacebook\nInstagram\nTelegram\nPinterest\nFacebook Contests\nFree Stuff RSS Feed\nApps\niPhone\niPad\nAndroid\nEmail\nSubscribe to the Free Stuff Newsletter\n Search for:\n Dark mode\n Menu\n Search for:\nFree Stuff\nBirthday Freebies\nClass Action Settlements\nMoney\nHigh Interest Savings\nCredit Card Bonuses\nContests\nOne Entry\nDaily\nInstant Win Games\nWeekly\nOther\nUnlimited\nMonthly\n10 entries\nMy Saved Posts\nBrowse by prize"
@@ -35,80 +37,85 @@
   "thefreebieguy": {
    "listing_pages": 2,
    "detail_links": 235,
-   "parsed": 3,
-   "skipped_seen": 232,
-   "kept": 3,
+   "parsed": 0,
+   "skipped_seen": 235,
+   "kept": 0,
    "dropped": {},
    "errors": [],
-   "samples": [
-    {
-     "title": "Win Gift Cards + More in GSN's 25 Days of Christmas IWG!",
-     "entry_url": "https://www.gameshownetwork.com/25daysofchristmas",
-     "rules_url": "https://www.gameshownetwork.com/25-days-of-christmas-official-rules",
-     "ends_guess": "2026-12-25",
-     "ends_text": "ENDING – \nDecember 25, 2026",
-     "frequency_guess": "daily",
-     "min_age_guess": 18,
-     "snippet": "Home\nContact Us\nJoin Our Facebook Group\nJoin Our Telegram Group\nTFG Instagram\nEmail Newsletter\nSubmit a Deal\nTips\nMake Money from Home\nClass Action Settlements\nBest Cash Back Apps\nGrocery Surplus Stores Near Me (HUGE LIST)\nStudent Discounts\nWalmart Shopping Tips & Tricks\nWhere To Sell Used Stuff\nDeals\nAll Category Deals\nAll Store Deals\nBlack Friday & Cyber Monday Deals\nAdidas Deals\nAmazon Deals\nAmazon Deals\nAmazon Prime Membership Benefits + Free 30-Day Trial\nFree Amazon Prime Student 6-Month Trial\nAmazon Baby Registry\nAmazon Wedding Registry\nAmazon Pet Deals\nAmazon Snack Deals\nBaby Deals\nBack To School Deals\nBeauty & Personal Care Deals\nBest Buy Deals\nClearance Shopping\nCoach Deals\nCrocs De"
-    },
-    {
-     "title": "Instantly Win a Crossbody Bag in The Owala 2026 Christmas Crossbody Catch Game",
-     "entry_url": "https://owalalife.com/pages/christmas-crossbody-catch",
-     "rules_url": null,
-     "ends_guess": "2026-12-11",
-     "ends_text": "ENDING – \nDecember 11, 2026",
-     "frequency_guess": "unknown",
-     "min_age_guess": 18,
-     "snippet": "Home\nContact Us\nJoin Our Facebook Group\nJoin Our Telegram Group\nTFG Instagram\nEmail Newsletter\nSubmit a Deal\nTips\nMake Money from Home\nClass Action Settlements\nBest Cash Back Apps\nGrocery Surplus Stores Near Me (HUGE LIST)\nStudent Discounts\nWalmart Shopping Tips & Tricks\nWhere To Sell Used Stuff\nDeals\nAll Category Deals\nAll Store Deals\nBlack Friday & Cyber Monday Deals\nAdidas Deals\nAmazon Deals\nAmazon Deals\nAmazon Prime Membership Benefits + Free 30-Day Trial\nFree Amazon Prime Student 6-Month Trial\nAmazon Baby Registry\nAmazon Wedding Registry\nAmazon Pet Deals\nAmazon Snack Deals\nBaby Deals\nBack To School Deals\nBeauty & Personal Care Deals\nBest Buy Deals\nClearance Shopping\nCoach Deals\nCrocs De"
-    }
-   ]
+   "samples": []
   },
   "winprizesonline": {
    "listing_pages": 2,
-   "detail_links": 21,
-   "parsed": 3,
-   "skipped_seen": 18,
-   "kept": 2,
+   "detail_links": 20,
+   "parsed": 9,
+   "skipped_seen": 11,
+   "kept": 5,
    "dropped": {},
    "errors": [],
    "samples": [
     {
-     "title": "Twinings Holiday Giveaway",
-     "entry_url": "https://twiningsusa.com/pages/holiday-giveaway-2026",
-     "rules_url": null,
-     "ends_guess": "2026-12-11",
-     "ends_text": "Expires\n 12-11-2026",
-     "frequency_guess": "daily",
-     "min_age_guess": 18,
-     "snippet": "﻿\nSkip to content\n Community\n |\n Tips & Blog\n |\n Power Sweeper\n WinPrizesOnline\n All Sweepstakes\n Ending Soon\n New Entries\n Most Popular\n Instant Win\n Winners Circle\n Tips & Blog\n Community\n ★ Power Sweeper\n Log In\n Join Free →\n Power Sweeper — your personal sweepstakes manager. Track entries, set reminders and win more. \n Upgrade Now → \n ✕\nJoin WinPrizesOnline — Enter More Sweepstakes\n ×\nSign up free and enjoy:\nEntry Tracking\n — know exactly when you can enter again\nDaily Newsletter\n with the latest sweepstakes & picks\nSave Favorites\n to your personal list\nJoin the \nWPO community\n — comment, rate & more\n Already a member? Log In\n Register Free →\n No thanks\n Home\n ›\n Sweepstakes\n ›\n Twinings"
-    },
-    {
-     "title": "Score Big For Playoffs Sweepstakes",
+     "title": "Starbucks for Life Sweepstakes",
      "entry_url": null,
      "rules_url": null,
-     "ends_guess": "2027-03-07",
-     "ends_text": "Expires\n 03-07-2027",
+     "ends_guess": "2026-12-21",
+     "ends_text": "Expires\n 12-21-2026",
      "frequency_guess": "daily",
      "min_age_guess": 18,
-     "snippet": "﻿\nSkip to content\n Community\n |\n Tips & Blog\n |\n Power Sweeper\n WinPrizesOnline\n All Sweepstakes\n Ending Soon\n New Entries\n Most Popular\n Instant Win\n Winners Circle\n Tips & Blog\n Community\n ★ Power Sweeper\n Log In\n Join Free →\n Power Sweeper — your personal sweepstakes manager. Track entries, set reminders and win more. \n Upgrade Now → \n ✕\nJoin WinPrizesOnline — Enter More Sweepstakes\n ×\nSign up free and enjoy:\nEntry Tracking\n — know exactly when you can enter again\nDaily Newsletter\n with the latest sweepstakes & picks\nSave Favorites\n to your personal list\nJoin the \nWPO community\n — comment, rate & more\n Already a member? Log In\n Register Free →\n No thanks\n Home\n ›\n Sweepstakes\n ›\n Score Bi"
+     "snippet": "﻿\nSkip to content\n Community\n |\n Tips & Blog\n |\n Power Sweeper\n WinPrizesOnline\n All Sweepstakes\n Ending Soon\n New Entries\n Most Popular\n Instant Win\n Winners Circle\n Tips & Blog\n Community\n ★ Power Sweeper\n Log In\n Join Free →\n Power Sweeper — your personal sweepstakes manager. Track entries, set reminders and win more. \n Upgrade Now → \n ✕\nJoin WinPrizesOnline — Enter More Sweepstakes\n ×\nSign up free and enjoy:\nEntry Tracking\n — know exactly when you can enter again\nDaily Newsletter\n with the latest sweepstakes & picks\nSave Favorites\n to your personal list\nJoin the \nWPO community\n — comment, rate & more\n Already a member? Log In\n Register Free →\n No thanks\n Home\n ›\n Sweepstakes\n ›\n Starbuck"
+    },
+    {
+     "title": "Solar Pro-Logix Battery Charger Giveaway",
+     "entry_url": "https://www.jbtools.com/solar-prologix-pl6100-giveaway/",
+     "rules_url": null,
+     "ends_guess": "2026-12-14",
+     "ends_text": "Expires\n 12-14-2026",
+     "frequency_guess": "daily",
+     "min_age_guess": 18,
+     "snippet": "﻿\nSkip to content\n Community\n |\n Tips & Blog\n |\n Power Sweeper\n WinPrizesOnline\n All Sweepstakes\n Ending Soon\n New Entries\n Most Popular\n Instant Win\n Winners Circle\n Tips & Blog\n Community\n ★ Power Sweeper\n Log In\n Join Free →\n Power Sweeper — your personal sweepstakes manager. Track entries, set reminders and win more. \n Upgrade Now → \n ✕\nJoin WinPrizesOnline — Enter More Sweepstakes\n ×\nSign up free and enjoy:\nEntry Tracking\n — know exactly when you can enter again\nDaily Newsletter\n with the latest sweepstakes & picks\nSave Favorites\n to your personal list\nJoin the \nWPO community\n — comment, rate & more\n Already a member? Log In\n Register Free →\n No thanks\n Home\n ›\n Sweepstakes\n ›\n Solar Pr"
     }
    ],
    "retry_later": {
-    "no entry link found": 1
+    "no entry link found": 4
    },
    "no_entry_samples": [
     {
-     "source_url": "https://www.winprizesonline.com/Score-Big-For-Playoffs-Sweepstakes/",
-     "title": "Score Big For Playoffs Sweepstakes",
+     "source_url": "https://www.winprizesonline.com/Starbucks-for-Life-Sweepstakes/",
+     "title": "Starbucks for Life Sweepstakes",
      "entry_link_hints": [
       {
-       "href": "https://hellmanns.com",
-       "text": "Hellmanns",
+       "href": "https://starbucksforlife.com",
+       "text": "Starbucks",
        "onsite": false
       },
       {
-       "href": "https://hellmanns.com",
-       "text": "hellmanns.com",
+       "href": "https://starbucksforlife.com",
+       "text": "starbucksforlife.com",
+       "onsite": false
+      },
+      {
+       "href": "https://www.winprizesonline.com/daily/sweepstakes/",
+       "text": "Daily Entry",
+       "onsite": true
+      },
+      {
+       "href": "https://www.winprizesonline.com/weekly/sweepstakes/",
+       "text": "Weekly Entry",
+       "onsite": true
+      }
+     ]
+    },
+    {
+     "source_url": "https://www.winprizesonline.com/Bravo-Universal-Studios-Hollywood-Sweepstakes/",
+     "title": "Bravo Universal Studios Hollywood Sweepstakes",
+     "entry_link_hints": [
+      {
+       "href": "https://bravotv.com",
+       "text": "Bravo TV",
+       "onsite": false
+      },
+      {
+       "href": "https://bravotv.com",
+       "text": "bravotv.com",
        "onsite": false
       },
       {
@@ -126,6 +133,6 @@
    ]
   }
  },
- "total_candidates": 964,
- "details_budget_left": 127
+ "total_candidates": 986,
+ "details_budget_left": 104
 }
