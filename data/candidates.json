@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-11T11:17:02+00:00",
- "count": 1055,
+ "updated": "2026-12-11T21:17:01+00:00",
+ "count": 1062,
  "candidates": {
   "https://lovetenet.com/pages/christmas-giveaway": {
    "title": "Win the A097 LED Light Therapy Ritual",
@@ -1044,6 +1044,200 @@
    "review_flags": [],
    "key": "https://whiteclaw.com/sweepstakes/wccoachella28",
    "source": "winprizesonline",
+   "first_seen": "2026-12-11",
+   "last_seen": "2026-12-11"
+  },
+  "https://gleam.io/HRKSc/holiday-mystery-box-giveaway-felicia-carter": {
+   "title": "Felicia x Naked & Thriving Holiday Giveaway",
+   "source_url": "https://www.freestufftimes.com/contests/11/felicia-x-naked-thriving-holiday-giveaway/",
+   "entry_url": "https://gleam.io/HRKSc/holiday-mystery-box-giveaway-felicia-carter",
+   "rules_url": null,
+   "ends_guess": "2026-12-18",
+   "ends_text": "Last day to enter: Fri, Dec 18",
+   "ends_how": "inferred",
+   "frequency_guess": "once",
+   "min_age_guess": null,
+   "value_guess": 5000,
+   "category_guess": "gift_card",
+   "flags": {
+    "us_mentioned": true,
+    "foreign_only": false,
+    "nj_excluded": false,
+    "purchase_required": false,
+    "local_only": false,
+    "social_entry": false
+   },
+   "review_flags": [
+    "end_date_inferred"
+   ],
+   "key": "https://gleam.io/HRKSc/holiday-mystery-box-giveaway-felicia-carter",
+   "source": "freestufftimes",
+   "first_seen": "2026-12-11",
+   "last_seen": "2026-12-11"
+  },
+  "https://forms.sonymusicfans.com/campaign/steve-vai-satchvai-u-s-guitar-giveaway": {
+   "title": "Steve Vai Satchvai US Sweepstakes",
+   "source_url": "https://www.freestufftimes.com/contests/11/steve-vai-satchvai-us-sweepstakes/",
+   "entry_url": "https://forms.sonymusicfans.com/campaign/steve-vai-satchvai-u-s-guitar-giveaway/",
+   "rules_url": null,
+   "ends_guess": "2026-12-15",
+   "ends_text": "Last day to enter: Tue, Dec 15",
+   "ends_how": "inferred",
+   "frequency_guess": "once",
+   "min_age_guess": null,
+   "value_guess": 5000,
+   "category_guess": "gift_card",
+   "flags": {
+    "us_mentioned": true,
+    "foreign_only": false,
+    "nj_excluded": false,
+    "purchase_required": false,
+    "local_only": false,
+    "social_entry": false
+   },
+   "review_flags": [
+    "end_date_inferred"
+   ],
+   "key": "https://forms.sonymusicfans.com/campaign/steve-vai-satchvai-u-s-guitar-giveaway",
+   "source": "freestufftimes",
+   "first_seen": "2026-12-11",
+   "last_seen": "2026-12-11"
+  },
+  "https://birdilens.com/pages/christmas-giveaway": {
+   "title": "Birdilens Christmas Giveaway",
+   "source_url": "https://www.freestufftimes.com/contests/11/birdilens-christmas-giveaway/",
+   "entry_url": "https://birdilens.com/pages/christmas-giveaway",
+   "rules_url": null,
+   "ends_guess": "2026-12-23",
+   "ends_text": "Last day to enter: Wed, Dec 23",
+   "ends_how": "inferred",
+   "frequency_guess": "daily",
+   "min_age_guess": null,
+   "value_guess": 5000,
+   "category_guess": "gift_card",
+   "flags": {
+    "us_mentioned": true,
+    "foreign_only": false,
+    "nj_excluded": false,
+    "purchase_required": false,
+    "local_only": false,
+    "social_entry": false
+   },
+   "review_flags": [
+    "end_date_inferred"
+   ],
+   "key": "https://birdilens.com/pages/christmas-giveaway",
+   "source": "freestufftimes",
+   "first_seen": "2026-12-11",
+   "last_seen": "2026-12-11"
+  },
+  "https://rawmshop.com/pages/lucky-draws-series": {
+   "title": "2026 RAWM Xmas Giveaway - ROUND 11",
+   "source_url": "https://www.freestufftimes.com/contests/11/2026-rawm-xmas-giveaway-round-11/",
+   "entry_url": "https://www.rawmshop.com/pages/lucky-draws-series",
+   "rules_url": null,
+   "ends_guess": "2026-12-31",
+   "ends_text": "Last day to enter: Thu, Dec 31",
+   "ends_how": "inferred",
+   "frequency_guess": "daily",
+   "min_age_guess": null,
+   "value_guess": 5000,
+   "category_guess": "gift_card",
+   "flags": {
+    "us_mentioned": true,
+    "foreign_only": false,
+    "nj_excluded": false,
+    "purchase_required": false,
+    "local_only": false,
+    "social_entry": false
+   },
+   "review_flags": [
+    "end_date_inferred"
+   ],
+   "key": "https://rawmshop.com/pages/lucky-draws-series",
+   "source": "freestufftimes",
+   "first_seen": "2026-12-11",
+   "last_seen": "2026-12-11"
+  },
+  "https://holotaco.com/pages/12-days-of-cristmas": {
+   "title": "Holo Taco 12 Days of Christmas Giveaway",
+   "source_url": "https://www.freestufftimes.com/contests/11/holo-taco-12-days-of-christmas-giveaway/",
+   "entry_url": "https://www.holotaco.com/pages/12-days-of-cristmas",
+   "rules_url": null,
+   "ends_guess": "2026-12-12",
+   "ends_text": "Last day to enter: Sat, Dec 12",
+   "ends_how": "inferred",
+   "frequency_guess": "daily",
+   "min_age_guess": null,
+   "value_guess": 5000,
+   "category_guess": "gift_card",
+   "flags": {
+    "us_mentioned": true,
+    "foreign_only": false,
+    "nj_excluded": false,
+    "purchase_required": false,
+    "local_only": false,
+    "social_entry": false
+   },
+   "review_flags": [
+    "end_date_inferred"
+   ],
+   "key": "https://holotaco.com/pages/12-days-of-cristmas",
+   "source": "freestufftimes",
+   "first_seen": "2026-12-11",
+   "last_seen": "2026-12-11"
+  },
+  "https://starttheirfuture.com/home": {
+   "title": "NerdWallet Start Their Future Sweepstakes",
+   "source_url": "https://www.freestufftimes.com/contests/11/nerdwallet-start-their-future-sweepstakes/",
+   "entry_url": "https://www.starttheirfuture.com/home",
+   "rules_url": null,
+   "ends_guess": "2026-12-31",
+   "ends_text": "Last day to enter: Thu, Dec 31",
+   "ends_how": "inferred",
+   "frequency_guess": "daily",
+   "min_age_guess": null,
+   "value_guess": 5000,
+   "category_guess": "gift_card",
+   "flags": {
+    "us_mentioned": true,
+    "foreign_only": false,
+    "nj_excluded": false,
+    "purchase_required": false,
+    "local_only": false,
+    "social_entry": false
+   },
+   "review_flags": [
+    "end_date_inferred"
+   ],
+   "key": "https://starttheirfuture.com/home",
+   "source": "freestufftimes",
+   "first_seen": "2026-12-11",
+   "last_seen": "2026-12-11"
+  },
+  "https://coca-cola.com/us/en/legal/ar-holiday-cup-sweeps": {
+   "title": "Win Swag or GC's in The 2026 AMC Theaters pop’n play Holiday IWG and Sweeps!",
+   "source_url": "https://thefreebieguy.com/sweepstakes/win-swag-or-gcs-om-the-2026-amc-theatres-popn-play-holiday-iwg-and-sweeps/",
+   "entry_url": "https://www.coca-cola.com/us/en/legal/ar-holiday-cup-sweeps",
+   "rules_url": null,
+   "ends_guess": "2027-01-05",
+   "ends_text": "ENDING – \nJanuary 5, 2027",
+   "ends_how": "explicit",
+   "frequency_guess": "daily",
+   "min_age_guess": null,
+   "value_guess": 1050,
+   "category_guess": "cash",
+   "flags": {
+    "us_mentioned": true,
+    "foreign_only": false,
+    "nj_excluded": false,
+    "purchase_required": false,
+    "local_only": false,
+    "social_entry": false
+   },
+   "review_flags": [],
+   "key": "https://coca-cola.com/us/en/legal/ar-holiday-cup-sweeps",
+   "source": "thefreebieguy",
    "first_seen": "2026-12-11",
    "last_seen": "2026-12-11"
   },
@@ -5137,32 +5331,30 @@
    "last_seen": "2026-12-08"
   },
   "https://lovemi.us/pages/giveaway-entry": {
-   "title": "Lovemi Holiday Giveaway",
-   "source_url": "https://www.freestufftimes.com/contests/08/lovemi-holiday-giveaway/",
+   "title": "LOVEMI Holiday Giveaway",
+   "source_url": "https://www.winprizesonline.com/LOVEMI-Holiday-Giveaway/",
    "entry_url": "https://lovemi.us/pages/giveaway-entry",
    "rules_url": null,
    "ends_guess": "2026-12-15",
-   "ends_text": "Last day to enter: Tue, Dec 15",
-   "ends_how": "inferred",
+   "ends_text": "Expires\n 12-15-2026",
+   "ends_how": "explicit",
    "frequency_guess": "daily",
-   "min_age_guess": null,
-   "value_guess": 15000,
-   "category_guess": "gift_card",
+   "min_age_guess": 18,
+   "value_guess": 40000,
+   "category_guess": "electronics",
    "flags": {
-    "us_mentioned": false,
+    "us_mentioned": true,
     "foreign_only": false,
     "nj_excluded": false,
     "purchase_required": false,
     "local_only": false,
     "social_entry": false
    },
-   "review_flags": [
-    "end_date_inferred"
-   ],
+   "review_flags": [],
    "key": "https://lovemi.us/pages/giveaway-entry",
-   "source": "freestufftimes",
+   "source": "winprizesonline",
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-08"
+   "last_seen": "2026-12-11"
   },
   "https://kamadojoe.com/pages/kamado-joe-christmas-sweepstakes": {
    "title": "Kamado Joe Christmas Sweepstakes",
