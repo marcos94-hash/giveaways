@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-12T11:17:01+00:00",
- "count": 1069,
+ "updated": "2026-12-12T21:17:02+00:00",
+ "count": 1075,
  "candidates": {
   "https://exmark.com/America250": {
    "title": "Exmark Built to Be an American Legend Giveaway",
@@ -1070,6 +1070,172 @@
    "first_seen": "2026-12-12",
    "last_seen": "2026-12-12"
   },
+  "https://gleam.io/kIYQr/-win-1-of-12-made-by-dentists-prox-sonic-toothbrushes-": {
+   "title": "WIN 1 OF 12 MADE BY DENTISTS PRO-X SONIC TOOTHBRUSHES",
+   "source_url": "https://www.freestufftimes.com/contests/12/win-1-of-12-made-by-dentists-pro-x-sonic-toothbrushes/",
+   "entry_url": "https://gleam.io/kIYQr/-win-1-of-12-made-by-dentists-prox-sonic-toothbrushes-?",
+   "rules_url": null,
+   "ends_guess": "2027-01-12",
+   "ends_text": "Last day to enter: Tue, Jan 12, 2027",
+   "ends_how": "explicit",
+   "frequency_guess": "once",
+   "min_age_guess": null,
+   "value_guess": 3000,
+   "category_guess": "gift_card",
+   "flags": {
+    "us_mentioned": false,
+    "foreign_only": false,
+    "nj_excluded": false,
+    "purchase_required": false,
+    "local_only": false,
+    "social_entry": false
+   },
+   "review_flags": [],
+   "key": "https://gleam.io/kIYQr/-win-1-of-12-made-by-dentists-prox-sonic-toothbrushes-",
+   "source": "freestufftimes",
+   "first_seen": "2026-12-12",
+   "last_seen": "2026-12-12"
+  },
+  "https://lovemrsmommy.com/2026/12/win-125-personalized-family-monogram.html": {
+   "title": "Win a $125 Personalized Family Monogram Photo Necklace from PicturesOnGold",
+   "source_url": "https://www.freestufftimes.com/contests/12/win-a-125-personalized-family-monogram-photo-necklace-from-picturesongold/",
+   "entry_url": "https://www.lovemrsmommy.com/2026/12/win-125-personalized-family-monogram.html",
+   "rules_url": null,
+   "ends_guess": "2026-12-20",
+   "ends_text": "Last day to enter: Sun, Dec 20",
+   "ends_how": "inferred",
+   "frequency_guess": "daily",
+   "min_age_guess": null,
+   "value_guess": 3000,
+   "category_guess": "gift_card",
+   "flags": {
+    "us_mentioned": false,
+    "foreign_only": false,
+    "nj_excluded": false,
+    "purchase_required": false,
+    "local_only": false,
+    "social_entry": false
+   },
+   "review_flags": [
+    "end_date_inferred"
+   ],
+   "key": "https://lovemrsmommy.com/2026/12/win-125-personalized-family-monogram.html",
+   "source": "freestufftimes",
+   "first_seen": "2026-12-12",
+   "last_seen": "2026-12-12"
+  },
+  "https://premierleague.com/en/news/4782431/watch-arsenal-match-with-spike-lee-in-us-sweepstake": {
+   "title": "Watch an Arsenal match with Spike Lee in New York",
+   "source_url": "https://www.freestufftimes.com/contests/12/watch-an-arsenal-match-with-spike-lee-in-new-york/",
+   "entry_url": "https://www.premierleague.com/en/news/4782431/watch-arsenal-match-with-spike-lee-in-us-sweepstake/",
+   "rules_url": null,
+   "ends_guess": "2026-12-31",
+   "ends_text": "Last day to enter: Thu, Dec 31",
+   "ends_how": "inferred",
+   "frequency_guess": "once",
+   "min_age_guess": null,
+   "value_guess": 3000,
+   "category_guess": "gift_card",
+   "flags": {
+    "us_mentioned": false,
+    "foreign_only": false,
+    "nj_excluded": false,
+    "purchase_required": false,
+    "local_only": false,
+    "social_entry": false
+   },
+   "review_flags": [
+    "end_date_inferred"
+   ],
+   "key": "https://premierleague.com/en/news/4782431/watch-arsenal-match-with-spike-lee-in-us-sweepstake",
+   "source": "freestufftimes",
+   "first_seen": "2026-12-12",
+   "last_seen": "2026-12-12"
+  },
+  "https://gleam.io/3RqZR/win-1-of-50-eminence-organics-holiday-skincare-prizes": {
+   "title": "Win 1 of 50 Eminence Organics Holiday Skincare Prizes",
+   "source_url": "https://www.freestufftimes.com/contests/12/win-1-of-50-eminence-organics-holiday-skincare-prizes/",
+   "entry_url": "https://gleam.io/3RqZR/win-1-of-50-eminence-organics-holiday-skincare-prizes",
+   "rules_url": null,
+   "ends_guess": "2026-12-30",
+   "ends_text": "Last day to enter: Wed, Dec 30",
+   "ends_how": "inferred",
+   "frequency_guess": "once",
+   "min_age_guess": null,
+   "value_guess": 3000,
+   "category_guess": "gift_card",
+   "flags": {
+    "us_mentioned": false,
+    "foreign_only": false,
+    "nj_excluded": false,
+    "purchase_required": false,
+    "local_only": false,
+    "social_entry": false
+   },
+   "review_flags": [
+    "end_date_inferred"
+   ],
+   "key": "https://gleam.io/3RqZR/win-1-of-50-eminence-organics-holiday-skincare-prizes",
+   "source": "freestufftimes",
+   "first_seen": "2026-12-12",
+   "last_seen": "2026-12-12"
+  },
+  "https://nfl.com/pro-bowl/vote": {
+   "title": "Jersey Mike's NFL Pro Bowl Vote Sweepstakes",
+   "source_url": "https://www.freestufftimes.com/contests/12/jersey-mikes-nfl-pro-bowl-vote-sweepstakes/",
+   "entry_url": "https://www.nfl.com/pro-bowl/vote",
+   "rules_url": null,
+   "ends_guess": "2026-12-25",
+   "ends_text": "Last day to enter: Fri, Dec 25",
+   "ends_how": "inferred",
+   "frequency_guess": "daily",
+   "min_age_guess": null,
+   "value_guess": 3000,
+   "category_guess": "gift_card",
+   "flags": {
+    "us_mentioned": false,
+    "foreign_only": false,
+    "nj_excluded": false,
+    "purchase_required": false,
+    "local_only": false,
+    "social_entry": false
+   },
+   "review_flags": [
+    "end_date_inferred"
+   ],
+   "key": "https://nfl.com/pro-bowl/vote",
+   "source": "freestufftimes",
+   "first_seen": "2026-12-12",
+   "last_seen": "2026-12-12"
+  },
+  "https://confluenceoutdoorcanada.com/pages/catch-holiday-giveaway": {
+   "title": "Confluence Outdoor CATCH Holiday Giveaway",
+   "source_url": "https://www.freestufftimes.com/contests/12/confluence-outdoor-catch-holiday-giveaway/",
+   "entry_url": "https://confluenceoutdoorcanada.com/pages/catch-holiday-giveaway",
+   "rules_url": null,
+   "ends_guess": "2026-12-17",
+   "ends_text": "Last day to enter: Thu, Dec 17",
+   "ends_how": "inferred",
+   "frequency_guess": "once",
+   "min_age_guess": null,
+   "value_guess": 3000,
+   "category_guess": "gift_card",
+   "flags": {
+    "us_mentioned": false,
+    "foreign_only": false,
+    "nj_excluded": false,
+    "purchase_required": false,
+    "local_only": false,
+    "social_entry": false
+   },
+   "review_flags": [
+    "end_date_inferred"
+   ],
+   "key": "https://confluenceoutdoorcanada.com/pages/catch-holiday-giveaway",
+   "source": "freestufftimes",
+   "first_seen": "2026-12-12",
+   "last_seen": "2026-12-12"
+  },
   "https://lovetenet.com/pages/christmas-giveaway": {
    "title": "Win the A097 LED Light Therapy Ritual",
    "source_url": "https://www.freestufftimes.com/contests/11/win-the-a097-led-light-therapy-ritual/",
@@ -1350,15 +1516,15 @@
   },
   "https://gleam.io/PGJ5I/-aeke-holiday-gift-giveaway": {
    "title": "AEKE Holiday Gift Giveaway",
-   "source_url": "https://www.freestufftimes.com/contests/11/aeke-holiday-gift-giveaway/",
+   "source_url": "https://www.winprizesonline.com/AEKE-Holiday-Gift-Giveaway/",
    "entry_url": "https://gleam.io/PGJ5I/-aeke-holiday-gift-giveaway",
    "rules_url": null,
    "ends_guess": "2026-12-26",
-   "ends_text": "Last day to enter: Sat, Dec 26",
-   "ends_how": "inferred",
-   "frequency_guess": "once",
-   "min_age_guess": null,
-   "value_guess": 5000,
+   "ends_text": "Expires\n 12-26-2026",
+   "ends_how": "explicit",
+   "frequency_guess": "daily",
+   "min_age_guess": 18,
+   "value_guess": 1799000,
    "category_guess": "gift_card",
    "flags": {
     "us_mentioned": true,
@@ -1368,13 +1534,11 @@
     "local_only": false,
     "social_entry": false
    },
-   "review_flags": [
-    "end_date_inferred"
-   ],
+   "review_flags": [],
    "key": "https://gleam.io/PGJ5I/-aeke-holiday-gift-giveaway",
-   "source": "freestufftimes",
+   "source": "winprizesonline",
    "first_seen": "2026-12-11",
-   "last_seen": "2026-12-11"
+   "last_seen": "2026-12-12"
   },
   "https://gleam.io/Qup1b/rays-2026-holiday-xbox-giveaway": {
    "title": "Ray's Xbox Holiday Giveaway",
@@ -1735,16 +1899,16 @@
   },
   "https://sweepwidget.com/c/103845-ih1expkt/w9u63f-103845": {
    "title": "TerraMow Holiday Giveaway",
-   "source_url": "https://www.freestufftimes.com/contests/11/terramow-holiday-giveaway/",
+   "source_url": "https://www.winprizesonline.com/TerraMow-Holiday-Giveaway/",
    "entry_url": "https://sweepwidget.com/c/103845-ih1expkt/w9u63f-103845",
    "rules_url": null,
-   "ends_guess": "2026-12-19",
-   "ends_text": "Last day to enter: Sat, Dec 19",
-   "ends_how": "inferred",
-   "frequency_guess": "once",
-   "min_age_guess": null,
-   "value_guess": 5000,
-   "category_guess": "gift_card",
+   "ends_guess": "2026-12-17",
+   "ends_text": "Expires\n 12-17-2026",
+   "ends_how": "explicit",
+   "frequency_guess": "daily",
+   "min_age_guess": 18,
+   "value_guess": 1799000,
+   "category_guess": "other",
    "flags": {
     "us_mentioned": true,
     "foreign_only": false,
@@ -1753,13 +1917,11 @@
     "local_only": false,
     "social_entry": false
    },
-   "review_flags": [
-    "end_date_inferred"
-   ],
+   "review_flags": [],
    "key": "https://sweepwidget.com/c/103845-ih1expkt/w9u63f-103845",
-   "source": "freestufftimes",
+   "source": "winprizesonline",
    "first_seen": "2026-12-11",
-   "last_seen": "2026-12-11"
+   "last_seen": "2026-12-12"
   },
   "https://gleam.io/C6ANJ/-kysona-christmas-giveaway-1-win-a-km82-he-master-glacier-ice": {
    "title": "KYSONA Christmas Giveaway",
