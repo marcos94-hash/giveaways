@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-13T11:17:02+00:00",
- "count": 1085,
+ "updated": "2026-12-13T21:17:02+00:00",
+ "count": 1093,
  "candidates": {
   "https://lnpromos.com/jerseymikes": {
    "title": "Jersey Mike’s My Way Sweepstakes",
@@ -443,17 +443,17 @@
    "last_seen": "2026-12-13"
   },
   "https://reesespecialtyfoods.com/reese-holiday-getaway-sweepstakes": {
-   "title": "Reese Specialty Foods Holiday Giveaway",
-   "source_url": "https://www.freestufftimes.com/contests/13/reese-specialty-foods-holiday-giveaway/",
+   "title": "Holicay Getaway Sweepstakes",
+   "source_url": "https://www.winprizesonline.com/Holicay-Getaway-Sweepstakes/",
    "entry_url": "https://reesespecialtyfoods.com/reese-holiday-getaway-sweepstakes/",
    "rules_url": null,
    "ends_guess": "2027-01-05",
-   "ends_text": "Last day to enter: Tue, Jan 5, 2027",
+   "ends_text": "Expires\n 01-05-2027",
    "ends_how": "explicit",
-   "frequency_guess": "once",
-   "min_age_guess": null,
-   "value_guess": 3000,
-   "category_guess": "gift_card",
+   "frequency_guess": "daily",
+   "min_age_guess": 18,
+   "value_guess": 13500,
+   "category_guess": "trip",
    "flags": {
     "us_mentioned": false,
     "foreign_only": false,
@@ -464,7 +464,7 @@
    },
    "review_flags": [],
    "key": "https://reesespecialtyfoods.com/reese-holiday-getaway-sweepstakes",
-   "source": "freestufftimes",
+   "source": "winprizesonline",
    "first_seen": "2026-12-13",
    "last_seen": "2026-12-13"
   },
@@ -982,6 +982,222 @@
    "first_seen": "2026-12-13",
    "last_seen": "2026-12-13"
   },
+  "https://app.viralsweep.com/sweeps/full/1295a1-244106?framed=1": {
+   "title": "MALK for a year Sweepstakes",
+   "source_url": "https://www.freestufftimes.com/contests/13/malk-for-a-year-sweepstakes/",
+   "entry_url": "https://app.viralsweep.com/sweeps/full/1295a1-244106?framed=1",
+   "rules_url": null,
+   "ends_guess": "2026-12-14",
+   "ends_text": "Last day to enter: Mon, Dec 14",
+   "ends_how": "inferred",
+   "frequency_guess": "once",
+   "min_age_guess": null,
+   "value_guess": 3000,
+   "category_guess": "gift_card",
+   "flags": {
+    "us_mentioned": false,
+    "foreign_only": false,
+    "nj_excluded": false,
+    "purchase_required": false,
+    "local_only": false,
+    "social_entry": false
+   },
+   "review_flags": [
+    "end_date_inferred"
+   ],
+   "key": "https://app.viralsweep.com/sweeps/full/1295a1-244106?framed=1",
+   "source": "freestufftimes",
+   "first_seen": "2026-12-13",
+   "last_seen": "2026-12-13"
+  },
+  "https://app.viralsweep.com/sweeps/full/89452a-242932?framed=1": {
+   "title": "Liftmas Day Two Giveaway",
+   "source_url": "https://www.freestufftimes.com/contests/13/liftmas-day-two-giveaway/",
+   "entry_url": "https://app.viralsweep.com/sweeps/full/89452a-242932?framed=1#f1658441",
+   "rules_url": null,
+   "ends_guess": "2026-12-14",
+   "ends_text": "Last day to enter: Mon, Dec 14",
+   "ends_how": "inferred",
+   "frequency_guess": "once",
+   "min_age_guess": null,
+   "value_guess": 3000,
+   "category_guess": "gift_card",
+   "flags": {
+    "us_mentioned": false,
+    "foreign_only": false,
+    "nj_excluded": false,
+    "purchase_required": false,
+    "local_only": false,
+    "social_entry": false
+   },
+   "review_flags": [
+    "end_date_inferred"
+   ],
+   "key": "https://app.viralsweep.com/sweeps/full/89452a-242932?framed=1",
+   "source": "freestufftimes",
+   "first_seen": "2026-12-13",
+   "last_seen": "2026-12-13"
+  },
+  "https://birdbuddysweepstakes.com/ab3": {
+   "title": "Birdbuddy × The Angry Birds Movie 3 Sweepstakes",
+   "source_url": "https://www.freestufftimes.com/contests/13/birdbuddy-x-the-angry-birds-movie-3-sweepstakes/",
+   "entry_url": "https://www.birdbuddysweepstakes.com/ab3",
+   "rules_url": null,
+   "ends_guess": "2026-12-17",
+   "ends_text": "Last day to enter: Thu, Dec 17",
+   "ends_how": "inferred",
+   "frequency_guess": "once",
+   "min_age_guess": null,
+   "value_guess": 6000,
+   "category_guess": "gift_card",
+   "flags": {
+    "us_mentioned": false,
+    "foreign_only": false,
+    "nj_excluded": false,
+    "purchase_required": false,
+    "local_only": false,
+    "social_entry": false
+   },
+   "review_flags": [
+    "end_date_inferred"
+   ],
+   "key": "https://birdbuddysweepstakes.com/ab3",
+   "source": "freestufftimes",
+   "first_seen": "2026-12-13",
+   "last_seen": "2026-12-13"
+  },
+  "https://liqui-moly.com/en/us/service/rolex-24-at-daytona-experience.html": {
+   "title": "LIQUI MOLY USA Giveaway",
+   "source_url": "https://www.freestufftimes.com/contests/13/liqui-moly-usa-giveaway/",
+   "entry_url": "https://www.liqui-moly.com/en/us/service/rolex-24-at-daytona-experience.html",
+   "rules_url": null,
+   "ends_guess": null,
+   "ends_text": null,
+   "ends_how": null,
+   "frequency_guess": "once",
+   "min_age_guess": null,
+   "value_guess": 3000,
+   "category_guess": "gift_card",
+   "flags": {
+    "us_mentioned": true,
+    "foreign_only": false,
+    "nj_excluded": false,
+    "purchase_required": false,
+    "local_only": false,
+    "social_entry": false
+   },
+   "review_flags": [],
+   "key": "https://liqui-moly.com/en/us/service/rolex-24-at-daytona-experience.html",
+   "source": "freestufftimes",
+   "first_seen": "2026-12-13",
+   "last_seen": "2026-12-13"
+  },
+  "https://contact.mynutramaxlabs.com/champions-trust-2027": {
+   "title": "2027 Champions Trust COSEQUIN Sweepstakes",
+   "source_url": "https://www.freestufftimes.com/contests/13/2027-champions-trust-cosequin-sweepstakes/",
+   "entry_url": "https://contact.mynutramaxlabs.com/champions-trust-2027",
+   "rules_url": null,
+   "ends_guess": "2027-01-04",
+   "ends_text": "Last day to enter: Mon, Jan 4, 2027",
+   "ends_how": "explicit",
+   "frequency_guess": "once",
+   "min_age_guess": null,
+   "value_guess": 4800,
+   "category_guess": "gift_card",
+   "flags": {
+    "us_mentioned": false,
+    "foreign_only": false,
+    "nj_excluded": false,
+    "purchase_required": false,
+    "local_only": false,
+    "social_entry": false
+   },
+   "review_flags": [],
+   "key": "https://contact.mynutramaxlabs.com/champions-trust-2027",
+   "source": "freestufftimes",
+   "first_seen": "2026-12-13",
+   "last_seen": "2026-12-13"
+  },
+  "https://guitarcenter.com/wishlists": {
+   "title": "Guitar Center 2026 Wish List Sweepstakes",
+   "source_url": "https://www.freestufftimes.com/contests/13/guitar-center-2026-wish-list-sweepstakes/",
+   "entry_url": "https://www.guitarcenter.com/wishlists",
+   "rules_url": null,
+   "ends_guess": "2026-12-24",
+   "ends_text": "Last day to enter: Thu, Dec 24",
+   "ends_how": "inferred",
+   "frequency_guess": "once",
+   "min_age_guess": null,
+   "value_guess": 3000,
+   "category_guess": "gift_card",
+   "flags": {
+    "us_mentioned": false,
+    "foreign_only": false,
+    "nj_excluded": false,
+    "purchase_required": false,
+    "local_only": false,
+    "social_entry": false
+   },
+   "review_flags": [
+    "end_date_inferred"
+   ],
+   "key": "https://guitarcenter.com/wishlists",
+   "source": "freestufftimes",
+   "first_seen": "2026-12-13",
+   "last_seen": "2026-12-13"
+  },
+  "https://worldclassantiques.com/information/winter-glow-giveaway-2026": {
+   "title": "World Class Antiques Winter Glow Giveaway 2026",
+   "source_url": "https://www.freestufftimes.com/contests/13/world-class-antiques-winter-glow-giveaway-2026/",
+   "entry_url": "https://worldclassantiques.com/information/winter-glow-giveaway-2026",
+   "rules_url": null,
+   "ends_guess": "2027-01-01",
+   "ends_text": "Last day to enter: Fri, Jan 1, 2027",
+   "ends_how": "explicit",
+   "frequency_guess": "daily",
+   "min_age_guess": null,
+   "value_guess": 3000,
+   "category_guess": "gift_card",
+   "flags": {
+    "us_mentioned": false,
+    "foreign_only": false,
+    "nj_excluded": false,
+    "purchase_required": false,
+    "local_only": false,
+    "social_entry": false
+   },
+   "review_flags": [],
+   "key": "https://worldclassantiques.com/information/winter-glow-giveaway-2026",
+   "source": "freestufftimes",
+   "first_seen": "2026-12-13",
+   "last_seen": "2026-12-13"
+  },
+  "https://fluance.com/contests-giveaways": {
+   "title": "Fluance Anniversary Giveaway",
+   "source_url": "https://www.winprizesonline.com/Fluance-Anniversary-Giveaway/",
+   "entry_url": "https://www.fluance.com/contests-giveaways",
+   "rules_url": null,
+   "ends_guess": "2026-12-20",
+   "ends_text": "Expires\n 12-20-2026",
+   "ends_how": "explicit",
+   "frequency_guess": "daily",
+   "min_age_guess": 18,
+   "value_guess": 70000,
+   "category_guess": "electronics",
+   "flags": {
+    "us_mentioned": false,
+    "foreign_only": false,
+    "nj_excluded": false,
+    "purchase_required": false,
+    "local_only": false,
+    "social_entry": false
+   },
+   "review_flags": [],
+   "key": "https://fluance.com/contests-giveaways",
+   "source": "winprizesonline",
+   "first_seen": "2026-12-13",
+   "last_seen": "2026-12-13"
+  },
   "https://exmark.com/America250": {
    "title": "Exmark Built to Be an American Legend Giveaway",
    "source_url": "https://www.freestufftimes.com/contests/23/exmark-built-to-be-an-american-legend-giveaway/",
@@ -1091,17 +1307,17 @@
    "last_seen": "2026-12-12"
   },
   "https://whiteclaw.com/sweepstakes/wcholiday26": {
-   "title": "WHITE CLAW Hard Seltzer Bring Flavor Home for the Holidays Sweepstakes",
-   "source_url": "https://www.freestufftimes.com/contests/12/white-claw-hard-seltzer-bring-flavor-home-for-the-holidays-sweepstakes/",
+   "title": "White Claw Hard Seltzer Holiday Sweepstakes",
+   "source_url": "https://www.winprizesonline.com/White-Claw-Hard-Seltzer-Holiday-Sweepstakes/",
    "entry_url": "https://www.whiteclaw.com/sweepstakes/wcholiday26",
    "rules_url": null,
    "ends_guess": "2026-12-31",
-   "ends_text": "Last day to enter: Thu, Dec 31",
-   "ends_how": "inferred",
+   "ends_text": "Expires\n 12-31-2026",
+   "ends_how": "explicit",
    "frequency_guess": "daily",
-   "min_age_guess": null,
-   "value_guess": 7500,
-   "category_guess": "gift_card",
+   "min_age_guess": 21,
+   "value_guess": 25000,
+   "category_guess": "cash",
    "flags": {
     "us_mentioned": false,
     "foreign_only": false,
@@ -1110,13 +1326,11 @@
     "local_only": false,
     "social_entry": false
    },
-   "review_flags": [
-    "end_date_inferred"
-   ],
+   "review_flags": [],
    "key": "https://whiteclaw.com/sweepstakes/wcholiday26",
-   "source": "freestufftimes",
+   "source": "winprizesonline",
    "first_seen": "2026-12-12",
-   "last_seen": "2026-12-12"
+   "last_seen": "2026-12-13"
   },
   "https://drink-milk.com/subscribe/holiday-sweepstakes": {
    "title": "American Dairy Association Holiday Giveaway",
@@ -2159,17 +2373,17 @@
    "last_seen": "2026-12-12"
   },
   "https://confluenceoutdoorcanada.com/pages/catch-holiday-giveaway": {
-   "title": "Confluence Outdoor CATCH Holiday Giveaway",
-   "source_url": "https://www.freestufftimes.com/contests/12/confluence-outdoor-catch-holiday-giveaway/",
+   "title": "CATCH Holiday Giveaway",
+   "source_url": "https://www.winprizesonline.com/CATCH-Holiday-Giveaway/",
    "entry_url": "https://confluenceoutdoorcanada.com/pages/catch-holiday-giveaway",
    "rules_url": null,
    "ends_guess": "2026-12-17",
-   "ends_text": "Last day to enter: Thu, Dec 17",
-   "ends_how": "inferred",
-   "frequency_guess": "once",
-   "min_age_guess": null,
-   "value_guess": 3000,
-   "category_guess": "gift_card",
+   "ends_text": "Expires\n 12-17-2026",
+   "ends_how": "explicit",
+   "frequency_guess": "daily",
+   "min_age_guess": 18,
+   "value_guess": 13500,
+   "category_guess": "other",
    "flags": {
     "us_mentioned": false,
     "foreign_only": false,
@@ -2178,13 +2392,11 @@
     "local_only": false,
     "social_entry": false
    },
-   "review_flags": [
-    "end_date_inferred"
-   ],
+   "review_flags": [],
    "key": "https://confluenceoutdoorcanada.com/pages/catch-holiday-giveaway",
-   "source": "freestufftimes",
+   "source": "winprizesonline",
    "first_seen": "2026-12-12",
-   "last_seen": "2026-12-12"
+   "last_seen": "2026-12-13"
   },
   "https://lovetenet.com/pages/christmas-giveaway": {
    "title": "Win the A097 LED Light Therapy Ritual",
