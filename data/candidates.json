@@ -1,7 +1,750 @@
 {
- "updated": "2026-12-14T21:17:02+00:00",
- "count": 1072,
+ "updated": "2026-12-15T11:17:02+00:00",
+ "count": 1058,
  "candidates": {
+  "https://lowes.com/l/about/download-apps": {
+   "title": "Lowe’s Home for the Holidays Sweepstakes",
+   "source_url": "https://www.freestufftimes.com/contests/01/lowes-home-for-the-holidays-sweepstakes/",
+   "entry_url": "https://www.lowes.com/l/about/download-apps",
+   "rules_url": "https://www.lowes.com/pdf/Lowes_Home_for_the_Holidays.pdf",
+   "ends_guess": "2026-12-15",
+   "ends_text": "Last day to enter: Tue, Dec 15",
+   "ends_how": "inferred",
+   "frequency_guess": "once",
+   "min_age_guess": null,
+   "value_guess": 500000,
+   "category_guess": "gift_card",
+   "flags": {
+    "us_mentioned": false,
+    "foreign_only": false,
+    "nj_excluded": false,
+    "purchase_required": false,
+    "local_only": false,
+    "social_entry": false
+   },
+   "review_flags": [
+    "end_date_inferred"
+   ],
+   "key": "https://lowes.com/l/about/download-apps",
+   "source": "freestufftimes",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
+  },
+  "https://app.viralsweep.com/sweeps/full/7bf4d4-244939?framed=1": {
+   "title": "Hala Atcha SUP 86 Giveaway",
+   "source_url": "https://www.freestufftimes.com/contests/15/hala-atcha-sup-86-giveaway/",
+   "entry_url": "https://app.viralsweep.com/sweeps/full/7bf4d4-244939?framed=1",
+   "rules_url": null,
+   "ends_guess": "2026-12-16",
+   "ends_text": "Last day to enter: Wed, Dec 16",
+   "ends_how": "inferred",
+   "frequency_guess": "once",
+   "min_age_guess": null,
+   "value_guess": 3000,
+   "category_guess": "gift_card",
+   "flags": {
+    "us_mentioned": false,
+    "foreign_only": false,
+    "nj_excluded": false,
+    "purchase_required": false,
+    "local_only": false,
+    "social_entry": false
+   },
+   "review_flags": [
+    "end_date_inferred"
+   ],
+   "key": "https://app.viralsweep.com/sweeps/full/7bf4d4-244939?framed=1",
+   "source": "freestufftimes",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
+  },
+  "https://app.viralsweep.com/sweeps/full/db14ad-243861": {
+   "title": "Your Next Great Escape: Costalegre, Mexico Sweepstakes",
+   "source_url": "https://www.freestufftimes.com/contests/15/your-next-great-escape-costalegre-mexico-sweepstakes/",
+   "entry_url": "https://app.viralsweep.com/sweeps/full/db14ad-243861",
+   "rules_url": null,
+   "ends_guess": "2026-12-31",
+   "ends_text": "Last day to enter: Thu, Dec 31",
+   "ends_how": "inferred",
+   "frequency_guess": "once",
+   "min_age_guess": null,
+   "value_guess": 11065,
+   "category_guess": "gift_card",
+   "flags": {
+    "us_mentioned": false,
+    "foreign_only": false,
+    "nj_excluded": false,
+    "purchase_required": false,
+    "local_only": false,
+    "social_entry": false
+   },
+   "review_flags": [
+    "end_date_inferred"
+   ],
+   "key": "https://app.viralsweep.com/sweeps/full/db14ad-243861",
+   "source": "freestufftimes",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
+  },
+  "https://gleam.io/k5OWe/viewsonic-12-days-of-giveaways?gsr=k5OWe-oOhq1n9Puc": {
+   "title": "ViewSonic 12 Days of Giveaways",
+   "source_url": "https://www.freestufftimes.com/contests/15/viewsonic-12-days-of-giveaways/",
+   "entry_url": "https://gleam.io/k5OWe/viewsonic-12-days-of-giveaways?gsr=k5OWe-oOhq1n9Puc",
+   "rules_url": null,
+   "ends_guess": "2026-12-25",
+   "ends_text": "Last day to enter: Fri, Dec 25",
+   "ends_how": "inferred",
+   "frequency_guess": "once",
+   "min_age_guess": null,
+   "value_guess": 3000,
+   "category_guess": "gift_card",
+   "flags": {
+    "us_mentioned": false,
+    "foreign_only": false,
+    "nj_excluded": false,
+    "purchase_required": false,
+    "local_only": false,
+    "social_entry": false
+   },
+   "review_flags": [
+    "end_date_inferred"
+   ],
+   "key": "https://gleam.io/k5OWe/viewsonic-12-days-of-giveaways?gsr=k5OWe-oOhq1n9Puc",
+   "source": "freestufftimes",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
+  },
+  "https://swpp.me/e/kizik": {
+   "title": "Kizik Sweepstakes",
+   "source_url": "https://www.freestufftimes.com/contests/15/kizik-sweepstakes/",
+   "entry_url": "https://swpp.me/e/kizik",
+   "rules_url": null,
+   "ends_guess": "2026-12-21",
+   "ends_text": "Last day to enter: Mon, Dec 21",
+   "ends_how": "inferred",
+   "frequency_guess": "once",
+   "min_age_guess": null,
+   "value_guess": 4800,
+   "category_guess": "gift_card",
+   "flags": {
+    "us_mentioned": false,
+    "foreign_only": false,
+    "nj_excluded": false,
+    "purchase_required": false,
+    "local_only": false,
+    "social_entry": false
+   },
+   "review_flags": [
+    "end_date_inferred"
+   ],
+   "key": "https://swpp.me/e/kizik",
+   "source": "freestufftimes",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
+  },
+  "https://gleam.io/pjSlq/christmas-givaway?gsr=pjSlq-oTvtqzcvA7": {
+   "title": "isinwheel Christmas Giveaway",
+   "source_url": "https://www.freestufftimes.com/contests/15/isinwheel-christmas-giveaway-2/",
+   "entry_url": "https://gleam.io/pjSlq/christmas-givaway?gsr=pjSlq-oTvtqzcvA7",
+   "rules_url": null,
+   "ends_guess": "2026-12-30",
+   "ends_text": "Last day to enter: Wed, Dec 30",
+   "ends_how": "inferred",
+   "frequency_guess": "daily",
+   "min_age_guess": null,
+   "value_guess": 3000,
+   "category_guess": "gift_card",
+   "flags": {
+    "us_mentioned": false,
+    "foreign_only": false,
+    "nj_excluded": false,
+    "purchase_required": false,
+    "local_only": false,
+    "social_entry": false
+   },
+   "review_flags": [
+    "end_date_inferred"
+   ],
+   "key": "https://gleam.io/pjSlq/christmas-givaway?gsr=pjSlq-oTvtqzcvA7",
+   "source": "freestufftimes",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
+  },
+  "https://app.viralsweep.com/sweeps/full/ecff92-244723?framed=1": {
+   "title": "Win a Prize Package of Berkley Baits from Wired2fish",
+   "source_url": "https://www.freestufftimes.com/contests/15/win-a-prize-package-of-berkley-baits-from-wired2fish/",
+   "entry_url": "https://app.viralsweep.com/sweeps/full/ecff92-244723?framed=1",
+   "rules_url": null,
+   "ends_guess": "2026-12-28",
+   "ends_text": "Last day to enter: Mon, Dec 28",
+   "ends_how": "inferred",
+   "frequency_guess": "once",
+   "min_age_guess": null,
+   "value_guess": 3000,
+   "category_guess": "gift_card",
+   "flags": {
+    "us_mentioned": false,
+    "foreign_only": false,
+    "nj_excluded": false,
+    "purchase_required": false,
+    "local_only": false,
+    "social_entry": false
+   },
+   "review_flags": [
+    "end_date_inferred"
+   ],
+   "key": "https://app.viralsweep.com/sweeps/full/ecff92-244723?framed=1",
+   "source": "freestufftimes",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
+  },
+  "https://gleam.io/1qMj9/-win-the-holiday-wellness-winddown-duo-": {
+   "title": "WIN THE HOLIDAY WELLNESS & WIND-DOWN DUO",
+   "source_url": "https://www.freestufftimes.com/contests/15/win-the-holiday-wellness-wind-down-duo/",
+   "entry_url": "https://gleam.io/1qMj9/-win-the-holiday-wellness-winddown-duo-",
+   "rules_url": null,
+   "ends_guess": "2027-01-14",
+   "ends_text": "Last day to enter: Thu, Jan 14, 2027",
+   "ends_how": "explicit",
+   "frequency_guess": "once",
+   "min_age_guess": null,
+   "value_guess": 3000,
+   "category_guess": "gift_card",
+   "flags": {
+    "us_mentioned": false,
+    "foreign_only": false,
+    "nj_excluded": false,
+    "purchase_required": false,
+    "local_only": false,
+    "social_entry": false
+   },
+   "review_flags": [],
+   "key": "https://gleam.io/1qMj9/-win-the-holiday-wellness-winddown-duo-",
+   "source": "freestufftimes",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
+  },
+  "https://gleam.io/C9I1P/12-days-of-christensen-arms-giveaway": {
+   "title": "12 Days of Christensen Arms Giveaway",
+   "source_url": "https://www.freestufftimes.com/contests/15/12-days-of-christensen-arms-giveaway/",
+   "entry_url": "https://gleam.io/C9I1P/12-days-of-christensen-arms-giveaway",
+   "rules_url": null,
+   "ends_guess": "2026-12-25",
+   "ends_text": "Last day to enter: Fri, Dec 25",
+   "ends_how": "inferred",
+   "frequency_guess": "once",
+   "min_age_guess": null,
+   "value_guess": 3000,
+   "category_guess": "gift_card",
+   "flags": {
+    "us_mentioned": false,
+    "foreign_only": false,
+    "nj_excluded": false,
+    "purchase_required": false,
+    "local_only": false,
+    "social_entry": false
+   },
+   "review_flags": [
+    "end_date_inferred"
+   ],
+   "key": "https://gleam.io/C9I1P/12-days-of-christensen-arms-giveaway",
+   "source": "freestufftimes",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
+  },
+  "https://app.viralsweep.com/sweeps/full/5df228-242935?framed=1": {
+   "title": "Liftmas Day Four Adonis Cable Tower Giveaway",
+   "source_url": "https://www.freestufftimes.com/contests/15/liftmas-day-four-adonis-cable-tower-giveaway/",
+   "entry_url": "https://app.viralsweep.com/sweeps/full/5df228-242935?framed=1#f1469637",
+   "rules_url": null,
+   "ends_guess": "2026-12-16",
+   "ends_text": "Last day to enter: Wed, Dec 16",
+   "ends_how": "inferred",
+   "frequency_guess": "once",
+   "min_age_guess": null,
+   "value_guess": 3000,
+   "category_guess": "gift_card",
+   "flags": {
+    "us_mentioned": false,
+    "foreign_only": false,
+    "nj_excluded": false,
+    "purchase_required": false,
+    "local_only": false,
+    "social_entry": false
+   },
+   "review_flags": [
+    "end_date_inferred"
+   ],
+   "key": "https://app.viralsweep.com/sweeps/full/5df228-242935?framed=1",
+   "source": "freestufftimes",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
+  },
+  "https://gleam.io/H43Jq/holiday-sale-2026-giveaway?gsr=H43Jq-pbfEOzJMov": {
+   "title": "Win 1 of 3 $400 HyperX Gaming Bundles",
+   "source_url": "https://www.freestufftimes.com/contests/15/win-1-of-3-400-hyperx-gaming-bundles/",
+   "entry_url": "https://gleam.io/H43Jq/holiday-sale-2026-giveaway?gsr=H43Jq-pbfEOzJMov",
+   "rules_url": null,
+   "ends_guess": "2027-01-08",
+   "ends_text": "Last day to enter: Fri, Jan 8, 2027",
+   "ends_how": "explicit",
+   "frequency_guess": "daily",
+   "min_age_guess": null,
+   "value_guess": 3000,
+   "category_guess": "electronics",
+   "flags": {
+    "us_mentioned": false,
+    "foreign_only": false,
+    "nj_excluded": false,
+    "purchase_required": false,
+    "local_only": false,
+    "social_entry": false
+   },
+   "review_flags": [],
+   "key": "https://gleam.io/H43Jq/holiday-sale-2026-giveaway?gsr=H43Jq-pbfEOzJMov",
+   "source": "freestufftimes",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
+  },
+  "https://gleam.io/9FxYV/croftmas-giveaway-25-pixel-lara-figurines-a-croft-manor-founders-edition": {
+   "title": "Croftmas Giveaway",
+   "source_url": "https://www.freestufftimes.com/contests/15/croftmas-giveaway/",
+   "entry_url": "https://gleam.io/9FxYV/croftmas-giveaway-25-pixel-lara-figurines-a-croft-manor-founders-edition",
+   "rules_url": null,
+   "ends_guess": "2026-12-23",
+   "ends_text": "Last day to enter: Wed, Dec 23",
+   "ends_how": "inferred",
+   "frequency_guess": "daily",
+   "min_age_guess": null,
+   "value_guess": 3000,
+   "category_guess": "gift_card",
+   "flags": {
+    "us_mentioned": false,
+    "foreign_only": false,
+    "nj_excluded": false,
+    "purchase_required": false,
+    "local_only": false,
+    "social_entry": false
+   },
+   "review_flags": [
+    "end_date_inferred"
+   ],
+   "key": "https://gleam.io/9FxYV/croftmas-giveaway-25-pixel-lara-figurines-a-croft-manor-founders-edition",
+   "source": "freestufftimes",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
+  },
+  "https://gleam.io/hbpHY/2026-12-days-to-get-lucky-giveaway?gsr=hbpHY-oLn0N7kxdH": {
+   "title": "2026 12 Days to Get Lucky Giveaway",
+   "source_url": "https://www.freestufftimes.com/contests/15/2026-12-days-to-get-lucky-giveaway/",
+   "entry_url": "https://gleam.io/hbpHY/2026-12-days-to-get-lucky-giveaway?gsr=hbpHY-oLn0N7kxdH",
+   "rules_url": null,
+   "ends_guess": "2026-12-31",
+   "ends_text": "Last day to enter: Thu, Dec 31",
+   "ends_how": "inferred",
+   "frequency_guess": "daily",
+   "min_age_guess": null,
+   "value_guess": 3000,
+   "category_guess": "gift_card",
+   "flags": {
+    "us_mentioned": false,
+    "foreign_only": false,
+    "nj_excluded": false,
+    "purchase_required": false,
+    "local_only": false,
+    "social_entry": false
+   },
+   "review_flags": [
+    "end_date_inferred"
+   ],
+   "key": "https://gleam.io/hbpHY/2026-12-days-to-get-lucky-giveaway?gsr=hbpHY-oLn0N7kxdH",
+   "source": "freestufftimes",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
+  },
+  "https://app.viralsweep.com/sweeps/full/7b5116-244788?framed=1": {
+   "title": "Deck The Halls With A Little Bitta Freedom Giveaway",
+   "source_url": "https://www.freestufftimes.com/contests/15/deck-the-halls-with-a-little-bitta-freedom-giveaway/",
+   "entry_url": "https://app.viralsweep.com/sweeps/full/7b5116-244788?framed=1#f2051267",
+   "rules_url": null,
+   "ends_guess": "2026-12-28",
+   "ends_text": "Last day to enter: Mon, Dec 28",
+   "ends_how": "inferred",
+   "frequency_guess": "once",
+   "min_age_guess": null,
+   "value_guess": 3000,
+   "category_guess": "gift_card",
+   "flags": {
+    "us_mentioned": false,
+    "foreign_only": false,
+    "nj_excluded": false,
+    "purchase_required": false,
+    "local_only": false,
+    "social_entry": false
+   },
+   "review_flags": [
+    "end_date_inferred"
+   ],
+   "key": "https://app.viralsweep.com/sweeps/full/7b5116-244788?framed=1",
+   "source": "freestufftimes",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
+  },
+  "https://sweepwidget.com/c/104296-3bn8kxjm": {
+   "title": "12 Days of Merry Getaways Day 2: Merry Mountain Getaways: Estes Park, CO and Larkspur, CO",
+   "source_url": "https://www.freestufftimes.com/contests/15/12-days-of-merry-getaways-day-2-merry-mountain-getaways-estes-park-co-and-larkspur-co/",
+   "entry_url": "https://sweepwidget.com/c/104296-3bn8kxjm",
+   "rules_url": null,
+   "ends_guess": "2026-12-26",
+   "ends_text": "Last day to enter: Sat, Dec 26",
+   "ends_how": "inferred",
+   "frequency_guess": "once",
+   "min_age_guess": null,
+   "value_guess": 3000,
+   "category_guess": "trip",
+   "flags": {
+    "us_mentioned": false,
+    "foreign_only": false,
+    "nj_excluded": false,
+    "purchase_required": false,
+    "local_only": false,
+    "social_entry": false
+   },
+   "review_flags": [
+    "end_date_inferred"
+   ],
+   "key": "https://sweepwidget.com/c/104296-3bn8kxjm",
+   "source": "freestufftimes",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
+  },
+  "https://gleam.io/9uLKL/12-nights-on-dnd-giveaway-day-12-nectar-classic-memory-foam-mattress": {
+   "title": "Nectar Classic Memory Foam Mattress Giveaway",
+   "source_url": "https://www.freestufftimes.com/contests/15/nectar-classic-memory-foam-mattress-giveaway-2/",
+   "entry_url": "https://gleam.io/9uLKL/12-nights-on-dnd-giveaway-day-12-nectar-classic-memory-foam-mattress",
+   "rules_url": null,
+   "ends_guess": "2026-12-19",
+   "ends_text": "Last day to enter: Sat, Dec 19",
+   "ends_how": "inferred",
+   "frequency_guess": "once",
+   "min_age_guess": null,
+   "value_guess": 3000,
+   "category_guess": "gift_card",
+   "flags": {
+    "us_mentioned": false,
+    "foreign_only": false,
+    "nj_excluded": false,
+    "purchase_required": false,
+    "local_only": false,
+    "social_entry": false
+   },
+   "review_flags": [
+    "end_date_inferred"
+   ],
+   "key": "https://gleam.io/9uLKL/12-nights-on-dnd-giveaway-day-12-nectar-classic-memory-foam-mattress",
+   "source": "freestufftimes",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
+  },
+  "https://gleam.io/zbhBz/-giveaway-a-little-gift-of-confidence-?gsr=zbhBz-p3mSGITBkw": {
+   "title": "Joyshaper Gift of Confidence Giveaway",
+   "source_url": "https://www.freestufftimes.com/contests/15/joyshaper-gift-of-confidence-giveaway/",
+   "entry_url": "https://gleam.io/zbhBz/-giveaway-a-little-gift-of-confidence-?gsr=zbhBz-p3mSGITBkw",
+   "rules_url": null,
+   "ends_guess": "2026-12-28",
+   "ends_text": "Last day to enter: Mon, Dec 28",
+   "ends_how": "inferred",
+   "frequency_guess": "once",
+   "min_age_guess": null,
+   "value_guess": 3000,
+   "category_guess": "gift_card",
+   "flags": {
+    "us_mentioned": false,
+    "foreign_only": false,
+    "nj_excluded": false,
+    "purchase_required": false,
+    "local_only": false,
+    "social_entry": false
+   },
+   "review_flags": [
+    "end_date_inferred"
+   ],
+   "key": "https://gleam.io/zbhBz/-giveaway-a-little-gift-of-confidence-?gsr=zbhBz-p3mSGITBkw",
+   "source": "freestufftimes",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
+  },
+  "https://gleam.io/CIQ6F/fast-1x-rifle-sight-launch-giveaway?gsr=CIQ6F-p6UrbO9Na6": {
+   "title": "Fast 1X Rifle Sight Launch Giveaway",
+   "source_url": "https://www.freestufftimes.com/contests/15/fast-1x-rifle-sight-launch-giveaway-2/",
+   "entry_url": "https://gleam.io/CIQ6F/fast-1x-rifle-sight-launch-giveaway?gsr=CIQ6F-p6UrbO9Na6",
+   "rules_url": null,
+   "ends_guess": "2026-12-27",
+   "ends_text": "Last day to enter: Sun, Dec 27",
+   "ends_how": "inferred",
+   "frequency_guess": "once",
+   "min_age_guess": null,
+   "value_guess": 3000,
+   "category_guess": "gift_card",
+   "flags": {
+    "us_mentioned": false,
+    "foreign_only": false,
+    "nj_excluded": false,
+    "purchase_required": false,
+    "local_only": false,
+    "social_entry": false
+   },
+   "review_flags": [
+    "end_date_inferred",
+    "excluded_prize_hint"
+   ],
+   "key": "https://gleam.io/CIQ6F/fast-1x-rifle-sight-launch-giveaway?gsr=CIQ6F-p6UrbO9Na6",
+   "source": "freestufftimes",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
+  },
+  "https://app.viralsweep.com/sweeps/full/15502d-244524?framed=1": {
+   "title": "WIN THE TIER 1 TACTICAL BUILD FROM THE FILM",
+   "source_url": "https://www.freestufftimes.com/contests/15/win-the-tier-1-tactical-build-from-the-film/",
+   "entry_url": "https://app.viralsweep.com/sweeps/full/15502d-244524?framed=1#f1482993",
+   "rules_url": null,
+   "ends_guess": "2027-01-21",
+   "ends_text": "Last day to enter: Thu, Jan 21, 2027",
+   "ends_how": "explicit",
+   "frequency_guess": "once",
+   "min_age_guess": null,
+   "value_guess": 3000,
+   "category_guess": "electronics",
+   "flags": {
+    "us_mentioned": true,
+    "foreign_only": false,
+    "nj_excluded": false,
+    "purchase_required": false,
+    "local_only": false,
+    "social_entry": false
+   },
+   "review_flags": [],
+   "key": "https://app.viralsweep.com/sweeps/full/15502d-244524?framed=1",
+   "source": "freestufftimes",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
+  },
+  "https://gleam.io/BZiZg/griswold-family-christmas-giveaway-fancy-eddie?gsr=BZiZg-p6aU4paigY": {
+   "title": "Griswold Family Christmas Fancy Eddie Giveaway",
+   "source_url": "https://www.freestufftimes.com/contests/15/griswold-family-christmas-fancy-eddie-giveaway-3/",
+   "entry_url": "https://gleam.io/BZiZg/griswold-family-christmas-giveaway-fancy-eddie?gsr=BZiZg-p6aU4paigY",
+   "rules_url": null,
+   "ends_guess": "2026-12-23",
+   "ends_text": "Last day to enter: Wed, Dec 23",
+   "ends_how": "inferred",
+   "frequency_guess": "once",
+   "min_age_guess": null,
+   "value_guess": 3000,
+   "category_guess": "gift_card",
+   "flags": {
+    "us_mentioned": false,
+    "foreign_only": false,
+    "nj_excluded": false,
+    "purchase_required": false,
+    "local_only": false,
+    "social_entry": false
+   },
+   "review_flags": [
+    "end_date_inferred"
+   ],
+   "key": "https://gleam.io/BZiZg/griswold-family-christmas-giveaway-fancy-eddie?gsr=BZiZg-p6aU4paigY",
+   "source": "freestufftimes",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
+  },
+  "https://gleam.io/GJKKh/ultrean-christmas-giveaway-?gsr=GJKKh-paVlPqBDy6": {
+   "title": "Ultrean Christmas Giveaway",
+   "source_url": "https://www.freestufftimes.com/contests/15/ultrean-christmas-giveaway/",
+   "entry_url": "https://gleam.io/GJKKh/ultrean-christmas-giveaway-?gsr=GJKKh-paVlPqBDy6",
+   "rules_url": null,
+   "ends_guess": "2026-12-21",
+   "ends_text": "Last day to enter: Mon, Dec 21",
+   "ends_how": "inferred",
+   "frequency_guess": "once",
+   "min_age_guess": null,
+   "value_guess": 3000,
+   "category_guess": "gift_card",
+   "flags": {
+    "us_mentioned": false,
+    "foreign_only": false,
+    "nj_excluded": false,
+    "purchase_required": false,
+    "local_only": false,
+    "social_entry": false
+   },
+   "review_flags": [
+    "end_date_inferred"
+   ],
+   "key": "https://gleam.io/GJKKh/ultrean-christmas-giveaway-?gsr=GJKKh-paVlPqBDy6",
+   "source": "freestufftimes",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
+  },
+  "https://signup.flyfrontier.com/tis-the-season-to-gowild-sweepstakes": {
+   "title": "Frontier GoWild Holiday Giveaway",
+   "source_url": "https://www.freestufftimes.com/contests/15/frontier-gowild-holiday-giveaway/",
+   "entry_url": "https://signup.flyfrontier.com/tis-the-season-to-gowild-sweepstakes",
+   "rules_url": null,
+   "ends_guess": "2026-12-18",
+   "ends_text": "Last day to enter: Fri, Dec 18",
+   "ends_how": "inferred",
+   "frequency_guess": "daily",
+   "min_age_guess": null,
+   "value_guess": 3645,
+   "category_guess": "gift_card",
+   "flags": {
+    "us_mentioned": false,
+    "foreign_only": false,
+    "nj_excluded": false,
+    "purchase_required": false,
+    "local_only": false,
+    "social_entry": false
+   },
+   "review_flags": [
+    "end_date_inferred"
+   ],
+   "key": "https://signup.flyfrontier.com/tis-the-season-to-gowild-sweepstakes",
+   "source": "freestufftimes",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
+  },
+  "https://espnsweeps.v.org/": {
+   "title": "The V Foundation Victory Challenge Super Bowl LXI Sweepstakes",
+   "source_url": "https://www.freestufftimes.com/contests/15/the-v-foundation-victory-challenge-super-bowl-lxi-sweepstakes/",
+   "entry_url": "https://espnsweeps.v.org/",
+   "rules_url": null,
+   "ends_guess": "2027-01-14",
+   "ends_text": "Last day to enter: Thu, Jan 14, 2027",
+   "ends_how": "explicit",
+   "frequency_guess": "daily",
+   "min_age_guess": null,
+   "value_guess": 34200,
+   "category_guess": "gift_card",
+   "flags": {
+    "us_mentioned": false,
+    "foreign_only": false,
+    "nj_excluded": false,
+    "purchase_required": false,
+    "local_only": false,
+    "social_entry": false
+   },
+   "review_flags": [],
+   "key": "https://espnsweeps.v.org/",
+   "source": "freestufftimes",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
+  },
+  "https://techniksusa.com/ga2026": {
+   "title": "Win a $1,000 Airline Voucher, $1,000 Hotel Voucher, $500 Visa Gift Card & More!",
+   "source_url": "https://thefreebieguy.com/sweepstakes/win-a-1000-airline-voucher-1000-hotel-voucher-500-visa-gift-card-more/",
+   "entry_url": "https://www.techniksusa.com/ga2026",
+   "rules_url": null,
+   "ends_guess": "2026-12-19",
+   "ends_text": "ENDING – \nDecember 19, 2026",
+   "ends_how": "explicit",
+   "frequency_guess": "once",
+   "min_age_guess": 18,
+   "value_guess": 1000,
+   "category_guess": "gift_card",
+   "flags": {
+    "us_mentioned": true,
+    "foreign_only": false,
+    "nj_excluded": false,
+    "purchase_required": false,
+    "local_only": false,
+    "social_entry": false
+   },
+   "review_flags": [],
+   "key": "https://techniksusa.com/ga2026",
+   "source": "thefreebieguy",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
+  },
+  "https://insp.com/sweepstakes": {
+   "title": "INSP Stash of Cash Sweepstakes",
+   "source_url": "https://www.winprizesonline.com/INSP-Stash-of-Cash-Sweepstakes/",
+   "entry_url": "https://www.insp.com/sweepstakes/",
+   "rules_url": null,
+   "ends_guess": "2027-02-01",
+   "ends_text": "Expires\n 02-01-2027",
+   "ends_how": "explicit",
+   "frequency_guess": "daily",
+   "min_age_guess": 18,
+   "value_guess": 4582,
+   "category_guess": "cash",
+   "flags": {
+    "us_mentioned": false,
+    "foreign_only": false,
+    "nj_excluded": false,
+    "purchase_required": false,
+    "local_only": false,
+    "social_entry": false
+   },
+   "review_flags": [],
+   "key": "https://insp.com/sweepstakes",
+   "source": "winprizesonline",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
+  },
+  "https://burlymangranola.com/pages/win": {
+   "title": "Burlyman Granola Holiday Giveaway",
+   "source_url": "https://www.winprizesonline.com/Burlyman-Granola-Holiday-Giveaway/",
+   "entry_url": "https://burlymangranola.com/pages/win",
+   "rules_url": null,
+   "ends_guess": "2026-12-24",
+   "ends_text": "Expires\n 12-24-2026",
+   "ends_how": "explicit",
+   "frequency_guess": "daily",
+   "min_age_guess": 18,
+   "value_guess": 155250,
+   "category_guess": "other",
+   "flags": {
+    "us_mentioned": false,
+    "foreign_only": false,
+    "nj_excluded": false,
+    "purchase_required": false,
+    "local_only": false,
+    "social_entry": false
+   },
+   "review_flags": [],
+   "key": "https://burlymangranola.com/pages/win",
+   "source": "winprizesonline",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
+  },
+  "https://wired2fish.com/giveaways/win-this-berkley-prize-package-from-wired2fish": {
+   "title": "Wired2Fish Berkley Sweepstakes",
+   "source_url": "https://www.winprizesonline.com/Wired2Fish-Berkley-Sweepstakes/",
+   "entry_url": "https://www.wired2fish.com/giveaways/win-this-berkley-prize-package-from-wired2fish",
+   "rules_url": null,
+   "ends_guess": "2026-12-28",
+   "ends_text": "Expires\n 12-28-2026",
+   "ends_how": "explicit",
+   "frequency_guess": "daily",
+   "min_age_guess": 18,
+   "value_guess": 12998,
+   "category_guess": "other",
+   "flags": {
+    "us_mentioned": false,
+    "foreign_only": true,
+    "nj_excluded": false,
+    "purchase_required": false,
+    "local_only": false,
+    "social_entry": false
+   },
+   "review_flags": [
+    "foreign_only"
+   ],
+   "key": "https://wired2fish.com/giveaways/win-this-berkley-prize-package-from-wired2fish",
+   "source": "winprizesonline",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
+  },
   "https://gleam.io/U3krl/recoils-22-days-of-christmas-giveaways-day-13-flux-defense": {
    "title": "RECOIL’s 22 Days of Christmas Flux Defense Giveaway",
    "source_url": "https://www.freestufftimes.com/contests/14/recoils-22-days-of-christmas-flux-defense-giveaway/",
@@ -657,32 +1400,32 @@
    "last_seen": "2026-12-14"
   },
   "https://ojcommerce.com/sweepstakes": {
-   "title": "OJCommerce Christmas Tree Sweepstakes",
-   "source_url": "https://www.freestufftimes.com/contests/14/ojcommerce-christmas-tree-sweepstakes-2/",
+   "title": "Darla Snowy Christmas Tree Giveaway",
+   "source_url": "https://www.winprizesonline.com/Darla-Snowy-Christmas-Tree-Giveaway/",
    "entry_url": "https://www.ojcommerce.com/sweepstakes",
    "rules_url": null,
    "ends_guess": "2026-12-18",
-   "ends_text": "Last day to enter: Fri, Dec 18",
-   "ends_how": "inferred",
-   "frequency_guess": "once",
-   "min_age_guess": null,
-   "value_guess": 3000,
-   "category_guess": "gift_card",
+   "ends_text": "Expires\n 12-18-2026",
+   "ends_how": "explicit",
+   "frequency_guess": "daily",
+   "min_age_guess": 18,
+   "value_guess": 155250,
+   "category_guess": "other",
    "flags": {
     "us_mentioned": false,
-    "foreign_only": false,
+    "foreign_only": true,
     "nj_excluded": false,
     "purchase_required": false,
     "local_only": false,
     "social_entry": false
    },
    "review_flags": [
-    "end_date_inferred"
+    "foreign_only"
    ],
    "key": "https://ojcommerce.com/sweepstakes",
-   "source": "freestufftimes",
+   "source": "winprizesonline",
    "first_seen": "2026-12-14",
-   "last_seen": "2026-12-14"
+   "last_seen": "2026-12-15"
   },
   "https://tylerscoffees.com/pages/12-days-of-christmas-giveaway": {
    "title": "Tylers Coffee 12 Days of Christmas Giveaway",
@@ -898,34 +1641,6 @@
    "first_seen": "2026-12-13",
    "last_seen": "2026-12-13"
   },
-  "https://justingaffrey.com/pages/12-days-giveaway": {
-   "title": "Justin Gaffrey Gallery 12 Days of Justin Giveaway",
-   "source_url": "https://www.freestufftimes.com/contests/13/justin-gaffrey-gallery-12-days-of-justin-giveaway/",
-   "entry_url": "https://justingaffrey.com/pages/12-days-giveaway",
-   "rules_url": null,
-   "ends_guess": "2026-12-14",
-   "ends_text": "Last day to enter: Mon, Dec 14",
-   "ends_how": "inferred",
-   "frequency_guess": "once",
-   "min_age_guess": null,
-   "value_guess": 3000,
-   "category_guess": "gift_card",
-   "flags": {
-    "us_mentioned": false,
-    "foreign_only": false,
-    "nj_excluded": false,
-    "purchase_required": false,
-    "local_only": false,
-    "social_entry": false
-   },
-   "review_flags": [
-    "end_date_inferred"
-   ],
-   "key": "https://justingaffrey.com/pages/12-days-giveaway",
-   "source": "freestufftimes",
-   "first_seen": "2026-12-13",
-   "last_seen": "2026-12-13"
-  },
   "https://bowmarnutrition.com/pages/12-days-of-bowmar-giveaway": {
    "title": "12 Days of Bowmar Giveaways",
    "source_url": "https://www.freestufftimes.com/contests/13/12-days-of-bowmar-giveaways/",
@@ -955,60 +1670,58 @@
    "last_seen": "2026-12-13"
   },
   "https://prioritybicycles.com/pages/ride-it-forward-duzer-giveaway_fall2026": {
-   "title": "Priority Bicycles Ride It Forward Giveaway",
-   "source_url": "https://www.freestufftimes.com/contests/13/priority-bicycles-ride-it-forward-giveaway/",
+   "title": "Ride it Forward Giveaway",
+   "source_url": "https://www.winprizesonline.com/Ride-it-Forward-Giveaway/",
    "entry_url": "https://www.prioritybicycles.com/pages/ride-it-forward-duzer-giveaway_fall2026",
    "rules_url": null,
    "ends_guess": "2026-12-21",
-   "ends_text": "Last day to enter: Mon, Dec 21",
-   "ends_how": "inferred",
-   "frequency_guess": "once",
-   "min_age_guess": null,
-   "value_guess": 3000,
-   "category_guess": "gift_card",
+   "ends_text": "Expires\n 12-21-2026",
+   "ends_how": "explicit",
+   "frequency_guess": "daily",
+   "min_age_guess": 18,
+   "value_guess": 155250,
+   "category_guess": "other",
    "flags": {
     "us_mentioned": false,
-    "foreign_only": false,
+    "foreign_only": true,
     "nj_excluded": false,
     "purchase_required": false,
     "local_only": false,
     "social_entry": false
    },
    "review_flags": [
-    "end_date_inferred"
+    "foreign_only"
    ],
    "key": "https://prioritybicycles.com/pages/ride-it-forward-duzer-giveaway_fall2026",
-   "source": "freestufftimes",
+   "source": "winprizesonline",
    "first_seen": "2026-12-13",
-   "last_seen": "2026-12-13"
+   "last_seen": "2026-12-15"
   },
   "https://swimsuit.si.com/12-days-of-swimsuit-sweepstakes": {
-   "title": "12 Days of SI Swimsuit Sweepstakes",
-   "source_url": "https://www.freestufftimes.com/contests/13/12-days-of-si-swimsuit-sweepstakes/",
+   "title": "Win a Prize Package Worth Up to $10,000 in the Sports Illustrated 12 Days of Swimsuit Sweepstakes!",
+   "source_url": "https://thefreebieguy.com/sweepstakes/win-a-prize-package-worth-up-to-10000-in-the-sports-illustrated-12-days-of-swimsuit-sweepstakes/",
    "entry_url": "https://swimsuit.si.com/12-days-of-swimsuit-sweepstakes",
    "rules_url": null,
    "ends_guess": "2026-12-31",
-   "ends_text": "Last day to enter: Thu, Dec 31",
-   "ends_how": "inferred",
+   "ends_text": "ENDING – \nDecember 31, 2026",
+   "ends_how": "explicit",
    "frequency_guess": "daily",
-   "min_age_guess": null,
+   "min_age_guess": 18,
    "value_guess": 10000,
-   "category_guess": "gift_card",
+   "category_guess": "cash",
    "flags": {
-    "us_mentioned": false,
+    "us_mentioned": true,
     "foreign_only": false,
     "nj_excluded": false,
     "purchase_required": false,
     "local_only": false,
     "social_entry": false
    },
-   "review_flags": [
-    "end_date_inferred"
-   ],
+   "review_flags": [],
    "key": "https://swimsuit.si.com/12-days-of-swimsuit-sweepstakes",
-   "source": "freestufftimes",
+   "source": "thefreebieguy",
    "first_seen": "2026-12-13",
-   "last_seen": "2026-12-13"
+   "last_seen": "2026-12-15"
   },
   "https://gethushin.com/pages/giveaway": {
    "title": "PEAX Backcountry Gear Giveaway",
@@ -1686,34 +2399,6 @@
    "first_seen": "2026-12-13",
    "last_seen": "2026-12-13"
   },
-  "https://sweepwidget.com/c/103946-zj2u01b5": {
-   "title": "MOZA x Assetto Corsa Rally Giveaway",
-   "source_url": "https://www.freestufftimes.com/contests/13/moza-x-assetto-corsa-rally-giveaway/",
-   "entry_url": "https://sweepwidget.com/c/103946-zj2u01b5",
-   "rules_url": null,
-   "ends_guess": "2026-12-14",
-   "ends_text": "Last day to enter: Mon, Dec 14",
-   "ends_how": "inferred",
-   "frequency_guess": "once",
-   "min_age_guess": null,
-   "value_guess": 3000,
-   "category_guess": "gift_card",
-   "flags": {
-    "us_mentioned": false,
-    "foreign_only": false,
-    "nj_excluded": false,
-    "purchase_required": false,
-    "local_only": false,
-    "social_entry": false
-   },
-   "review_flags": [
-    "end_date_inferred"
-   ],
-   "key": "https://sweepwidget.com/c/103946-zj2u01b5",
-   "source": "freestufftimes",
-   "first_seen": "2026-12-13",
-   "last_seen": "2026-12-13"
-  },
   "https://gleam.io/HJ6AH/win-the-new-bob-and-brad-thermored-foot-massager": {
    "title": "Win A New Bob and Brad ThermoRed Foot Massager",
    "source_url": "https://www.freestufftimes.com/contests/13/win-a-new-bob-and-brad-thermored-foot-massager/",
@@ -1792,60 +2477,6 @@
     "end_date_inferred"
    ],
    "key": "https://gleam.io/srlkn/30-days-of-peepsmas-giving-back-to-the-community",
-   "source": "freestufftimes",
-   "first_seen": "2026-12-13",
-   "last_seen": "2026-12-13"
-  },
-  "https://app.viralsweep.com/sweeps/full/1295a1-244106?framed=1": {
-   "title": "Free Year of MALK Sweepstakes!",
-   "source_url": "https://thefreebieguy.com/sweepstakes/free-year-of-malk-sweepstakes/",
-   "entry_url": "https://app.viralsweep.com/sweeps/full/1295a1-244106?framed=1",
-   "rules_url": null,
-   "ends_guess": "2026-12-14",
-   "ends_text": "ENDING – \nDecember 14, 2026",
-   "ends_how": "explicit",
-   "frequency_guess": "once",
-   "min_age_guess": 18,
-   "value_guess": 5,
-   "category_guess": "cash",
-   "flags": {
-    "us_mentioned": true,
-    "foreign_only": false,
-    "nj_excluded": false,
-    "purchase_required": false,
-    "local_only": false,
-    "social_entry": false
-   },
-   "review_flags": [],
-   "key": "https://app.viralsweep.com/sweeps/full/1295a1-244106?framed=1",
-   "source": "thefreebieguy",
-   "first_seen": "2026-12-13",
-   "last_seen": "2026-12-14"
-  },
-  "https://app.viralsweep.com/sweeps/full/89452a-242932?framed=1": {
-   "title": "Liftmas Day Two Giveaway",
-   "source_url": "https://www.freestufftimes.com/contests/13/liftmas-day-two-giveaway/",
-   "entry_url": "https://app.viralsweep.com/sweeps/full/89452a-242932?framed=1#f1658441",
-   "rules_url": null,
-   "ends_guess": "2026-12-14",
-   "ends_text": "Last day to enter: Mon, Dec 14",
-   "ends_how": "inferred",
-   "frequency_guess": "once",
-   "min_age_guess": null,
-   "value_guess": 3000,
-   "category_guess": "gift_card",
-   "flags": {
-    "us_mentioned": false,
-    "foreign_only": false,
-    "nj_excluded": false,
-    "purchase_required": false,
-    "local_only": false,
-    "social_entry": false
-   },
-   "review_flags": [
-    "end_date_inferred"
-   ],
-   "key": "https://app.viralsweep.com/sweeps/full/89452a-242932?framed=1",
    "source": "freestufftimes",
    "first_seen": "2026-12-13",
    "last_seen": "2026-12-13"
@@ -2063,8 +2694,8 @@
    "last_seen": "2026-12-12"
   },
   "https://gleam.io/gqmoT/fluance-holiday-giveaway-2026-rt85": {
-   "title": "Fluance Turntable Giveaway",
-   "source_url": "https://www.freestufftimes.com/contests/12/fluance-turntable-giveaway/",
+   "title": "Fluance Turntable Sweepstakes",
+   "source_url": "https://www.freestufftimes.com/contests/15/fluance-turntable-sweepstakes/",
    "entry_url": "https://gleam.io/gqmoT/fluance-holiday-giveaway-2026-rt85",
    "rules_url": null,
    "ends_guess": "2026-12-20",
@@ -2088,7 +2719,7 @@
    "key": "https://gleam.io/gqmoT/fluance-holiday-giveaway-2026-rt85",
    "source": "freestufftimes",
    "first_seen": "2026-12-12",
-   "last_seen": "2026-12-12"
+   "last_seen": "2026-12-15"
   },
   "https://budlight.com/UFCfightnight": {
    "title": "Bud Light Make UFC Fight Night Official Sweepstakes",
@@ -2554,34 +3185,6 @@
    "first_seen": "2026-12-12",
    "last_seen": "2026-12-12"
   },
-  "https://gleam.io/9aF3x/msi-x-red-bull-home-ground-2026-giveaway?gsr=9aF3x-oDmg8G1wMc": {
-   "title": "MSI x Red Bull Home Ground 2026 Giveaway",
-   "source_url": "https://www.freestufftimes.com/contests/12/msi-x-red-bull-home-ground-2026-giveaway/",
-   "entry_url": "https://gleam.io/9aF3x/msi-x-red-bull-home-ground-2026-giveaway?gsr=9aF3x-oDmg8G1wMc",
-   "rules_url": null,
-   "ends_guess": "2026-12-14",
-   "ends_text": "Last day to enter: Mon, Dec 14",
-   "ends_how": "inferred",
-   "frequency_guess": "daily",
-   "min_age_guess": null,
-   "value_guess": 3000,
-   "category_guess": "gift_card",
-   "flags": {
-    "us_mentioned": false,
-    "foreign_only": false,
-    "nj_excluded": false,
-    "purchase_required": false,
-    "local_only": false,
-    "social_entry": false
-   },
-   "review_flags": [
-    "end_date_inferred"
-   ],
-   "key": "https://gleam.io/9aF3x/msi-x-red-bull-home-ground-2026-giveaway?gsr=9aF3x-oDmg8G1wMc",
-   "source": "freestufftimes",
-   "first_seen": "2026-12-12",
-   "last_seen": "2026-12-12"
-  },
   "https://gleam.io/oRXOE/enginelabs-engine-giveaway-presented-by-summit-racing?gsr=oRXOE-oT3yTNwKj1": {
    "title": "Summit EngineLabs Engine Giveaway",
    "source_url": "https://www.freestufftimes.com/contests/12/summit-enginelabs-engine-giveaway/",
@@ -2684,34 +3287,6 @@
    },
    "review_flags": [],
    "key": "https://sweepwidget.com/c/103908-wuzcseio",
-   "source": "freestufftimes",
-   "first_seen": "2026-12-12",
-   "last_seen": "2026-12-12"
-  },
-  "https://gleam.io/SANp3/rog-christmas-calendar-2026-day-12": {
-   "title": "ROG Christmas Giveaway DAY 12",
-   "source_url": "https://www.freestufftimes.com/contests/12/rog-christmas-giveaway-day-12/",
-   "entry_url": "https://gleam.io/SANp3/rog-christmas-calendar-2026-day-12",
-   "rules_url": null,
-   "ends_guess": "2026-12-14",
-   "ends_text": "Last day to enter: Mon, Dec 14",
-   "ends_how": "inferred",
-   "frequency_guess": "once",
-   "min_age_guess": null,
-   "value_guess": 3000,
-   "category_guess": "gift_card",
-   "flags": {
-    "us_mentioned": false,
-    "foreign_only": false,
-    "nj_excluded": false,
-    "purchase_required": false,
-    "local_only": false,
-    "social_entry": false
-   },
-   "review_flags": [
-    "end_date_inferred"
-   ],
-   "key": "https://gleam.io/SANp3/rog-christmas-calendar-2026-day-12",
    "source": "freestufftimes",
    "first_seen": "2026-12-12",
    "last_seen": "2026-12-12"
@@ -3456,34 +4031,6 @@
     "end_date_inferred"
    ],
    "key": "https://gleam.io/Qup1b/rays-2026-holiday-xbox-giveaway",
-   "source": "freestufftimes",
-   "first_seen": "2026-12-11",
-   "last_seen": "2026-12-11"
-  },
-  "https://gleam.io/YvHuk/christmas-giveaway": {
-   "title": "Happyrun Christmas Giveaway",
-   "source_url": "https://www.freestufftimes.com/contests/11/happyrun-christmas-giveaway/",
-   "entry_url": "https://gleam.io/YvHuk/christmas-giveaway",
-   "rules_url": null,
-   "ends_guess": "2026-12-14",
-   "ends_text": "Last day to enter: Mon, Dec 14",
-   "ends_how": "inferred",
-   "frequency_guess": "once",
-   "min_age_guess": null,
-   "value_guess": 5000,
-   "category_guess": "gift_card",
-   "flags": {
-    "us_mentioned": true,
-    "foreign_only": false,
-    "nj_excluded": false,
-    "purchase_required": false,
-    "local_only": false,
-    "social_entry": false
-   },
-   "review_flags": [
-    "end_date_inferred"
-   ],
-   "key": "https://gleam.io/YvHuk/christmas-giveaway",
    "source": "freestufftimes",
    "first_seen": "2026-12-11",
    "last_seen": "2026-12-11"
@@ -4385,34 +4932,6 @@
    "first_seen": "2026-12-10",
    "last_seen": "2026-12-10"
   },
-  "https://gleam.io/8bLYW/recoils-22-days-of-christmas-giveaways-day-8-kershaw-knives": {
-   "title": "RECOIL’s 22 Days of Christmas Kershaw Knives Giveaway",
-   "source_url": "https://www.freestufftimes.com/contests/10/recoils-22-days-of-christmas-kershaw-knives-giveaway/",
-   "entry_url": "https://gleam.io/8bLYW/recoils-22-days-of-christmas-giveaways-day-8-kershaw-knives",
-   "rules_url": null,
-   "ends_guess": "2026-12-14",
-   "ends_text": "Last day to enter: Mon, Dec 14",
-   "ends_how": "inferred",
-   "frequency_guess": "once",
-   "min_age_guess": null,
-   "value_guess": 3000,
-   "category_guess": "gift_card",
-   "flags": {
-    "us_mentioned": false,
-    "foreign_only": false,
-    "nj_excluded": false,
-    "purchase_required": false,
-    "local_only": false,
-    "social_entry": false
-   },
-   "review_flags": [
-    "end_date_inferred"
-   ],
-   "key": "https://gleam.io/8bLYW/recoils-22-days-of-christmas-giveaways-day-8-kershaw-knives",
-   "source": "freestufftimes",
-   "first_seen": "2026-12-10",
-   "last_seen": "2026-12-10"
-  },
   "https://gleam.io/fqRim/shunnarahs-football-giveaway": {
    "title": "Shunnarah's Football Giveaway",
    "source_url": "https://www.freestufftimes.com/contests/10/shunnarahs-football-giveaway/",
@@ -4796,34 +5315,6 @@
    "first_seen": "2026-12-10",
    "last_seen": "2026-12-10"
   },
-  "https://gleam.io/hbXwt/snow-much-crunch-1000-gift-card-giveaway": {
-   "title": "Snow Much Crunch $1,000 Gift Card Giveaway",
-   "source_url": "https://www.freestufftimes.com/contests/10/snow-much-crunch-1000-gift-card-giveaway/",
-   "entry_url": "https://gleam.io/hbXwt/snow-much-crunch-1000-gift-card-giveaway",
-   "rules_url": null,
-   "ends_guess": "2026-12-14",
-   "ends_text": "Last day to enter: Mon, Dec 14",
-   "ends_how": "inferred",
-   "frequency_guess": "once",
-   "min_age_guess": null,
-   "value_guess": 3000,
-   "category_guess": "gift_card",
-   "flags": {
-    "us_mentioned": false,
-    "foreign_only": false,
-    "nj_excluded": false,
-    "purchase_required": false,
-    "local_only": false,
-    "social_entry": false
-   },
-   "review_flags": [
-    "end_date_inferred"
-   ],
-   "key": "https://gleam.io/hbXwt/snow-much-crunch-1000-gift-card-giveaway",
-   "source": "freestufftimes",
-   "first_seen": "2026-12-10",
-   "last_seen": "2026-12-10"
-  },
   "https://gleam.io/mCOKy/crownful-x-nutriscale-christmas-giveaway-": {
    "title": "Crownful x Nutriscale Christmas Giveaway",
    "source_url": "https://www.freestufftimes.com/contests/10/crownful-x-nutriscale-christmas-giveaway/",
@@ -5038,34 +5529,6 @@
    },
    "review_flags": [],
    "key": "https://sweepwidget.com/c/103895-soxruite/wo4zg8-103895",
-   "source": "freestufftimes",
-   "first_seen": "2026-12-10",
-   "last_seen": "2026-12-10"
-  },
-  "https://gleam.io/GIxmk/aimcontrollers-ig-giveaway": {
-   "title": "AimControllers IG Giveaway",
-   "source_url": "https://www.freestufftimes.com/contests/10/aimcontrollers-ig-giveaway/",
-   "entry_url": "https://gleam.io/GIxmk/aimcontrollers-ig-giveaway",
-   "rules_url": null,
-   "ends_guess": "2026-12-14",
-   "ends_text": "Last day to enter: Mon, Dec 14",
-   "ends_how": "inferred",
-   "frequency_guess": "once",
-   "min_age_guess": null,
-   "value_guess": 3000,
-   "category_guess": "gift_card",
-   "flags": {
-    "us_mentioned": false,
-    "foreign_only": false,
-    "nj_excluded": false,
-    "purchase_required": false,
-    "local_only": false,
-    "social_entry": false
-   },
-   "review_flags": [
-    "end_date_inferred"
-   ],
-   "key": "https://gleam.io/GIxmk/aimcontrollers-ig-giveaway",
    "source": "freestufftimes",
    "first_seen": "2026-12-10",
    "last_seen": "2026-12-10"
@@ -6260,34 +6723,6 @@
    "first_seen": "2026-12-09",
    "last_seen": "2026-12-09"
   },
-  "https://gleam.io/WXdi2/knife-before-christmas-cobratec-otf-scalpel-60?gsr=WXdi2-pr8OnbbC3b": {
-   "title": "Knife Before Christmas CobraTec OTF Scalpel 60 Giveaway",
-   "source_url": "https://www.freestufftimes.com/contests/09/knife-before-christmas-cobratec-otf-scalpel-60-giveaway/",
-   "entry_url": "https://gleam.io/WXdi2/knife-before-christmas-cobratec-otf-scalpel-60?gsr=WXdi2-pr8OnbbC3b",
-   "rules_url": null,
-   "ends_guess": "2026-12-14",
-   "ends_text": "Last day to enter: Mon, Dec 14",
-   "ends_how": "inferred",
-   "frequency_guess": "daily",
-   "min_age_guess": null,
-   "value_guess": 3000,
-   "category_guess": "gift_card",
-   "flags": {
-    "us_mentioned": false,
-    "foreign_only": false,
-    "nj_excluded": false,
-    "purchase_required": false,
-    "local_only": false,
-    "social_entry": false
-   },
-   "review_flags": [
-    "end_date_inferred"
-   ],
-   "key": "https://gleam.io/WXdi2/knife-before-christmas-cobratec-otf-scalpel-60?gsr=WXdi2-pr8OnbbC3b",
-   "source": "freestufftimes",
-   "first_seen": "2026-12-09",
-   "last_seen": "2026-12-09"
-  },
   "https://gleam.io/OhG5B/monvane-holiday-cozy-corner-modular-sofa-giveaway": {
    "title": "Monvane Holiday Cozy Corner Modular Sofa Giveaway",
    "source_url": "https://www.freestufftimes.com/contests/09/monvane-holiday-cozy-corner-modular-sofa-giveaway/",
@@ -6372,34 +6807,6 @@
    "first_seen": "2026-12-09",
    "last_seen": "2026-12-09"
   },
-  "https://gleam.io/dHVrH/jf-christmas-flag-weekly-giveaway-122026?gsr=dHVrH-oHTwwQy5ZA": {
-   "title": "Just for Fun Flags Christmas Flag Giveaway",
-   "source_url": "https://www.freestufftimes.com/contests/09/just-for-fun-flags-christmas-flag-giveaway/",
-   "entry_url": "https://gleam.io/dHVrH/jf-christmas-flag-weekly-giveaway-122026?gsr=dHVrH-oHTwwQy5ZA",
-   "rules_url": null,
-   "ends_guess": "2026-12-14",
-   "ends_text": "Last day to enter: Mon, Dec 14",
-   "ends_how": "inferred",
-   "frequency_guess": "once",
-   "min_age_guess": null,
-   "value_guess": 3000,
-   "category_guess": "gift_card",
-   "flags": {
-    "us_mentioned": false,
-    "foreign_only": false,
-    "nj_excluded": false,
-    "purchase_required": false,
-    "local_only": false,
-    "social_entry": false
-   },
-   "review_flags": [
-    "end_date_inferred"
-   ],
-   "key": "https://gleam.io/dHVrH/jf-christmas-flag-weekly-giveaway-122026?gsr=dHVrH-oHTwwQy5ZA",
-   "source": "freestufftimes",
-   "first_seen": "2026-12-09",
-   "last_seen": "2026-12-09"
-  },
   "https://gleam.io/emTYD/world-january-event-part-2": {
    "title": "Sigmadrop World January Event",
    "source_url": "https://www.freestufftimes.com/contests/09/sigmadrop-world-january-event/",
@@ -6423,32 +6830,6 @@
    "review_flags": [],
    "key": "https://gleam.io/emTYD/world-january-event-part-2",
    "source": "freestufftimes",
-   "first_seen": "2026-12-09",
-   "last_seen": "2026-12-09"
-  },
-  "https://jbtools.com/solar-prologix-pl6100-giveaway": {
-   "title": "Solar Pro-Logix Battery Charger Giveaway",
-   "source_url": "https://www.winprizesonline.com/Solar-Pro-Logix-Battery-Charger-Giveaway/",
-   "entry_url": "https://www.jbtools.com/solar-prologix-pl6100-giveaway/",
-   "rules_url": null,
-   "ends_guess": "2026-12-14",
-   "ends_text": "Expires\n 12-14-2026",
-   "ends_how": "explicit",
-   "frequency_guess": "daily",
-   "min_age_guess": 18,
-   "value_guess": 20000,
-   "category_guess": "other",
-   "flags": {
-    "us_mentioned": false,
-    "foreign_only": false,
-    "nj_excluded": false,
-    "purchase_required": false,
-    "local_only": false,
-    "social_entry": false
-   },
-   "review_flags": [],
-   "key": "https://jbtools.com/solar-prologix-pl6100-giveaway",
-   "source": "winprizesonline",
    "first_seen": "2026-12-09",
    "last_seen": "2026-12-09"
   },
@@ -6559,17 +6940,17 @@
    "last_seen": "2026-12-09"
   },
   "https://drsquatch.entertowinprizes.com/": {
-   "title": "The Ultimate Doomsday Sweepstakes",
-   "source_url": "https://www.winprizesonline.com/The-Ultimate-Doomsday-Sweepstakes/",
+   "title": "Win a Trip for 2 to NYC, Xbox Series X and More in the Dr. Squatch Ultimate Doomsday Sweepstakes!",
+   "source_url": "https://thefreebieguy.com/sweepstakes/win-a-trip-for-2-to-nyc-xbox-series-x-and-more-in-the-dr-squatch-ultimate-doomsday-sweepstakes/",
    "entry_url": "https://drsquatch.entertowinprizes.com/",
-   "rules_url": null,
-   "ends_guess": "2027-02-07",
-   "ends_text": "Expires\n 02-07-2027",
+   "rules_url": "https://drsquatch.entertowinprizes.com/wp-content/uploads/2026/10/THE-DR.-SQUATCH-ULTIMATE-DOOMSDAY-SWEEPSTAKES-OFFICIAL-RULES.pdf",
+   "ends_guess": "2027-02-08",
+   "ends_text": "ENDING – \nFebruary 8, 2027",
    "ends_how": "explicit",
-   "frequency_guess": "daily",
-   "min_age_guess": 21,
-   "value_guess": 30000,
-   "category_guess": "trip",
+   "frequency_guess": "unknown",
+   "min_age_guess": 18,
+   "value_guess": 17500,
+   "category_guess": "electronics",
    "flags": {
     "us_mentioned": true,
     "foreign_only": false,
@@ -6580,9 +6961,9 @@
    },
    "review_flags": [],
    "key": "https://drsquatch.entertowinprizes.com/",
-   "source": "winprizesonline",
+   "source": "thefreebieguy",
    "first_seen": "2026-12-09",
-   "last_seen": "2026-12-11"
+   "last_seen": "2026-12-15"
   },
   "https://livewithkellyandmark.com/uncategorized/holiday-self-care-inbox": {
    "title": "LIVE's Holiday Self-Care Sweepstakes",
@@ -7152,62 +7533,6 @@
    "first_seen": "2026-12-08",
    "last_seen": "2026-12-08"
   },
-  "https://gleam.io/cECFf/whole-life-pet": {
-   "title": "Win 1 of 5 variety packs from Whole Life Pet",
-   "source_url": "https://www.freestufftimes.com/contests/08/win-1-of-5-variety-packs-from-whole-life-pet/",
-   "entry_url": "https://gleam.io/cECFf/whole-life-pet",
-   "rules_url": null,
-   "ends_guess": "2026-12-14",
-   "ends_text": "Last day to enter: Mon, Dec 14",
-   "ends_how": "inferred",
-   "frequency_guess": "daily",
-   "min_age_guess": null,
-   "value_guess": 15000,
-   "category_guess": "gift_card",
-   "flags": {
-    "us_mentioned": false,
-    "foreign_only": false,
-    "nj_excluded": false,
-    "purchase_required": false,
-    "local_only": false,
-    "social_entry": false
-   },
-   "review_flags": [
-    "end_date_inferred"
-   ],
-   "key": "https://gleam.io/cECFf/whole-life-pet",
-   "source": "freestufftimes",
-   "first_seen": "2026-12-08",
-   "last_seen": "2026-12-08"
-  },
-  "https://gleam.io/o5dvv/brutus-barnaby-sweet-potato-slices": {
-   "title": "Win 1 of 2 five-pound bags of Brutus & Barnaby Sweet Potato Slices",
-   "source_url": "https://www.freestufftimes.com/contests/08/win-1-of-2-five-pound-bags-of-brutus-barnaby-sweet-potato-slices/",
-   "entry_url": "https://gleam.io/o5dvv/brutus-barnaby-sweet-potato-slices",
-   "rules_url": null,
-   "ends_guess": "2026-12-14",
-   "ends_text": "Last day to enter: Mon, Dec 14",
-   "ends_how": "inferred",
-   "frequency_guess": "daily",
-   "min_age_guess": null,
-   "value_guess": 15000,
-   "category_guess": "gift_card",
-   "flags": {
-    "us_mentioned": true,
-    "foreign_only": false,
-    "nj_excluded": false,
-    "purchase_required": false,
-    "local_only": false,
-    "social_entry": false
-   },
-   "review_flags": [
-    "end_date_inferred"
-   ],
-   "key": "https://gleam.io/o5dvv/brutus-barnaby-sweet-potato-slices",
-   "source": "freestufftimes",
-   "first_seen": "2026-12-08",
-   "last_seen": "2026-12-08"
-  },
   "https://sweetwater.com/rockhallgiveaway": {
    "title": "Signed Epiphone Slash Les Paul Standard Electric Guitar - November Burst Giveaway",
    "source_url": "https://www.freestufftimes.com/contests/08/signed-epiphone-slash-les-paul-standard-electric-guitar-november-burst-giveaway/",
@@ -7512,34 +7837,6 @@
    "first_seen": "2026-12-08",
    "last_seen": "2026-12-08"
   },
-  "https://gleam.io/ZcglA/12-nights-on-dnd-giveaway-day-7-dreamcloud-classic-adjustable-base": {
-   "title": "DreamCloud Classic Adjustable Base Giveaway",
-   "source_url": "https://www.freestufftimes.com/contests/08/dreamcloud-classic-adjustable-base-giveaway/",
-   "entry_url": "https://gleam.io/ZcglA/12-nights-on-dnd-giveaway-day-7-dreamcloud-classic-adjustable-base",
-   "rules_url": null,
-   "ends_guess": "2026-12-14",
-   "ends_text": "Last day to enter: Mon, Dec 14",
-   "ends_how": "inferred",
-   "frequency_guess": "once",
-   "min_age_guess": null,
-   "value_guess": 15000,
-   "category_guess": "gift_card",
-   "flags": {
-    "us_mentioned": false,
-    "foreign_only": false,
-    "nj_excluded": false,
-    "purchase_required": false,
-    "local_only": false,
-    "social_entry": false
-   },
-   "review_flags": [
-    "end_date_inferred"
-   ],
-   "key": "https://gleam.io/ZcglA/12-nights-on-dnd-giveaway-day-7-dreamcloud-classic-adjustable-base",
-   "source": "freestufftimes",
-   "first_seen": "2026-12-08",
-   "last_seen": "2026-12-08"
-  },
   "https://sweepwidget.com/c/103904-drl5m8en": {
    "title": "Bucksmas Ultimate Gym Stack Giveaway",
    "source_url": "https://www.freestufftimes.com/contests/08/bucksmas-ultimate-gym-stack-giveaway/",
@@ -7698,58 +7995,6 @@
    },
    "review_flags": [],
    "key": "https://gleam.io/C6qai/very-merry-entertainment-giveaway-2026-",
-   "source": "winprizesonline",
-   "first_seen": "2026-12-08",
-   "last_seen": "2026-12-08"
-  },
-  "https://gleam.io/PbyAD/holiday-giveaway": {
-   "title": "Survival Frog Holiday Giveaway",
-   "source_url": "https://www.winprizesonline.com/Survival-Frog-Holiday-Giveaway/",
-   "entry_url": "https://gleam.io/PbyAD/holiday-giveaway",
-   "rules_url": null,
-   "ends_guess": "2026-12-14",
-   "ends_text": "Expires\n 12-14-2026",
-   "ends_how": "explicit",
-   "frequency_guess": "daily",
-   "min_age_guess": 18,
-   "value_guess": 52000,
-   "category_guess": "other",
-   "flags": {
-    "us_mentioned": false,
-    "foreign_only": false,
-    "nj_excluded": false,
-    "purchase_required": false,
-    "local_only": false,
-    "social_entry": false
-   },
-   "review_flags": [],
-   "key": "https://gleam.io/PbyAD/holiday-giveaway",
-   "source": "winprizesonline",
-   "first_seen": "2026-12-08",
-   "last_seen": "2026-12-08"
-  },
-  "https://gleam.io/Zafi0/12-days-of-hestan-unwrap-better-cooking": {
-   "title": "Hestan Unwrap Better Cooking Sweepstakes",
-   "source_url": "https://www.winprizesonline.com/Hestan-Unwrap-Better-Cooking-Sweepstakes/",
-   "entry_url": "https://gleam.io/Zafi0/12-days-of-hestan-unwrap-better-cooking",
-   "rules_url": null,
-   "ends_guess": "2026-12-14",
-   "ends_text": "Expires\n 12-14-2026",
-   "ends_how": "explicit",
-   "frequency_guess": "daily",
-   "min_age_guess": 18,
-   "value_guess": 52000,
-   "category_guess": "other",
-   "flags": {
-    "us_mentioned": false,
-    "foreign_only": false,
-    "nj_excluded": false,
-    "purchase_required": false,
-    "local_only": false,
-    "social_entry": false
-   },
-   "review_flags": [],
-   "key": "https://gleam.io/Zafi0/12-days-of-hestan-unwrap-better-cooking",
    "source": "winprizesonline",
    "first_seen": "2026-12-08",
    "last_seen": "2026-12-08"
@@ -8232,34 +8477,6 @@
    },
    "review_flags": [],
    "key": "https://discover-winter-classic.prod.fooji.com/",
-   "source": "freestufftimes",
-   "first_seen": "2026-12-07",
-   "last_seen": "2026-12-07"
-  },
-  "https://gleam.io/Zafi0/12-days-of-hestan-unwrap-better-cooking?gsr=Zafi0-ptlQn9QXYE": {
-   "title": "12 Days of Hestan: Unwrap Better Cooking Giveaway",
-   "source_url": "https://www.freestufftimes.com/contests/07/12-days-of-hestan-unwrap-better-cooking-giveaway/",
-   "entry_url": "https://gleam.io/Zafi0/12-days-of-hestan-unwrap-better-cooking?gsr=Zafi0-ptlQn9QXYE",
-   "rules_url": null,
-   "ends_guess": "2026-12-14",
-   "ends_text": "Last day to enter: Mon, Dec 14",
-   "ends_how": "inferred",
-   "frequency_guess": "once",
-   "min_age_guess": null,
-   "value_guess": 4600,
-   "category_guess": "gift_card",
-   "flags": {
-    "us_mentioned": false,
-    "foreign_only": false,
-    "nj_excluded": false,
-    "purchase_required": false,
-    "local_only": false,
-    "social_entry": false
-   },
-   "review_flags": [
-    "end_date_inferred"
-   ],
-   "key": "https://gleam.io/Zafi0/12-days-of-hestan-unwrap-better-cooking?gsr=Zafi0-ptlQn9QXYE",
    "source": "freestufftimes",
    "first_seen": "2026-12-07",
    "last_seen": "2026-12-07"
@@ -9346,34 +9563,6 @@
    "first_seen": "2026-12-06",
    "last_seen": "2026-12-06"
   },
-  "https://tradablebits.com/tb_app/541842": {
-   "title": "CMA Fan Access 12 Days of Giveaways",
-   "source_url": "https://www.freestufftimes.com/contests/06/cma-fan-access-12-days-of-giveaways/",
-   "entry_url": "https://tradablebits.com/tb_app/541842",
-   "rules_url": null,
-   "ends_guess": "2026-12-14",
-   "ends_text": "Last day to enter: Mon, Dec 14",
-   "ends_how": "inferred",
-   "frequency_guess": "daily",
-   "min_age_guess": null,
-   "value_guess": 3000,
-   "category_guess": "gift_card",
-   "flags": {
-    "us_mentioned": false,
-    "foreign_only": false,
-    "nj_excluded": false,
-    "purchase_required": false,
-    "local_only": false,
-    "social_entry": false
-   },
-   "review_flags": [
-    "end_date_inferred"
-   ],
-   "key": "https://tradablebits.com/tb_app/541842",
-   "source": "freestufftimes",
-   "first_seen": "2026-12-06",
-   "last_seen": "2026-12-06"
-  },
   "https://gleam.io/E2bUp/free-gun-friday-december-springfield-meprolight-rugged-suppressors-uscca-black-hills-ammunition": {
    "title": "Springfield, Meprolight, Rugged Suppressors, USCCA, Black Hills Giveaway",
    "source_url": "https://www.freestufftimes.com/contests/05/springfield-meprolight-rugged-suppressors-uscca-black-hills-giveaway/",
@@ -9588,32 +9777,6 @@
    "first_seen": "2026-12-06",
    "last_seen": "2026-12-14"
   },
-  "https://app.wyng.com/JarritosDGKGiveaway": {
-   "title": "Jarritos DGK Giveaway",
-   "source_url": "https://www.winprizesonline.com/Jarritos-DGK-Giveaway/",
-   "entry_url": "https://app.wyng.com/JarritosDGKGiveaway",
-   "rules_url": null,
-   "ends_guess": "2026-12-14",
-   "ends_text": "Expires\n 12-14-2026",
-   "ends_how": "explicit",
-   "frequency_guess": "daily",
-   "min_age_guess": 18,
-   "value_guess": 20000,
-   "category_guess": "other",
-   "flags": {
-    "us_mentioned": false,
-    "foreign_only": false,
-    "nj_excluded": false,
-    "purchase_required": false,
-    "local_only": false,
-    "social_entry": false
-   },
-   "review_flags": [],
-   "key": "https://app.wyng.com/JarritosDGKGiveaway",
-   "source": "winprizesonline",
-   "first_seen": "2026-12-06",
-   "last_seen": "2026-12-10"
-  },
   "https://sumocitrus.com/?rpid=22&rpr=620843": {
    "title": "Sumo Citrus Countdown to the Sweetest Season Giveaway",
    "source_url": "https://www.freestufftimes.com/contests/06/sumo-citrus-countdown-to-the-sweetest-season-giveaway/",
@@ -9745,32 +9908,6 @@
    ],
    "key": "https://georgethompson.com/pages/golden-ticket",
    "source": "freestufftimes",
-   "first_seen": "2026-12-06",
-   "last_seen": "2026-12-06"
-  },
-  "https://culturecheesemag.com/giveaway/win-a-vermont-cheese-haul-for-the-holidays": {
-   "title": "Vermont Cheese Haul Giveaway",
-   "source_url": "https://www.winprizesonline.com/Vermont-Cheese-Haul-Giveaway/",
-   "entry_url": "https://culturecheesemag.com/giveaway/win-a-vermont-cheese-haul-for-the-holidays/",
-   "rules_url": null,
-   "ends_guess": "2026-12-14",
-   "ends_text": "Expires\n 12-14-2026",
-   "ends_how": "explicit",
-   "frequency_guess": "daily",
-   "min_age_guess": 18,
-   "value_guess": 1721530,
-   "category_guess": "other",
-   "flags": {
-    "us_mentioned": false,
-    "foreign_only": false,
-    "nj_excluded": false,
-    "purchase_required": false,
-    "local_only": false,
-    "social_entry": false
-   },
-   "review_flags": [],
-   "key": "https://culturecheesemag.com/giveaway/win-a-vermont-cheese-haul-for-the-holidays",
-   "source": "winprizesonline",
    "first_seen": "2026-12-06",
    "last_seen": "2026-12-06"
   },
@@ -10237,34 +10374,6 @@
     "excluded_prize_hint"
    ],
    "key": "https://gleam.io/XCxcy/gat-deals-ammo-finder-giveaway",
-   "source": "freestufftimes",
-   "first_seen": "2026-12-05",
-   "last_seen": "2026-12-05"
-  },
-  "https://sweepwidget.com/c/103957-p35ou10s": {
-   "title": "Golf Pong Games Giveaway",
-   "source_url": "https://www.freestufftimes.com/contests/05/golf-pong-games-giveaway/",
-   "entry_url": "https://sweepwidget.com/c/103957-p35ou10s",
-   "rules_url": null,
-   "ends_guess": "2026-12-14",
-   "ends_text": "Last day to enter: Mon, Dec 14",
-   "ends_how": "inferred",
-   "frequency_guess": "daily",
-   "min_age_guess": null,
-   "value_guess": 3000,
-   "category_guess": "gift_card",
-   "flags": {
-    "us_mentioned": false,
-    "foreign_only": false,
-    "nj_excluded": false,
-    "purchase_required": false,
-    "local_only": false,
-    "social_entry": false
-   },
-   "review_flags": [
-    "end_date_inferred"
-   ],
-   "key": "https://sweepwidget.com/c/103957-p35ou10s",
    "source": "freestufftimes",
    "first_seen": "2026-12-05",
    "last_seen": "2026-12-05"
@@ -13622,32 +13731,6 @@
    "first_seen": "2026-12-02",
    "last_seen": "2026-12-02"
   },
-  "https://peets.com/pages/holiday-giveaway": {
-   "title": "Win FREE Round-Trip Southwest Airlines Tickets for 2 in the Peet’s Coffee Home for the Holidays Giveaway!",
-   "source_url": "https://thefreebieguy.com/sweepstakes/win-free-round-trip-southwest-airlines-tickets-for-2-in-the-peets-coffee-home-for-the-holidays-giveaway/",
-   "entry_url": "https://www.peets.com/pages/holiday-giveaway",
-   "rules_url": null,
-   "ends_guess": "2026-12-14",
-   "ends_text": "ENDING – \nDecember 14, 2026",
-   "ends_how": "explicit",
-   "frequency_guess": "once",
-   "min_age_guess": 19,
-   "value_guess": 3200,
-   "category_guess": "trip",
-   "flags": {
-    "us_mentioned": true,
-    "foreign_only": false,
-    "nj_excluded": false,
-    "purchase_required": false,
-    "local_only": false,
-    "social_entry": false
-   },
-   "review_flags": [],
-   "key": "https://peets.com/pages/holiday-giveaway",
-   "source": "thefreebieguy",
-   "first_seen": "2026-12-02",
-   "last_seen": "2026-12-02"
-  },
   "https://kodiakcanvas.com/pages/2027-ultimate-basecamp-giveaway": {
    "title": "Kodiak Canvas Ultimate Basecamp Giveaway",
    "source_url": "https://www.winprizesonline.com/Kodiak-Canvas-Ultimate-Basecamp-Giveaway/",
@@ -14228,34 +14311,6 @@
    },
    "review_flags": [],
    "key": "https://sweepwidget.com/c/103707-2vfxc3yi",
-   "source": "freestufftimes",
-   "first_seen": "2026-12-01",
-   "last_seen": "2026-12-01"
-  },
-  "https://gleam.io/MzTmJ/vermont-cheese-giveaway?gsr=MzTmJ-pgLurSZd2v": {
-   "title": "Culture Vermont Cheese Giveaway",
-   "source_url": "https://www.freestufftimes.com/contests/01/culture-vermont-cheese-giveaway/",
-   "entry_url": "https://gleam.io/MzTmJ/vermont-cheese-giveaway?gsr=MzTmJ-pgLurSZd2v",
-   "rules_url": null,
-   "ends_guess": "2026-12-14",
-   "ends_text": "Last day to enter: Mon, Dec 14",
-   "ends_how": "inferred",
-   "frequency_guess": "once",
-   "min_age_guess": null,
-   "value_guess": 3000,
-   "category_guess": "gift_card",
-   "flags": {
-    "us_mentioned": false,
-    "foreign_only": false,
-    "nj_excluded": false,
-    "purchase_required": false,
-    "local_only": false,
-    "social_entry": false
-   },
-   "review_flags": [
-    "end_date_inferred"
-   ],
-   "key": "https://gleam.io/MzTmJ/vermont-cheese-giveaway?gsr=MzTmJ-pgLurSZd2v",
    "source": "freestufftimes",
    "first_seen": "2026-12-01",
    "last_seen": "2026-12-01"
@@ -15043,34 +15098,6 @@
     "end_date_inferred"
    ],
    "key": "https://gleam.io/GOALf/12-days-of-healthy-holidays-giveaway?gsr=GOALf-pb0bQo4Blb",
-   "source": "freestufftimes",
-   "first_seen": "2026-11-30",
-   "last_seen": "2026-11-30"
-  },
-  "https://gleam.io/wTgfE/ps5-digital-edition-gta-6-full-bodybrain-coffee-bundle-giveaway?gsr=wTgfE-p14RkNt6ni": {
-   "title": "PS5 Digital Edition + GTA 6 + Full BodyBrain Coffee Bundle Giveaway",
-   "source_url": "https://www.freestufftimes.com/contests/30/ps5-digital-edition-gta-6-full-bodybrain-coffee-bundle-giveaway/",
-   "entry_url": "https://gleam.io/wTgfE/ps5-digital-edition-gta-6-full-bodybrain-coffee-bundle-giveaway?gsr=wTgfE-p14RkNt6ni",
-   "rules_url": null,
-   "ends_guess": "2026-12-14",
-   "ends_text": "Last day to enter: Mon, Dec 14",
-   "ends_how": "inferred",
-   "frequency_guess": "daily",
-   "min_age_guess": null,
-   "value_guess": 3000,
-   "category_guess": "electronics",
-   "flags": {
-    "us_mentioned": false,
-    "foreign_only": false,
-    "nj_excluded": false,
-    "purchase_required": false,
-    "local_only": false,
-    "social_entry": false
-   },
-   "review_flags": [
-    "end_date_inferred"
-   ],
-   "key": "https://gleam.io/wTgfE/ps5-digital-edition-gta-6-full-bodybrain-coffee-bundle-giveaway?gsr=wTgfE-p14RkNt6ni",
    "source": "freestufftimes",
    "first_seen": "2026-11-30",
    "last_seen": "2026-11-30"
@@ -16452,32 +16479,6 @@
    "first_seen": "2026-11-27",
    "last_seen": "2026-11-27"
   },
-  "https://fasthouse.com/pages/ducati-giveaway": {
-   "title": "Fasthouse Ducati Motorcycle Sweepstakes",
-   "source_url": "https://www.winprizesonline.com/Fasthouse-Ducati-Motorcycle-Sweepstakes/",
-   "entry_url": "https://www.fasthouse.com/pages/ducati-giveaway",
-   "rules_url": null,
-   "ends_guess": "2026-12-14",
-   "ends_text": "Expires\n 12-14-2026",
-   "ends_how": "explicit",
-   "frequency_guess": "daily",
-   "min_age_guess": 18,
-   "value_guess": 10899,
-   "category_guess": "other",
-   "flags": {
-    "us_mentioned": false,
-    "foreign_only": false,
-    "nj_excluded": false,
-    "purchase_required": false,
-    "local_only": false,
-    "social_entry": false
-   },
-   "review_flags": [],
-   "key": "https://fasthouse.com/pages/ducati-giveaway",
-   "source": "winprizesonline",
-   "first_seen": "2026-11-27",
-   "last_seen": "2026-11-27"
-  },
   "https://tradehome.com/pages/win-the-gift-of-fit-online-2026": {
    "title": "The Gift of Fit Sweepstakes",
    "source_url": "https://www.winprizesonline.com/The-Gift-of-Fit-Sweepstakes/",
@@ -16584,34 +16585,6 @@
    "first_seen": "2026-11-26",
    "last_seen": "2026-11-27"
   },
-  "https://app.viralsweep.com/sweeps/full/9cca75-242925?framed=1": {
-   "title": "Ducati Desmo450MX Factory Edition Bike Giveaway",
-   "source_url": "https://www.freestufftimes.com/contests/26/ducati-desmo450mx-factory-edition-bike-giveaway/",
-   "entry_url": "https://app.viralsweep.com/sweeps/full/9cca75-242925?framed=1#f2280288",
-   "rules_url": null,
-   "ends_guess": "2026-12-14",
-   "ends_text": "Last day to enter: Mon, Dec 14",
-   "ends_how": "inferred",
-   "frequency_guess": "once",
-   "min_age_guess": null,
-   "value_guess": 16000,
-   "category_guess": "gift_card",
-   "flags": {
-    "us_mentioned": false,
-    "foreign_only": false,
-    "nj_excluded": false,
-    "purchase_required": false,
-    "local_only": false,
-    "social_entry": false
-   },
-   "review_flags": [
-    "end_date_inferred"
-   ],
-   "key": "https://app.viralsweep.com/sweeps/full/9cca75-242925?framed=1",
-   "source": "freestufftimes",
-   "first_seen": "2026-11-26",
-   "last_seen": "2026-11-26"
-  },
   "https://kingsumo.com/g/1ypxdd1/win-free-paint-kits-for-a-whole-year": {
    "title": "K&B craftworks Paint Kits for a Year Giveaway",
    "source_url": "https://www.freestufftimes.com/contests/26/kb-craftworks-paint-kits-for-a-year-giveaway/",
@@ -16712,32 +16685,6 @@
    },
    "review_flags": [],
    "key": "https://sweeppromo.com/fbsweeps/pages/19CrimesHolidayHeistInstantWinPromotion/agegate",
-   "source": "thefreebieguy",
-   "first_seen": "2026-11-26",
-   "last_seen": "2026-11-26"
-  },
-  "https://news.iheart.com/promotions/iheartradio-is-granting-your-christmas-wish-1934305": {
-   "title": "150 Win $5k in the Granting Your Christmas Wish Contest 2026",
-   "source_url": "https://thefreebieguy.com/sweepstakes/150-win-5k-in-the-granting-your-christmas-wish-contest-2026/",
-   "entry_url": "https://news.iheart.com/promotions/iheartradio-is-granting-your-christmas-wish-1934305/",
-   "rules_url": "https://campaign.aptivada.com/terms/1934591",
-   "ends_guess": "2026-12-14",
-   "ends_text": "ENDING – \nDecember 14, 2026",
-   "ends_how": "explicit",
-   "frequency_guess": "once",
-   "min_age_guess": 18,
-   "value_guess": 5000,
-   "category_guess": "cash",
-   "flags": {
-    "us_mentioned": true,
-    "foreign_only": false,
-    "nj_excluded": false,
-    "purchase_required": false,
-    "local_only": false,
-    "social_entry": false
-   },
-   "review_flags": [],
-   "key": "https://news.iheart.com/promotions/iheartradio-is-granting-your-christmas-wish-1934305",
    "source": "thefreebieguy",
    "first_seen": "2026-11-26",
    "last_seen": "2026-11-26"
@@ -17225,32 +17172,6 @@
    "first_seen": "2026-11-25",
    "last_seen": "2026-11-25"
   },
-  "https://cheyennecigarettes.com/home": {
-   "title": "Win a $500 Gas Gift Card in The Fill Your Tank Sweeps!",
-   "source_url": "https://thefreebieguy.com/sweepstakes/win-a-500-gas-gift-card-in-the-fill-your-tank-sweeps/",
-   "entry_url": "https://cheyennecigarettes.com/home",
-   "rules_url": "https://cheyennecigarettes.com/official-rules/",
-   "ends_guess": "2026-12-14",
-   "ends_text": "ENDING – \nDecember 14, 2026",
-   "ends_how": "explicit",
-   "frequency_guess": "daily",
-   "min_age_guess": 21,
-   "value_guess": 500,
-   "category_guess": "gift_card",
-   "flags": {
-    "us_mentioned": true,
-    "foreign_only": false,
-    "nj_excluded": false,
-    "purchase_required": false,
-    "local_only": false,
-    "social_entry": false
-   },
-   "review_flags": [],
-   "key": "https://cheyennecigarettes.com/home",
-   "source": "thefreebieguy",
-   "first_seen": "2026-11-25",
-   "last_seen": "2026-11-25"
-  },
   "https://gleam.io/giveaways/nJweV": {
    "title": "Intel Core Ultra 270K Plus PC Giveaway",
    "source_url": "https://www.winprizesonline.com/Intel-Core-Ultra-270K-Plus-PC-Giveaway/",
@@ -17577,35 +17498,6 @@
    "first_seen": "2026-11-24",
    "last_seen": "2026-11-24"
   },
-  "https://cheyennecigarettes.com/?redirect=%2Fpromotions%2Ffill-your-tank%2F%3Futm_source%3Dsfmc%26utm_term%26utm_content%3D600136%26utm_id%3Df482ee43-16d4-41fc-b1d5-087b8755176c%26utm_medium%3Demail%26utm_campaign%3DCCT_FillYourTank_Sweepstakes_Email1": {
-   "title": "The Cheyenne Cigarettes “Fill Your Tank” Sweepstakes",
-   "source_url": "https://www.freestufftimes.com/contests/23/the-cheyenne-cigarettes-fill-your-tank-sweepstakes/",
-   "entry_url": "https://cheyennecigarettes.com/?redirect=%2Fpromotions%2Ffill-your-tank%2F%3Futm_source%3Dsfmc%26utm_term%26utm_content%3D600136%26utm_id%3Df482ee43-16d4-41fc-b1d5-087b8755176c%26utm_medium%3Demail%26utm_campaign%3DCCT_FillYourTank_Sweepstakes_Email1",
-   "rules_url": null,
-   "ends_guess": "2026-12-14",
-   "ends_text": "Last day to enter: Mon, Dec 14",
-   "ends_how": "inferred",
-   "frequency_guess": "daily",
-   "min_age_guess": null,
-   "value_guess": 3000,
-   "category_guess": "gift_card",
-   "flags": {
-    "us_mentioned": false,
-    "foreign_only": false,
-    "nj_excluded": false,
-    "purchase_required": false,
-    "local_only": false,
-    "social_entry": false
-   },
-   "review_flags": [
-    "end_date_inferred",
-    "excluded_prize_hint"
-   ],
-   "key": "https://cheyennecigarettes.com/?redirect=%2Fpromotions%2Ffill-your-tank%2F%3Futm_source%3Dsfmc%26utm_term%26utm_content%3D600136%26utm_id%3Df482ee43-16d4-41fc-b1d5-087b8755176c%26utm_medium%3Demail%26utm_campaign%3DCCT_FillYourTank_Sweepstakes_Email1",
-   "source": "freestufftimes",
-   "first_seen": "2026-11-24",
-   "last_seen": "2026-11-24"
-  },
   "https://gleam.io/gXcXk/-win-the-balmain-sphynx-mini-bag-in-purple-": {
    "title": "Balmain Sphynx Mini Bag Sweepstakes",
    "source_url": "https://www.winprizesonline.com/Balmain-Sphynx-Mini-Bag-Sweepstakes/",
@@ -17628,32 +17520,6 @@
    },
    "review_flags": [],
    "key": "https://gleam.io/gXcXk/-win-the-balmain-sphynx-mini-bag-in-purple-",
-   "source": "winprizesonline",
-   "first_seen": "2026-11-24",
-   "last_seen": "2026-11-24"
-  },
-  "https://news.iheart.com/": {
-   "title": "Christmas Wish List Sweepstakes",
-   "source_url": "https://www.winprizesonline.com/Christmas-Wish-List-Sweepstakes/",
-   "entry_url": "https://news.iheart.com",
-   "rules_url": null,
-   "ends_guess": "2026-12-14",
-   "ends_text": "Expires\n 12-14-2026",
-   "ends_how": "explicit",
-   "frequency_guess": "daily",
-   "min_age_guess": 18,
-   "value_guess": 150000,
-   "category_guess": "cash",
-   "flags": {
-    "us_mentioned": false,
-    "foreign_only": false,
-    "nj_excluded": false,
-    "purchase_required": false,
-    "local_only": false,
-    "social_entry": false
-   },
-   "review_flags": [],
-   "key": "https://news.iheart.com/",
    "source": "winprizesonline",
    "first_seen": "2026-11-24",
    "last_seen": "2026-11-24"
@@ -17713,32 +17579,30 @@
    "last_seen": "2026-11-24"
   },
   "https://sites.prh.com/borzoiholidaysweeps2026": {
-   "title": "Penguin Random House Borzoi Holiday Sweepstakes",
-   "source_url": "https://www.freestufftimes.com/contests/24/penguin-random-house-borzoi-holiday-sweepstakes/",
+   "title": "Win 10 Books of Your Choice in the Penguin Random House Borzoi Holiday Sweepstakes!",
+   "source_url": "https://thefreebieguy.com/sweepstakes/win-10-books-of-your-choice-in-the-penguin-random-house-borzoi-holiday-sweepstakes/",
    "entry_url": "https://sites.prh.com/borzoiholidaysweeps2026",
-   "rules_url": null,
-   "ends_guess": "2026-12-21",
-   "ends_text": "Last day to enter: Mon, Dec 21",
-   "ends_how": "inferred",
+   "rules_url": "https://sites.prh.com/borzoiholidaysweeps2026/rules",
+   "ends_guess": "2026-12-20",
+   "ends_text": "ENDING – \nDecember 20, 2026",
+   "ends_how": "explicit",
    "frequency_guess": "once",
-   "min_age_guess": null,
-   "value_guess": 3000,
-   "category_guess": "gift_card",
+   "min_age_guess": 18,
+   "value_guess": 1800,
+   "category_guess": "cash",
    "flags": {
-    "us_mentioned": false,
+    "us_mentioned": true,
     "foreign_only": false,
     "nj_excluded": false,
     "purchase_required": false,
     "local_only": false,
     "social_entry": false
    },
-   "review_flags": [
-    "end_date_inferred"
-   ],
+   "review_flags": [],
    "key": "https://sites.prh.com/borzoiholidaysweeps2026",
-   "source": "freestufftimes",
+   "source": "thefreebieguy",
    "first_seen": "2026-11-24",
-   "last_seen": "2026-11-24"
+   "last_seen": "2026-12-15"
   },
   "https://topshelfcountrycruise.com/winafreestateroom": {
    "title": "Top Shelf Country Cruise Sweepstakes",
@@ -18960,34 +18824,6 @@
    "first_seen": "2026-11-21",
    "last_seen": "2026-11-21"
   },
-  "https://comvita.com/pages/manuka-drops-giveaway": {
-   "title": "Comvita “Manuka Honey Drops” Sweepstakes",
-   "source_url": "https://www.freestufftimes.com/contests/21/comvita-manuka-honey-drops-sweepstakes/",
-   "entry_url": "https://comvita.com/pages/manuka-drops-giveaway",
-   "rules_url": null,
-   "ends_guess": "2026-12-14",
-   "ends_text": "Last day to enter: Mon, Dec 14",
-   "ends_how": "inferred",
-   "frequency_guess": "daily",
-   "min_age_guess": null,
-   "value_guess": 20000,
-   "category_guess": "cash",
-   "flags": {
-    "us_mentioned": false,
-    "foreign_only": false,
-    "nj_excluded": false,
-    "purchase_required": false,
-    "local_only": false,
-    "social_entry": false
-   },
-   "review_flags": [
-    "end_date_inferred"
-   ],
-   "key": "https://comvita.com/pages/manuka-drops-giveaway",
-   "source": "freestufftimes",
-   "first_seen": "2026-11-21",
-   "last_seen": "2026-11-21"
-  },
   "https://marthastewart.com/martha-stewart-holiday-cookie-spinner-sweepstakes-12260444": {
    "title": "Martha Stewart Holiday Cookie Spinner & Sweepstakes",
    "source_url": "https://www.freestufftimes.com/contests/21/martha-stewart-holiday-cookie-spinner-sweepstakes-2/",
@@ -19813,32 +19649,6 @@
    "source": "freestufftimes",
    "first_seen": "2026-11-19",
    "last_seen": "2026-11-19"
-  },
-  "https://dunhamssports.com/champion-sweepstakes-111526": {
-   "title": "Dunhams Sports x Champion Sweepstakes",
-   "source_url": "https://www.winprizesonline.com/Dunhams-Sports-x-Champion-Sweepstakes/",
-   "entry_url": "https://www.dunhamssports.com/champion-sweepstakes-111526",
-   "rules_url": null,
-   "ends_guess": "2026-12-14",
-   "ends_text": "Expires\n 12-14-2026",
-   "ends_how": "explicit",
-   "frequency_guess": "daily",
-   "min_age_guess": 18,
-   "value_guess": 61528,
-   "category_guess": "gift_card",
-   "flags": {
-    "us_mentioned": false,
-    "foreign_only": false,
-    "nj_excluded": false,
-    "purchase_required": false,
-    "local_only": false,
-    "social_entry": false
-   },
-   "review_flags": [],
-   "key": "https://dunhamssports.com/champion-sweepstakes-111526",
-   "source": "winprizesonline",
-   "first_seen": "2026-11-19",
-   "last_seen": "2026-11-20"
   },
   "https://crimsondynastywine.com/crimson-dynasty-sweepstakes": {
    "title": "Official Crimson Dynasty Sweepstakes",
@@ -20802,34 +20612,6 @@
    "first_seen": "2026-11-16",
    "last_seen": "2026-11-16"
   },
-  "https://sweepwidget.com/c/103505-skegiloc": {
-   "title": "Holiday Giveaway",
-   "source_url": "https://www.freestufftimes.com/contests/15/holiday-giveaway-6/",
-   "entry_url": "https://sweepwidget.com/c/103505-skegiloc",
-   "rules_url": null,
-   "ends_guess": "2026-12-14",
-   "ends_text": "Last day to enter: Mon, Dec 14",
-   "ends_how": "inferred",
-   "frequency_guess": "daily",
-   "min_age_guess": null,
-   "value_guess": 3000,
-   "category_guess": "cash",
-   "flags": {
-    "us_mentioned": false,
-    "foreign_only": false,
-    "nj_excluded": false,
-    "purchase_required": false,
-    "local_only": false,
-    "social_entry": false
-   },
-   "review_flags": [
-    "end_date_inferred"
-   ],
-   "key": "https://sweepwidget.com/c/103505-skegiloc",
-   "source": "freestufftimes",
-   "first_seen": "2026-11-16",
-   "last_seen": "2026-11-16"
-  },
   "https://kingsumo.com/g/36qgeo1/20-years-of-bitterrootguitarscom": {
    "title": "20 Years of BitterrootGuitars.com Giveaway",
    "source_url": "https://www.freestufftimes.com/contests/15/20-years-of-bitterrootguitars-com-giveaway/",
@@ -21532,32 +21314,6 @@
    "first_seen": "2026-11-13",
    "last_seen": "2026-11-13"
   },
-  "https://nbc.com/the-voice/exclusives/orlando-flyaway-sweepstakes": {
-   "title": "The Voice Orlando Flyaway Sweepstakes",
-   "source_url": "https://www.winprizesonline.com/The-Voice-Orlando-Flyaway-Sweepstakes/",
-   "entry_url": "https://www.nbc.com/the-voice/exclusives/orlando-flyaway-sweepstakes",
-   "rules_url": null,
-   "ends_guess": "2026-12-14",
-   "ends_text": "Expires\n 12-14-2026",
-   "ends_how": "explicit",
-   "frequency_guess": "daily",
-   "min_age_guess": 18,
-   "value_guess": 15000,
-   "category_guess": "trip",
-   "flags": {
-    "us_mentioned": false,
-    "foreign_only": false,
-    "nj_excluded": false,
-    "purchase_required": false,
-    "local_only": false,
-    "social_entry": false
-   },
-   "review_flags": [],
-   "key": "https://nbc.com/the-voice/exclusives/orlando-flyaway-sweepstakes",
-   "source": "winprizesonline",
-   "first_seen": "2026-11-13",
-   "last_seen": "2026-11-19"
-  },
   "https://valvolineglobal.com/en/promotions/advance-auto-parts/weeklywinners": {
    "title": "400 Win a $50.00 Gift Card in Valvoline's Oil Change on Us Sweeps!",
    "source_url": "https://thefreebieguy.com/sweepstakes/400-win-a-50-00-gift-card-in-valvolines-oil-change-on-us-sweeps/",
@@ -21765,32 +21521,6 @@
    ],
    "key": "https://awesomealpharetta.com/holiday-delights-promotion",
    "source": "freestufftimes",
-   "first_seen": "2026-11-12",
-   "last_seen": "2026-11-12"
-  },
-  "https://sprayplanet.com/pages/mtn-winter-giveaway-2026": {
-   "title": "Spray Planet Winter Giveaway",
-   "source_url": "https://www.winprizesonline.com/Spray-Planet-Winter-Giveaway/",
-   "entry_url": "https://www.sprayplanet.com/pages/mtn-winter-giveaway-2026",
-   "rules_url": null,
-   "ends_guess": "2026-12-14",
-   "ends_text": "Expires\n 12-14-2026",
-   "ends_how": "explicit",
-   "frequency_guess": "daily",
-   "min_age_guess": 18,
-   "value_guess": 25000,
-   "category_guess": "gift_card",
-   "flags": {
-    "us_mentioned": false,
-    "foreign_only": false,
-    "nj_excluded": false,
-    "purchase_required": false,
-    "local_only": false,
-    "social_entry": false
-   },
-   "review_flags": [],
-   "key": "https://sprayplanet.com/pages/mtn-winter-giveaway-2026",
-   "source": "winprizesonline",
    "first_seen": "2026-11-12",
    "last_seen": "2026-11-12"
   },
@@ -22440,34 +22170,6 @@
    "first_seen": "2026-11-10",
    "last_seen": "2026-11-10"
   },
-  "https://app.viralsweep.com/sweeps/full/a44733-241668?framed=1": {
-   "title": "Spray Planet's WINter '26 Giveaway",
-   "source_url": "https://www.freestufftimes.com/contests/09/spray-planets-winter-26-giveaway/",
-   "entry_url": "https://app.viralsweep.com/sweeps/full/a44733-241668?framed=1",
-   "rules_url": null,
-   "ends_guess": "2026-12-14",
-   "ends_text": "Last day to enter: Mon, Dec 14",
-   "ends_how": "inferred",
-   "frequency_guess": "daily",
-   "min_age_guess": null,
-   "value_guess": 22000,
-   "category_guess": "cash",
-   "flags": {
-    "us_mentioned": false,
-    "foreign_only": false,
-    "nj_excluded": false,
-    "purchase_required": false,
-    "local_only": false,
-    "social_entry": false
-   },
-   "review_flags": [
-    "end_date_inferred"
-   ],
-   "key": "https://app.viralsweep.com/sweeps/full/a44733-241668?framed=1",
-   "source": "freestufftimes",
-   "first_seen": "2026-11-10",
-   "last_seen": "2026-11-10"
-  },
   "https://kleanfreak.com/pages/cancun-giveaway?njref=Y026LJ": {
    "title": "Klean Freak CANCUN Giveaway",
    "source_url": "https://www.freestufftimes.com/contests/22/klean-freak-cancun-giveaway/",
@@ -22874,31 +22576,31 @@
   },
   "https://sugarfina.com/evergreen-sweepstakes": {
    "title": "Sugarfina Cancun Bachelorette Sweepstakes",
-   "source_url": "https://www.freestufftimes.com/contests/14/sugarfina-cancun-bachelorette-sweepstakes/",
-   "entry_url": "https://www.sugarfina.com/evergreen-sweepstakes?",
+   "source_url": "https://www.winprizesonline.com/Sugarfina-Cancun-Bachelorette-Sweepstakes/",
+   "entry_url": "https://www.sugarfina.com/evergreen-sweepstakes",
    "rules_url": null,
-   "ends_guess": "2026-12-20",
-   "ends_text": "Last day to enter: Sun, Dec 20",
-   "ends_how": "inferred",
-   "frequency_guess": "once",
-   "min_age_guess": null,
-   "value_guess": 11085,
-   "category_guess": "gift_card",
+   "ends_guess": "2027-01-09",
+   "ends_text": "Expires\n 01-09-2027",
+   "ends_how": "explicit",
+   "frequency_guess": "daily",
+   "min_age_guess": 18,
+   "value_guess": 155250,
+   "category_guess": "trip",
    "flags": {
     "us_mentioned": false,
-    "foreign_only": false,
+    "foreign_only": true,
     "nj_excluded": false,
     "purchase_required": false,
     "local_only": false,
     "social_entry": false
    },
    "review_flags": [
-    "end_date_inferred"
+    "foreign_only"
    ],
    "key": "https://sugarfina.com/evergreen-sweepstakes",
-   "source": "freestufftimes",
+   "source": "winprizesonline",
    "first_seen": "2026-11-09",
-   "last_seen": "2026-12-14"
+   "last_seen": "2026-12-15"
   },
   "https://heineken.com/us/en/promos/holiday": {
    "title": "20K+ Prizes! Win a Record Player or More in the Heineken Holiday IWG!",
@@ -24122,62 +23824,6 @@
    "first_seen": "2026-11-06",
    "last_seen": "2026-11-06"
   },
-  "https://sweepwidget.com/c/103173-c9g5fyaz/ui03f8-103173": {
-   "title": "OOU Holiday Giveaway",
-   "source_url": "https://www.freestufftimes.com/contests/04/oou-holiday-giveaway/",
-   "entry_url": "https://sweepwidget.com/c/103173-c9g5fyaz/ui03f8-103173",
-   "rules_url": null,
-   "ends_guess": "2026-12-14",
-   "ends_text": "Last day to enter: Mon, Dec 14",
-   "ends_how": "inferred",
-   "frequency_guess": "daily",
-   "min_age_guess": null,
-   "value_guess": 3000,
-   "category_guess": "cash",
-   "flags": {
-    "us_mentioned": false,
-    "foreign_only": false,
-    "nj_excluded": false,
-    "purchase_required": false,
-    "local_only": false,
-    "social_entry": false
-   },
-   "review_flags": [
-    "end_date_inferred"
-   ],
-   "key": "https://sweepwidget.com/c/103173-c9g5fyaz/ui03f8-103173",
-   "source": "freestufftimes",
-   "first_seen": "2026-11-05",
-   "last_seen": "2026-11-05"
-  },
-  "https://sweepwidget.com/c/103122-39drq8o1/3h18e3-103122": {
-   "title": "Spread the Magic Giveaway",
-   "source_url": "https://www.freestufftimes.com/contests/04/spread-the-magic-giveaway/",
-   "entry_url": "https://sweepwidget.com/c/103122-39drq8o1/3h18e3-103122",
-   "rules_url": null,
-   "ends_guess": "2026-12-14",
-   "ends_text": "Last day to enter: Mon, Dec 14",
-   "ends_how": "inferred",
-   "frequency_guess": "daily",
-   "min_age_guess": null,
-   "value_guess": 3000,
-   "category_guess": "cash",
-   "flags": {
-    "us_mentioned": false,
-    "foreign_only": false,
-    "nj_excluded": false,
-    "purchase_required": false,
-    "local_only": false,
-    "social_entry": false
-   },
-   "review_flags": [
-    "end_date_inferred"
-   ],
-   "key": "https://sweepwidget.com/c/103122-39drq8o1/3h18e3-103122",
-   "source": "freestufftimes",
-   "first_seen": "2026-11-05",
-   "last_seen": "2026-11-05"
-  },
   "https://grabagun.com/road-to-1-million": {
    "title": "GrabaGun ROAD TO 1 MILLION Giveaway",
    "source_url": "https://www.freestufftimes.com/contests/04/grabagun-road-to-1-million-giveaway/",
@@ -24361,17 +24007,17 @@
    "last_seen": "2026-11-05"
   },
   "https://joinmarriottbonvoy.com/superbowlsleepoversuite": {
-   "title": "Win a Trip or Gift Card in The Super Bowl Sleepover Giveaway!",
-   "source_url": "https://thefreebieguy.com/sweepstakes/win-a-trip-or-gift-card-in-the-super-bowl-sleepover-giveaway/",
+   "title": "Marriott Bonvoy Super Bowl Sleepover Giveaway",
+   "source_url": "https://www.freestufftimes.com/contests/31/marriott-bonvoy-super-bowl-sleepover-giveaway/",
    "entry_url": "https://www.joinmarriottbonvoy.com/superbowlsleepoversuite",
    "rules_url": null,
    "ends_guess": "2026-12-15",
-   "ends_text": "ENDING – \nDecember 15, 2026",
-   "ends_how": "explicit",
-   "frequency_guess": "once",
-   "min_age_guess": 18,
+   "ends_text": "Last day to enter: Tue, Dec 15",
+   "ends_how": "inferred",
+   "frequency_guess": "weekly",
+   "min_age_guess": null,
    "value_guess": 20250,
-   "category_guess": "cash",
+   "category_guess": "gift_card",
    "flags": {
     "us_mentioned": true,
     "foreign_only": false,
@@ -24380,11 +24026,13 @@
     "local_only": false,
     "social_entry": false
    },
-   "review_flags": [],
+   "review_flags": [
+    "end_date_inferred"
+   ],
    "key": "https://joinmarriottbonvoy.com/superbowlsleepoversuite",
-   "source": "thefreebieguy",
+   "source": "freestufftimes",
    "first_seen": "2026-11-05",
-   "last_seen": "2026-11-05"
+   "last_seen": "2026-12-15"
   },
   "https://mxddrinks.com/sweepstakes/winthenight": {
    "title": "170 Winners Get Swag or Gift Cards in The Win the Night Sweeps!",
@@ -27691,32 +27339,6 @@
    "source": "thefreebieguy",
    "first_seen": "2026-11-04",
    "last_seen": "2026-11-04"
-  },
-  "https://ram.hotwheelssweepstakes.com/": {
-   "title": "HOT WHEELS 2026 Ram Truck Sweepstakes!",
-   "source_url": "https://thefreebieguy.com/sweepstakes/hot-wheels-2026-ram-truck-sweepstakes/",
-   "entry_url": "https://ram.hotwheelssweepstakes.com/",
-   "rules_url": "https://ram.hotwheelssweepstakes.com/rules.aspx",
-   "ends_guess": "2026-12-14",
-   "ends_text": "ENDING – \nDecember 14, 2026",
-   "ends_how": "explicit",
-   "frequency_guess": "daily",
-   "min_age_guess": 18,
-   "value_guess": 70000,
-   "category_guess": "cash",
-   "flags": {
-    "us_mentioned": true,
-    "foreign_only": false,
-    "nj_excluded": false,
-    "purchase_required": false,
-    "local_only": false,
-    "social_entry": false
-   },
-   "review_flags": [],
-   "key": "https://ram.hotwheelssweepstakes.com/",
-   "source": "thefreebieguy",
-   "first_seen": "2026-11-04",
-   "last_seen": "2026-11-05"
   },
   "https://whiteclaw.com/sweepstakes/surgetailgate": {
    "title": "The WHITE CLAW Hard Seltzer SURGE Ultimate Tailgate Pickup Truck Sweeps!",
