@@ -1,151 +1,96 @@
 {
- "run_at": "2026-12-16T21:17:06+00:00",
+ "run_at": "2026-12-17T11:17:02+00:00",
  "sources": {
   "freestufftimes": {
    "listing_pages": 4,
-   "detail_links": 40,
-   "parsed": 20,
-   "skipped_seen": 20,
-   "kept": 17,
-   "dropped": {
-    "social-media-only entry": 2
-   },
+   "detail_links": 41,
+   "parsed": 32,
+   "skipped_seen": 9,
+   "kept": 32,
+   "dropped": {},
    "errors": [],
    "samples": [
     {
-     "title": "The Bluegrass Taste & Tranquility Getaway",
-     "entry_url": "https://gleam.io/83jMs/the-bluegrass-taste-tranquility-getaway",
+     "title": "REALTOR.COM 2026 New Home for the Holidays $100K Veteran Homebuyer Giveaway",
+     "entry_url": "https://www.realtor.com/win-100k",
      "rules_url": null,
-     "ends_guess": "2026-12-18",
-     "ends_text": "Last day to enter: Fri, Dec 18",
-     "frequency_guess": "once",
-     "min_age_guess": 18,
+     "ends_guess": null,
+     "ends_text": null,
+     "frequency_guess": "daily",
+     "min_age_guess": null,
      "snippet": "Skip to the contests\n Free Stuff\nBirthday Freebies\nClass Action Settlements\n Contests\nOne Entry\nDaily\nInstant Win Games\nWeekly\nOther\nUnlimited\nMonthly\n10 entries\nMy Saved Posts\n Hot Deals\n Money\nHigh Interest Savings\nCredit Card Bonuses\n What I Got\n About\nAbout Free Stuff Times\nContact\nSocial\nFacebook\nInstagram\nTelegram\nPinterest\nFacebook Contests\nFree Stuff RSS Feed\nApps\niPhone\niPad\nAndroid\nEmail\nSubscribe to the Free Stuff Newsletter\n Search for:\n Dark mode\n Menu\n Search for:\nFree Stuff\nBirthday Freebies\nClass Action Settlements\nMoney\nHigh Interest Savings\nCredit Card Bonuses\nContests\nOne Entry\nDaily\nInstant Win Games\nWeekly\nOther\nUnlimited\nMonthly\n10 entries\nMy Saved Posts\nBrowse by prize"
     },
     {
-     "title": "RECOIL’s 22 Days of Christmas Sarsilmaz Giveaway",
-     "entry_url": "https://gleam.io/h8m0w/recoils-22-days-of-christmas-giveaways-day-16-sarsilmaz?gsr=h8m0w-oLjX5F8mYy",
+     "title": "Stater Bros Win Free Groceries All Year Long! Giveaway",
+     "entry_url": "https://gleam.io/jrhar/90th-win-free-groceries",
      "rules_url": null,
-     "ends_guess": "2026-12-22",
-     "ends_text": "Last day to enter: Tue, Dec 22",
-     "frequency_guess": "once",
+     "ends_guess": null,
+     "ends_text": null,
+     "frequency_guess": "daily",
      "min_age_guess": null,
      "snippet": "Skip to the contests\n Free Stuff\nBirthday Freebies\nClass Action Settlements\n Contests\nOne Entry\nDaily\nInstant Win Games\nWeekly\nOther\nUnlimited\nMonthly\n10 entries\nMy Saved Posts\n Hot Deals\n Money\nHigh Interest Savings\nCredit Card Bonuses\n What I Got\n About\nAbout Free Stuff Times\nContact\nSocial\nFacebook\nInstagram\nTelegram\nPinterest\nFacebook Contests\nFree Stuff RSS Feed\nApps\niPhone\niPad\nAndroid\nEmail\nSubscribe to the Free Stuff Newsletter\n Search for:\n Dark mode\n Menu\n Search for:\nFree Stuff\nBirthday Freebies\nClass Action Settlements\nMoney\nHigh Interest Savings\nCredit Card Bonuses\nContests\nOne Entry\nDaily\nInstant Win Games\nWeekly\nOther\nUnlimited\nMonthly\n10 entries\nMy Saved Posts\nBrowse by prize"
-    }
-   ],
-   "retry_later": {
-    "no entry link found": 1
-   },
-   "no_entry_samples": [
-    {
-     "source_url": "https://www.freestufftimes.com/contests/16/zzounds-gibson-j-45-standard-giveaway/",
-     "title": "zZounds Gibson J-45 Standard  Giveaway",
-     "entry_link_hints": [
-      {
-       "href": "https://www.freestufftimes.com/contests/category/one-entry/",
-       "text": "One Entry",
-       "onsite": true
-      },
-      {
-       "href": "https://apps.apple.com/us/app/free-stuff-times-freebies/id347844436",
-       "text": "iPhone",
-       "onsite": false
-      },
-      {
-       "href": "https://play.google.com/store/apps/details?id=com.mobileapps.freestufftimes",
-       "text": "Android",
-       "onsite": false
-      },
-      {
-       "href": "https://www.freestufftimes.com/site-map",
-       "text": "Site Map",
-       "onsite": true
-      }
-     ]
     }
    ]
   },
   "thefreebieguy": {
    "listing_pages": 2,
-   "detail_links": 231,
-   "parsed": 3,
+   "detail_links": 229,
+   "parsed": 1,
    "skipped_seen": 228,
-   "kept": 2,
-   "dropped": {
-    "ended": 1
-   },
+   "kept": 1,
+   "dropped": {},
    "errors": [],
    "samples": [
     {
-     "title": "Win Swag, Trips and More in the -196 Vodka Seltzer Hatelist Sweeps!",
-     "entry_url": "https://hatelist.minus196.com/",
-     "rules_url": "https://images.prod.fooji.com/original/organizations/407/campaigns/3690/drafts/click_here_for_official_rules-08b7f57.pdf",
-     "ends_guess": "2026-12-18",
-     "ends_text": "ENDING – \nDecember 18, 2026",
-     "frequency_guess": "unknown",
+     "title": "Win a $750 Dickies Gift Card & a Custom Jacket in the Dickies Built for the Holidays Sweepstakes!",
+     "entry_url": "https://www.dickies.com/en-us/pages/built-for-the-holidays-sweepstakes-2026-entry-form",
+     "rules_url": "https://www.dickies.com/en-us/pages/built-for-the-holidays-sweepstakes-2026-official-rules",
+     "ends_guess": "2027-01-01",
+     "ends_text": "ENDING – \nJanuary 1, 2027",
+     "frequency_guess": "once",
      "min_age_guess": 21,
-     "snippet": "Home\nContact Us\nJoin Our Facebook Group\nJoin Our Telegram Group\nTFG Instagram\nEmail Newsletter\nSubmit a Deal\nTips\nMake Money from Home\nClass Action Settlements\nBest Cash Back Apps\nGrocery Surplus Stores Near Me (HUGE LIST)\nStudent Discounts\nWalmart Shopping Tips & Tricks\nWhere To Sell Used Stuff\nDeals\nAll Category Deals\nAll Store Deals\nBlack Friday & Cyber Monday Deals\nAdidas Deals\nAmazon Deals\nAmazon Deals\nAmazon Prime Membership Benefits + Free 30-Day Trial\nFree Amazon Prime Student 6-Month Trial\nAmazon Baby Registry\nAmazon Wedding Registry\nAmazon Pet Deals\nAmazon Snack Deals\nBaby Deals\nBack To School Deals\nBeauty & Personal Care Deals\nBest Buy Deals\nClearance Shopping\nCoach Deals\nCrocs De"
-    },
-    {
-     "title": "Win a Luxury Prize in The Maison Kuo Holiday Giveaway!",
-     "entry_url": "https://www.kathykuohome.com/maison-kuo",
-     "rules_url": null,
-     "ends_guess": "2026-12-18",
-     "ends_text": "ENDING – \nDecember 18, 2026",
-     "frequency_guess": "unknown",
-     "min_age_guess": 18,
      "snippet": "Home\nContact Us\nJoin Our Facebook Group\nJoin Our Telegram Group\nTFG Instagram\nEmail Newsletter\nSubmit a Deal\nTips\nMake Money from Home\nClass Action Settlements\nBest Cash Back Apps\nGrocery Surplus Stores Near Me (HUGE LIST)\nStudent Discounts\nWalmart Shopping Tips & Tricks\nWhere To Sell Used Stuff\nDeals\nAll Category Deals\nAll Store Deals\nBlack Friday & Cyber Monday Deals\nAdidas Deals\nAmazon Deals\nAmazon Deals\nAmazon Prime Membership Benefits + Free 30-Day Trial\nFree Amazon Prime Student 6-Month Trial\nAmazon Baby Registry\nAmazon Wedding Registry\nAmazon Pet Deals\nAmazon Snack Deals\nBaby Deals\nBack To School Deals\nBeauty & Personal Care Deals\nBest Buy Deals\nClearance Shopping\nCoach Deals\nCrocs De"
     }
    ]
   },
   "winprizesonline": {
    "listing_pages": 2,
-   "detail_links": 21,
-   "parsed": 9,
+   "detail_links": 20,
+   "parsed": 8,
    "skipped_seen": 12,
    "kept": 4,
    "dropped": {},
    "errors": [],
    "samples": [
     {
-     "title": "Techniks Holiday Giveaway",
-     "entry_url": null,
+     "title": "Viking Q4 2026 2027 8-Day Journey Sweepstakes",
+     "entry_url": "https://www.vikingcruises.com/oceans/special-offers/sweepstakes/europe-north-america-sweepstakes/index.html?",
      "rules_url": null,
-     "ends_guess": "2026-12-18",
-     "ends_text": "Expires\n 12-18-2026",
+     "ends_guess": "2026-12-31",
+     "ends_text": "Expires\n 12-31-2026",
      "frequency_guess": "daily",
-     "min_age_guess": 18,
-     "snippet": "﻿\nSkip to content\n Community\n |\n Tips & Blog\n |\n Power Sweeper\n WinPrizesOnline\n All Sweepstakes\n Ending Soon\n New Entries\n Most Popular\n Instant Win\n Winners Circle\n Tips & Blog\n Community\n ★ Power Sweeper\n Log In\n Join Free →\n Power Sweeper — your personal sweepstakes manager. Track entries, set reminders and win more. \n Upgrade Now → \n ✕\nJoin WinPrizesOnline — Enter More Sweepstakes\n ×\nSign up free and enjoy:\nEntry Tracking\n — know exactly when you can enter again\nDaily Newsletter\n with the latest sweepstakes & picks\nSave Favorites\n to your personal list\nJoin the \nWPO community\n — comment, rate & more\n Already a member? Log In\n Register Free →\n No thanks\n Home\n ›\n Sweepstakes\n ›\n Techniks"
+     "min_age_guess": 21,
+     "snippet": "﻿\nSkip to content\n Community\n |\n Tips & Blog\n |\n Power Sweeper\n WinPrizesOnline\n All Sweepstakes\n Ending Soon\n New Entries\n Most Popular\n Instant Win\n Winners Circle\n Tips & Blog\n Community\n ★ Power Sweeper\n Log In\n Join Free →\n Power Sweeper — your personal sweepstakes manager. Track entries, set reminders and win more. \n Upgrade Now → \n ✕\nJoin WinPrizesOnline — Enter More Sweepstakes\n ×\nSign up free and enjoy:\nEntry Tracking\n — know exactly when you can enter again\nDaily Newsletter\n with the latest sweepstakes & picks\nSave Favorites\n to your personal list\nJoin the \nWPO community\n — comment, rate & more\n Already a member? Log In\n Register Free →\n No thanks\n Home\n ›\n Sweepstakes\n ›\n Viking Q"
     },
     {
-     "title": "Prime Cut Holiday Roast Giveaway",
-     "entry_url": "https://gleam.io/4OZO8/-win-the-prime-cut-holiday-roast-giveaway-",
+     "title": "Gibson J-45 Standard Guitar Giveaway",
+     "entry_url": "https://www.zzounds.com/cf/gibson-giveaway-december2026/18",
      "rules_url": null,
-     "ends_guess": "2027-01-15",
-     "ends_text": "Expires\n 01-15-2027",
+     "ends_guess": "2026-12-30",
+     "ends_text": "Expires\n 12-30-2026",
      "frequency_guess": "daily",
-     "min_age_guess": 18,
-     "snippet": "﻿\nSkip to content\n Community\n |\n Tips & Blog\n |\n Power Sweeper\n WinPrizesOnline\n All Sweepstakes\n Ending Soon\n New Entries\n Most Popular\n Instant Win\n Winners Circle\n Tips & Blog\n Community\n ★ Power Sweeper\n Log In\n Join Free →\n Power Sweeper — your personal sweepstakes manager. Track entries, set reminders and win more. \n Upgrade Now → \n ✕\nJoin WinPrizesOnline — Enter More Sweepstakes\n ×\nSign up free and enjoy:\nEntry Tracking\n — know exactly when you can enter again\nDaily Newsletter\n with the latest sweepstakes & picks\nSave Favorites\n to your personal list\nJoin the \nWPO community\n — comment, rate & more\n Already a member? Log In\n Register Free →\n No thanks\n Home\n ›\n Sweepstakes\n ›\n Prime Cu"
+     "min_age_guess": 21,
+     "snippet": "﻿\nSkip to content\n Community\n |\n Tips & Blog\n |\n Power Sweeper\n WinPrizesOnline\n All Sweepstakes\n Ending Soon\n New Entries\n Most Popular\n Instant Win\n Winners Circle\n Tips & Blog\n Community\n ★ Power Sweeper\n Log In\n Join Free →\n Power Sweeper — your personal sweepstakes manager. Track entries, set reminders and win more. \n Upgrade Now → \n ✕\nJoin WinPrizesOnline — Enter More Sweepstakes\n ×\nSign up free and enjoy:\nEntry Tracking\n — know exactly when you can enter again\nDaily Newsletter\n with the latest sweepstakes & picks\nSave Favorites\n to your personal list\nJoin the \nWPO community\n — comment, rate & more\n Already a member? Log In\n Register Free →\n No thanks\n Home\n ›\n Sweepstakes\n ›\n Gibson J"
     }
    ],
    "retry_later": {
-    "no entry link found": 5
+    "no entry link found": 4
    },
    "no_entry_samples": [
     {
-     "source_url": "https://www.winprizesonline.com/Techniks-Holiday-Giveaway/",
-     "title": "Techniks Holiday Giveaway",
+     "source_url": "https://www.winprizesonline.com/Flaus-Ultimate-Wish-List-Giveaway/",
+     "title": "Flaus Ultimate Wish List Giveaway",
      "entry_link_hints": [
-      {
-       "href": "https://techniksusa.com",
-       "text": "Techniks",
-       "onsite": false
-      },
-      {
-       "href": "https://techniksusa.com",
-       "text": "techniksusa.com",
-       "onsite": false
-      },
       {
        "href": "https://www.winprizesonline.com/daily/sweepstakes/",
        "text": "Daily Entry",
@@ -159,23 +104,18 @@
      ]
     },
     {
-     "source_url": "https://www.winprizesonline.com/Blue-Diamond-Inspired-Giveaway/",
-     "title": "Blue Diamond Inspired Giveaway",
+     "source_url": "https://www.winprizesonline.com/Corona-Baywatch-Sweepstakes/",
+     "title": "Corona Baywatch Sweepstakes",
      "entry_link_hints": [
       {
-       "href": "https://kudosz.com",
-       "text": "Kudosz",
+       "href": "https://coronausa.com",
+       "text": "Crown Imports",
        "onsite": false
       },
       {
-       "href": "https://kudosz.com",
-       "text": "kudosz.com",
+       "href": "https://coronausa.com",
+       "text": "coronausa.com",
        "onsite": false
-      },
-      {
-       "href": "https://www.winprizesonline.com/Go-Solutions-Pet-Food-Baking-Giveaway/",
-       "text": "Go Solutions Pet Food Baking G...",
-       "onsite": true
       },
       {
        "href": "https://www.winprizesonline.com/daily/sweepstakes/",
@@ -192,6 +132,6 @@
    ]
   }
  },
- "total_candidates": 1070,
- "details_budget_left": 118
+ "total_candidates": 1079,
+ "details_budget_left": 109
 }
