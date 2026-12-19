@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-19T11:17:02+00:00",
- "count": 1097,
+ "updated": "2026-12-19T21:17:02+00:00",
+ "count": 1113,
  "candidates": {
   "https://rigdsupply.com/pages/double-d-sweepstakes": {
    "title": "RiG'd Supply Double D Sweepstakes",
@@ -297,17 +297,17 @@
    "last_seen": "2026-12-19"
   },
   "https://forms.sonymusicfans.com/campaign/sony-music-nashville-10-days-of-giveaways": {
-   "title": "Sony Music Nashville “10 Days of Giveaways” Sweepstakes",
-   "source_url": "https://www.freestufftimes.com/contests/19/sony-music-nashville-10-days-of-giveaways-sweepstakes/",
+   "title": "2026 Vinyl Giveaway Sweepstakes",
+   "source_url": "https://www.winprizesonline.com/2026-Vinyl-Giveaway-Sweepstakes/",
    "entry_url": "https://forms.sonymusicfans.com/campaign/sony-music-nashville-10-days-of-giveaways/",
    "rules_url": null,
    "ends_guess": "2026-12-25",
-   "ends_text": "Last day to enter: Fri, Dec 25",
-   "ends_how": "inferred",
-   "frequency_guess": "once",
+   "ends_text": "Expires\n 12-25-2026",
+   "ends_how": "explicit",
+   "frequency_guess": "daily",
    "min_age_guess": null,
-   "value_guess": 3000,
-   "category_guess": "gift_card",
+   "value_guess": 37175,
+   "category_guess": "other",
    "flags": {
     "us_mentioned": false,
     "foreign_only": false,
@@ -316,11 +316,9 @@
     "local_only": false,
     "social_entry": false
    },
-   "review_flags": [
-    "end_date_inferred"
-   ],
+   "review_flags": [],
    "key": "https://forms.sonymusicfans.com/campaign/sony-music-nashville-10-days-of-giveaways",
-   "source": "freestufftimes",
+   "source": "winprizesonline",
    "first_seen": "2026-12-19",
    "last_seen": "2026-12-19"
   },
@@ -859,6 +857,430 @@
    "review_flags": [],
    "key": "https://blog.sulky.com/handmade-holiday-giveaway",
    "source": "winprizesonline",
+   "first_seen": "2026-12-19",
+   "last_seen": "2026-12-19"
+  },
+  "https://kraftheinz.com/kraft-mac-and-cheese/cheesepowdersweepstakes": {
+   "title": "Kraft Mac & Cheese Blue Box Pictures Cheese Powder Giveaway",
+   "source_url": "https://www.freestufftimes.com/contests/19/kraft-mac-cheese-blue-box-pictures-cheese-powder-giveaway/",
+   "entry_url": "https://www.kraftheinz.com/kraft-mac-and-cheese/cheesepowdersweepstakes",
+   "rules_url": null,
+   "ends_guess": "2026-12-26",
+   "ends_text": "Last day to enter: Sat, Dec 26",
+   "ends_how": "inferred",
+   "frequency_guess": "once",
+   "min_age_guess": null,
+   "value_guess": 3000,
+   "category_guess": "gift_card",
+   "flags": {
+    "us_mentioned": false,
+    "foreign_only": false,
+    "nj_excluded": false,
+    "purchase_required": false,
+    "local_only": false,
+    "social_entry": false
+   },
+   "review_flags": [
+    "end_date_inferred"
+   ],
+   "key": "https://kraftheinz.com/kraft-mac-and-cheese/cheesepowdersweepstakes",
+   "source": "freestufftimes",
+   "first_seen": "2026-12-19",
+   "last_seen": "2026-12-19"
+  },
+  "https://gleam.io/OXTUB/focusfuel-7-days-of-giving-day3": {
+   "title": "FocusFuel 7 Days Of Giving, Day 3",
+   "source_url": "https://www.freestufftimes.com/contests/19/focusfuel-7-days-of-giving-day-3/",
+   "entry_url": "https://gleam.io/OXTUB/focusfuel-7-days-of-giving-day3",
+   "rules_url": null,
+   "ends_guess": "2026-12-23",
+   "ends_text": "Last day to enter: Wed, Dec 23",
+   "ends_how": "inferred",
+   "frequency_guess": "once",
+   "min_age_guess": null,
+   "value_guess": 3000,
+   "category_guess": "gift_card",
+   "flags": {
+    "us_mentioned": false,
+    "foreign_only": false,
+    "nj_excluded": false,
+    "purchase_required": false,
+    "local_only": false,
+    "social_entry": false
+   },
+   "review_flags": [
+    "end_date_inferred"
+   ],
+   "key": "https://gleam.io/OXTUB/focusfuel-7-days-of-giving-day3",
+   "source": "freestufftimes",
+   "first_seen": "2026-12-19",
+   "last_seen": "2026-12-19"
+  },
+  "https://demaindiamonds.com/": {
+   "title": "Demain “Paris for Two” Sweepstakes",
+   "source_url": "https://www.freestufftimes.com/contests/19/demain-paris-for-two-sweepstakes/",
+   "entry_url": "https://demaindiamonds.com/",
+   "rules_url": null,
+   "ends_guess": "2027-05-31",
+   "ends_text": "Last day to enter: Mon, May 31, 2027",
+   "ends_how": "explicit",
+   "frequency_guess": "once",
+   "min_age_guess": null,
+   "value_guess": 6000,
+   "category_guess": "gift_card",
+   "flags": {
+    "us_mentioned": true,
+    "foreign_only": false,
+    "nj_excluded": false,
+    "purchase_required": false,
+    "local_only": false,
+    "social_entry": false
+   },
+   "review_flags": [],
+   "key": "https://demaindiamonds.com/",
+   "source": "freestufftimes",
+   "first_seen": "2026-12-19",
+   "last_seen": "2026-12-19"
+  },
+  "https://tourradar.com/travel/win-a-trip-for-two-in-egypt": {
+   "title": "Tour Radar Egypt Trip Giveaway",
+   "source_url": "https://www.freestufftimes.com/contests/19/tour-radar-egypt-trip-giveaway/",
+   "entry_url": "https://www.tourradar.com/travel/win-a-trip-for-two-in-egypt",
+   "rules_url": null,
+   "ends_guess": "2026-12-31",
+   "ends_text": "Last day to enter: Thu, Dec 31",
+   "ends_how": "inferred",
+   "frequency_guess": "once",
+   "min_age_guess": null,
+   "value_guess": 3000,
+   "category_guess": "trip",
+   "flags": {
+    "us_mentioned": false,
+    "foreign_only": false,
+    "nj_excluded": false,
+    "purchase_required": false,
+    "local_only": false,
+    "social_entry": false
+   },
+   "review_flags": [
+    "end_date_inferred"
+   ],
+   "key": "https://tourradar.com/travel/win-a-trip-for-two-in-egypt",
+   "source": "freestufftimes",
+   "first_seen": "2026-12-19",
+   "last_seen": "2026-12-19"
+  },
+  "https://taxslayer.com/sweepstakes": {
+   "title": "TaxSlayer--Slay Your Refund Sweepstakes",
+   "source_url": "https://www.freestufftimes.com/contests/19/taxslayer-slay-your-refund-sweepstakes/",
+   "entry_url": "https://www.taxslayer.com/sweepstakes",
+   "rules_url": null,
+   "ends_guess": "2027-04-15",
+   "ends_text": "Last day to enter: Thu, Apr 15, 2027",
+   "ends_how": "explicit",
+   "frequency_guess": "daily",
+   "min_age_guess": null,
+   "value_guess": 3804,
+   "category_guess": "gift_card",
+   "flags": {
+    "us_mentioned": false,
+    "foreign_only": false,
+    "nj_excluded": false,
+    "purchase_required": false,
+    "local_only": false,
+    "social_entry": false
+   },
+   "review_flags": [],
+   "key": "https://taxslayer.com/sweepstakes",
+   "source": "freestufftimes",
+   "first_seen": "2026-12-19",
+   "last_seen": "2026-12-19"
+  },
+  "https://web.witcontests.com/pgatour/sweepstakes/win/pga-tour-holiday-gift-guide-261125": {
+   "title": "PGA Tour Holiday Gift Guide Sweepstakes",
+   "source_url": "https://www.freestufftimes.com/contests/19/pga-tour-holiday-gift-guide-sweepstakes/",
+   "entry_url": "https://web.witcontests.com/pgatour/sweepstakes/win/pga-tour-holiday-gift-guide-261125",
+   "rules_url": null,
+   "ends_guess": "2026-12-20",
+   "ends_text": "Last day to enter: Sun, Dec 20",
+   "ends_how": "inferred",
+   "frequency_guess": "once",
+   "min_age_guess": null,
+   "value_guess": 3000,
+   "category_guess": "gift_card",
+   "flags": {
+    "us_mentioned": false,
+    "foreign_only": false,
+    "nj_excluded": false,
+    "purchase_required": false,
+    "local_only": false,
+    "social_entry": false
+   },
+   "review_flags": [
+    "end_date_inferred"
+   ],
+   "key": "https://web.witcontests.com/pgatour/sweepstakes/win/pga-tour-holiday-gift-guide-261125",
+   "source": "freestufftimes",
+   "first_seen": "2026-12-19",
+   "last_seen": "2026-12-19"
+  },
+  "https://ebacamoe.com/": {
+   "title": "64 Win a BIG GC in The Eddie Bauer Red Rocks and Roam Giveaway!",
+   "source_url": "https://thefreebieguy.com/sweepstakes/the-eddie-bauer-red-rocks-and-roam-giveaway-65-winners-get-gift-cards/",
+   "entry_url": "https://ebacamoe.com/",
+   "rules_url": "https://ebacamoe.com/official-rules",
+   "ends_guess": "2027-01-12",
+   "ends_text": "ENDING – \nJanuary 12, 2027",
+   "ends_how": "explicit",
+   "frequency_guess": "daily",
+   "min_age_guess": null,
+   "value_guess": 2000,
+   "category_guess": "cash",
+   "flags": {
+    "us_mentioned": true,
+    "foreign_only": false,
+    "nj_excluded": false,
+    "purchase_required": false,
+    "local_only": false,
+    "social_entry": false
+   },
+   "review_flags": [],
+   "key": "https://ebacamoe.com/",
+   "source": "thefreebieguy",
+   "first_seen": "2026-12-19",
+   "last_seen": "2026-12-19"
+  },
+  "https://taylorportwine.com/tastemakers-sweepstakes.html": {
+   "title": "120 Winners get Merch Prizes in The Tastemakers Sweepstakes!",
+   "source_url": "https://thefreebieguy.com/sweepstakes/120-winners-get-merchandise-prizes-in-the-tastemakers-sweepstakes/",
+   "entry_url": "https://www.taylorportwine.com/tastemakers-sweepstakes.html",
+   "rules_url": "https://social-ejg-dm.s3.us-east-1.amazonaws.com/taylor/Tastemakers+Sweepstakes+Official+Rules_v2.pdf",
+   "ends_guess": "2026-12-31",
+   "ends_text": "ENDING – \nDecember 31, 2026",
+   "ends_how": "explicit",
+   "frequency_guess": "unknown",
+   "min_age_guess": 21,
+   "value_guess": 5,
+   "category_guess": "cash",
+   "flags": {
+    "us_mentioned": true,
+    "foreign_only": false,
+    "nj_excluded": false,
+    "purchase_required": false,
+    "local_only": false,
+    "social_entry": false
+   },
+   "review_flags": [],
+   "key": "https://taylorportwine.com/tastemakers-sweepstakes.html",
+   "source": "thefreebieguy",
+   "first_seen": "2026-12-19",
+   "last_seen": "2026-12-19"
+  },
+  "https://outback.com/best-steaks-ever": {
+   "title": "Win Up to $1,000 in Outback Steakhouse Gift Cards!",
+   "source_url": "https://thefreebieguy.com/sweepstakes/win-up-to-1000-in-outback-steakhouse-gift-cards/",
+   "entry_url": "https://www.outback.com/best-steaks-ever",
+   "rules_url": "https://www.outback.com/best-steaks-ever/official-rules",
+   "ends_guess": "2026-12-28",
+   "ends_text": "ENDING – \nDecember 28, 2026",
+   "ends_how": "explicit",
+   "frequency_guess": "once",
+   "min_age_guess": 18,
+   "value_guess": 1750,
+   "category_guess": "gift_card",
+   "flags": {
+    "us_mentioned": true,
+    "foreign_only": false,
+    "nj_excluded": false,
+    "purchase_required": false,
+    "local_only": false,
+    "social_entry": false
+   },
+   "review_flags": [],
+   "key": "https://outback.com/best-steaks-ever",
+   "source": "thefreebieguy",
+   "first_seen": "2026-12-19",
+   "last_seen": "2026-12-19"
+  },
+  "https://starbucks-survey2.promo.eprize.com/register": {
+   "title": "1.2K Win a GC in The Starbucks Customer Experience Sweeps!",
+   "source_url": "https://thefreebieguy.com/sweepstakes/starbucks-customer-experience-sweepstakes/",
+   "entry_url": "https://starbucks-survey2.promo.eprize.com/register",
+   "rules_url": "https://starbucks.promo.eprize.com/survey/public/COMPILED/en/fulfillment/rules_2021.ae83bf2ad04b5fa42cfdec81f0c8479d.pdf",
+   "ends_guess": "2027-09-30",
+   "ends_text": "ENDING – \nSeptember 30, 2027",
+   "ends_how": "explicit",
+   "frequency_guess": "unknown",
+   "min_age_guess": 18,
+   "value_guess": 100,
+   "category_guess": "cash",
+   "flags": {
+    "us_mentioned": true,
+    "foreign_only": false,
+    "nj_excluded": false,
+    "purchase_required": false,
+    "local_only": false,
+    "social_entry": false
+   },
+   "review_flags": [],
+   "key": "https://starbucks-survey2.promo.eprize.com/register",
+   "source": "thefreebieguy",
+   "first_seen": "2026-12-19",
+   "last_seen": "2026-12-19"
+  },
+  "https://happyholi-lays.com/amoe": {
+   "title": "1,279 Will Win Lay's Merch + More in the Happy Holi-Lays IWG!",
+   "source_url": "https://thefreebieguy.com/sweepstakes/1279-will-win-lays-merch-more-in-the-happy-holi-lays-iwg/",
+   "entry_url": "https://www.happyholi-lays.com/amoe/",
+   "rules_url": "https://www.happyholi-lays.com/rules/",
+   "ends_guess": "2026-12-27",
+   "ends_text": "ENDING – \nDecember 27, 2026",
+   "ends_how": "explicit",
+   "frequency_guess": "daily",
+   "min_age_guess": 19,
+   "value_guess": 355,
+   "category_guess": "cash",
+   "flags": {
+    "us_mentioned": true,
+    "foreign_only": false,
+    "nj_excluded": false,
+    "purchase_required": false,
+    "local_only": false,
+    "social_entry": false
+   },
+   "review_flags": [],
+   "key": "https://happyholi-lays.com/amoe",
+   "source": "thefreebieguy",
+   "first_seen": "2026-12-19",
+   "last_seen": "2026-12-19"
+  },
+  "https://michelobultra.com/superioraccess/rinkside27": {
+   "title": "Win a Fanatics Gift Card in The Michelob Ultra Rinkside ’26",
+   "source_url": "https://thefreebieguy.com/sweepstakes/win-a-fanatics-gift-card-in-the-michelob-ultra-rinkside-26-27-sweepstakes/",
+   "entry_url": "https://www.michelobultra.com/superioraccess/rinkside27",
+   "rules_url": "https://www.michelobultra.com/rules",
+   "ends_guess": "2027-06-20",
+   "ends_text": "ENDING – \nJune 20, 2027",
+   "ends_how": "explicit",
+   "frequency_guess": "once",
+   "min_age_guess": 21,
+   "value_guess": 900,
+   "category_guess": "gift_card",
+   "flags": {
+    "us_mentioned": true,
+    "foreign_only": false,
+    "nj_excluded": false,
+    "purchase_required": false,
+    "local_only": false,
+    "social_entry": false
+   },
+   "review_flags": [],
+   "key": "https://michelobultra.com/superioraccess/rinkside27",
+   "source": "thefreebieguy",
+   "first_seen": "2026-12-19",
+   "last_seen": "2026-12-19"
+  },
+  "https://ramseysolutions.com/giveaway/ramsey-cash-giveaway": {
+   "title": "9 Winners Get $500 Cash or More in the Ramsey Cash Giveaway!!",
+   "source_url": "https://thefreebieguy.com/sweepstakes/9-winners-get-500-cash-or-more-in-the-ramsey-cash-giveaway/",
+   "entry_url": "https://www.ramseysolutions.com/giveaway/ramsey-cash-giveaway",
+   "rules_url": "https://www.ramseysolutions.com/company/policies/ramsey-cash-giveaway-official-rules",
+   "ends_guess": "2026-12-20",
+   "ends_text": "ENDING – \nDecember 20, 2026",
+   "ends_how": "explicit",
+   "frequency_guess": "daily",
+   "min_age_guess": 18,
+   "value_guess": 10000,
+   "category_guess": "cash",
+   "flags": {
+    "us_mentioned": true,
+    "foreign_only": false,
+    "nj_excluded": false,
+    "purchase_required": false,
+    "local_only": false,
+    "social_entry": false
+   },
+   "review_flags": [],
+   "key": "https://ramseysolutions.com/giveaway/ramsey-cash-giveaway",
+   "source": "thefreebieguy",
+   "first_seen": "2026-12-19",
+   "last_seen": "2026-12-19"
+  },
+  "https://news.iheart.com/promotions/iheartradio-jingle-ball-x-jcpenney-sweepstakes-1925115": {
+   "title": "Win a Trip to NYC for Jingle Ball, JCPenney Gift Cards & More!",
+   "source_url": "https://thefreebieguy.com/sweepstakes/win-a-trip-to-nyc-for-jingle-ball-jcpenney-gift-cards-more/",
+   "entry_url": "https://news.iheart.com/promotions/iheartradio-jingle-ball-x-jcpenney-sweepstakes-1925115/",
+   "rules_url": "https://news.iheart.com/rules/",
+   "ends_guess": "2026-12-20",
+   "ends_text": "ENDING – \nDecember 20, 2026",
+   "ends_how": "explicit",
+   "frequency_guess": "daily",
+   "min_age_guess": 18,
+   "value_guess": 13050,
+   "category_guess": "gift_card",
+   "flags": {
+    "us_mentioned": true,
+    "foreign_only": false,
+    "nj_excluded": false,
+    "purchase_required": false,
+    "local_only": false,
+    "social_entry": false
+   },
+   "review_flags": [],
+   "key": "https://news.iheart.com/promotions/iheartradio-jingle-ball-x-jcpenney-sweepstakes-1925115",
+   "source": "thefreebieguy",
+   "first_seen": "2026-12-19",
+   "last_seen": "2026-12-19"
+  },
+  "https://pepsipromos.com/Knicks": {
+   "title": "Win New York Knicks Tickets!",
+   "source_url": "https://thefreebieguy.com/sweepstakes/win-new-york-knicks-tickets/",
+   "entry_url": "https://pepsipromos.com/Knicks/",
+   "rules_url": "https://pepsipromos.com/knicks/knicks_rules/",
+   "ends_guess": "2026-12-31",
+   "ends_text": "ENDING – \nDecember 31, 2026",
+   "ends_how": "explicit",
+   "frequency_guess": "daily",
+   "min_age_guess": 18,
+   "value_guess": 550,
+   "category_guess": "cash",
+   "flags": {
+    "us_mentioned": false,
+    "foreign_only": false,
+    "nj_excluded": false,
+    "purchase_required": false,
+    "local_only": false,
+    "social_entry": false
+   },
+   "review_flags": [],
+   "key": "https://pepsipromos.com/Knicks",
+   "source": "thefreebieguy",
+   "first_seen": "2026-12-19",
+   "last_seen": "2026-12-19"
+  },
+  "https://hinttreatyourselfsweeps.com/home": {
+   "title": "Win a Trip to Palm Springs, Aspen or New York City!",
+   "source_url": "https://thefreebieguy.com/sweepstakes/win-a-trip-to-palm-springs-aspen-or-new-york-city/",
+   "entry_url": "https://www.hinttreatyourselfsweeps.com/home",
+   "rules_url": "https://www.hinttreatyourselfsweeps.com/rules",
+   "ends_guess": "2027-02-28",
+   "ends_text": "ENDING – \nFebruary 28, 2027",
+   "ends_how": "explicit",
+   "frequency_guess": "daily",
+   "min_age_guess": 18,
+   "value_guess": 800,
+   "category_guess": "trip",
+   "flags": {
+    "us_mentioned": true,
+    "foreign_only": false,
+    "nj_excluded": false,
+    "purchase_required": false,
+    "local_only": false,
+    "social_entry": false
+   },
+   "review_flags": [],
+   "key": "https://hinttreatyourselfsweeps.com/home",
+   "source": "thefreebieguy",
    "first_seen": "2026-12-19",
    "last_seen": "2026-12-19"
   },
@@ -1870,15 +2292,15 @@
   },
   "https://gleam.io/tFDm7/iphone-17-giveaway-dec-2026-mar-2027": {
    "title": "Canadian Protein Apple iPhone 17 Giveaway",
-   "source_url": "https://www.freestufftimes.com/contests/18/canadian-protein-apple-iphone-17-giveaway-4/",
+   "source_url": "https://www.winprizesonline.com/Canadian-Protein-Apple-iPhone-17-Giveaway/",
    "entry_url": "https://gleam.io/tFDm7/iphone-17-giveaway-dec-2026-mar-2027",
    "rules_url": null,
-   "ends_guess": "2027-03-18",
-   "ends_text": "Last day to enter: Thu, Mar 18, 2027",
+   "ends_guess": "2027-03-17",
+   "ends_text": "Expires\n 03-17-2027",
    "ends_how": "explicit",
-   "frequency_guess": "once",
+   "frequency_guess": "daily",
    "min_age_guess": null,
-   "value_guess": 3000,
+   "value_guess": 42347,
    "category_guess": "electronics",
    "flags": {
     "us_mentioned": false,
@@ -1890,9 +2312,9 @@
    },
    "review_flags": [],
    "key": "https://gleam.io/tFDm7/iphone-17-giveaway-dec-2026-mar-2027",
-   "source": "freestufftimes",
+   "source": "winprizesonline",
    "first_seen": "2026-12-18",
-   "last_seen": "2026-12-18"
+   "last_seen": "2026-12-19"
   },
   "https://mindfullmatcha.com/pages/win?src=ref&r=mtjrp1jm": {
    "title": "Mind Full Matcha Year of Matcha Giveaway",
@@ -23837,8 +24259,8 @@
    "last_seen": "2026-11-10"
   },
   "https://santamargheritawines.com/holidaygiveaway": {
-   "title": "725 Win Candles in The Uncork an Extraordinary Moment Holiday Sweeps!",
-   "source_url": "https://thefreebieguy.com/sweepstakes/725-win-candles-in-the-uncork-an-extraordinary-moment-holiday-sweeps/",
+   "title": "725 Will Win a Set of 5 Santa Margherita Scented Candles!",
+   "source_url": "https://thefreebieguy.com/sweepstakes/725-will-win-a-set-of-5-santa-margherita-scented-candles/",
    "entry_url": "https://www.santamargheritawines.com/holidaygiveaway",
    "rules_url": "https://www.santamargheritawines.com/holidaygiveawayrules",
    "ends_guess": "2026-12-31",
@@ -23849,7 +24271,7 @@
    "value_guess": 77,
    "category_guess": "cash",
    "flags": {
-    "us_mentioned": true,
+    "us_mentioned": false,
     "foreign_only": false,
     "nj_excluded": false,
     "purchase_required": false,
@@ -23860,7 +24282,7 @@
    "key": "https://santamargheritawines.com/holidaygiveaway",
    "source": "thefreebieguy",
    "first_seen": "2026-11-10",
-   "last_seen": "2026-11-10"
+   "last_seen": "2026-12-19"
   },
   "https://artika.com/pages/contest": {
    "title": "Artika Winter Glow Sweepstakes",
@@ -25113,19 +25535,19 @@
    "last_seen": "2026-11-05"
   },
   "https://hydrateandwin2026.com/": {
-   "title": "Electrolit Holiday Hydration Sweepstakes",
-   "source_url": "https://www.winprizesonline.com/Electrolit-Holiday-Hydration-Sweepstakes/",
-   "entry_url": "https://hydrateandwin2026.com/",
-   "rules_url": null,
+   "title": "Win $1,000 in The North Face Gift Cards!",
+   "source_url": "https://thefreebieguy.com/sweepstakes/win-1000-in-the-north-face-gift-cards/",
+   "entry_url": "https://www.hydrateandwin2026.com/",
+   "rules_url": "https://www.hydrateandwin2026.com/sections/showsweeprules/ElectrolitHolidayHydrationSweepstakes/eng",
    "ends_guess": "2027-01-03",
-   "ends_text": "Expires\n 01-03-2027",
+   "ends_text": "ENDING – \nJanuary 3, 2027",
    "ends_how": "explicit",
-   "frequency_guess": "daily",
+   "frequency_guess": "once",
    "min_age_guess": 18,
    "value_guess": 13600,
    "category_guess": "gift_card",
    "flags": {
-    "us_mentioned": false,
+    "us_mentioned": true,
     "foreign_only": false,
     "nj_excluded": false,
     "purchase_required": false,
@@ -25134,9 +25556,9 @@
    },
    "review_flags": [],
    "key": "https://hydrateandwin2026.com/",
-   "source": "winprizesonline",
+   "source": "thefreebieguy",
    "first_seen": "2026-11-05",
-   "last_seen": "2026-11-06"
+   "last_seen": "2026-12-19"
   },
   "https://superweektrip.com/enter": {
    "title": "Win a Trip to Los Angeles in the Super Week Sweepstakes!",
@@ -28589,18 +29011,18 @@
    "review_flags": []
   },
   "https://coca-cola.com/us/en/offerings/holiday-sweeps": {
-   "title": "Coca",
-   "source_url": "https://www.winprizesonline.com/Coca-Cola-Holiday-Sweepstakes/",
+   "title": "Instantly Win 1 of 80K+ Prizes in The Coca‑Cola 2026 Holiday Sweeps & IWG!",
+   "source_url": "https://thefreebieguy.com/sweepstakes/instantly-win-1-of-80k-prizes-in-the-coca-cola-2026-holiday-sweeps-iwg/",
    "entry_url": "https://www.coca-cola.com/us/en/offerings/holiday-sweeps",
    "rules_url": null,
    "ends_guess": "2027-01-03",
-   "ends_text": "Expires\n 01-03-2027",
+   "ends_text": "ENDING – \nJanuary 3, 2027",
    "frequency_guess": "daily",
    "min_age_guess": null,
-   "value_guess": 250000,
-   "category_guess": "gift_card",
+   "value_guess": 4650,
+   "category_guess": "cash",
    "flags": {
-    "us_mentioned": false,
+    "us_mentioned": true,
     "foreign_only": false,
     "nj_excluded": false,
     "purchase_required": false,
@@ -28608,9 +29030,9 @@
     "social_entry": false
    },
    "key": "https://coca-cola.com/us/en/offerings/holiday-sweeps",
-   "source": "winprizesonline",
+   "source": "thefreebieguy",
    "first_seen": "2026-11-03",
-   "last_seen": "2026-11-04",
+   "last_seen": "2026-12-19",
    "ends_how": "explicit",
    "review_flags": []
   },
@@ -28618,7 +29040,7 @@
    "title": "1,440 Win a Wonka Bundle in The Wonka Golden Ticket Sweeps & IWG!",
    "source_url": "https://thefreebieguy.com/sweepstakes/1440-win-a-wonka-bundle-in-the-wonka-golden-ticket-sweeps-iwg/",
    "entry_url": "https://www.wonka.com/us/en/xp/golden-ticket",
-   "rules_url": null,
+   "rules_url": "https://www.wonka.com/us/en/xp/golden-ticket/terms-and-conditions",
    "ends_guess": "2027-07-31",
    "ends_text": "ENDING – \nJuly 31, 2027",
    "frequency_guess": "daily",
@@ -28636,7 +29058,9 @@
    "key": "https://wonka.com/us/en/xp/golden-ticket",
    "source": "thefreebieguy",
    "first_seen": "2026-11-03",
-   "last_seen": "2026-11-03"
+   "last_seen": "2026-12-19",
+   "ends_how": "explicit",
+   "review_flags": []
   },
   "https://coppolaholidayoffer.com/en": {
    "title": "COPPOLA DIAMOND COLLECTION – DIAMOND HOLIDAY PARTY  SWEEPSTAKES",
@@ -28690,13 +29114,13 @@
    "title": "Win a Trip to NYC in Ferrero Rocher's  Raise A Rocher Sweeps!",
    "source_url": "https://thefreebieguy.com/sweepstakes/win-a-trip-to-nyc-in-ferrero-rochers-raise-a-rocher-sweeps/",
    "entry_url": "https://www.ferrerorocher.com/us/en/xp/raise-a-rocher/lead/register/amoe",
-   "rules_url": null,
+   "rules_url": "https://www.ferrerorocher.com/us/en/xp/raise-a-rocher/terms-and-conditions",
    "ends_guess": "2026-12-31",
    "ends_text": "ENDING – \nDecember 31, 2026",
    "frequency_guess": "daily",
    "min_age_guess": 21,
    "value_guess": 5,
-   "category_guess": "cash",
+   "category_guess": "trip",
    "flags": {
     "us_mentioned": true,
     "foreign_only": false,
@@ -28708,7 +29132,9 @@
    "key": "https://ferrerorocher.com/us/en/xp/raise-a-rocher/lead/register/amoe",
    "source": "thefreebieguy",
    "first_seen": "2026-11-03",
-   "last_seen": "2026-11-03"
+   "last_seen": "2026-12-19",
+   "ends_how": "explicit",
+   "review_flags": []
   },
   "https://social-ejg-dm.s3.us-east-1.amazonaws.com/taylor/Tastemakers+Sweepstakes+Official+Rules_v2.pdf": {
    "title": "120 Winners get Merch Prizes in The Tastemakers Sweepstakes!",
@@ -28744,7 +29170,7 @@
    "frequency_guess": "daily",
    "min_age_guess": 21,
    "value_guess": 200,
-   "category_guess": "cash",
+   "category_guess": "gift_card",
    "flags": {
     "us_mentioned": true,
     "foreign_only": false,
@@ -28756,10 +29182,12 @@
    "key": "https://coronausa.com/pages/holiday",
    "source": "thefreebieguy",
    "first_seen": "2026-11-03",
-   "last_seen": "2026-11-03"
+   "last_seen": "2026-12-19",
+   "ends_how": "explicit",
+   "review_flags": []
   },
   "https://go.magik.ly/ml/4hyl7": {
-   "title": "14,000 Win a Goodie Box from Chewy!",
+   "title": "Chewy Claus is BACK! 14,000 Win a Goodie Box from Chewy!",
    "source_url": "https://thefreebieguy.com/sweepstakes/14000-win-a-goodie-box-from-chewy/",
    "entry_url": "https://go.magik.ly/ml/4hyl7/",
    "rules_url": null,
@@ -28780,7 +29208,9 @@
    "key": "https://go.magik.ly/ml/4hyl7",
    "source": "thefreebieguy",
    "first_seen": "2026-11-03",
-   "last_seen": "2026-11-03"
+   "last_seen": "2026-12-19",
+   "ends_how": "explicit",
+   "review_flags": []
   },
   "https://hydrateandwin2026.com/sections/showsweeprules/ElectrolitHolidayHydrationSweepstakes/eng": {
    "title": "Win $1,000 in The North Face Gift Cards!",
@@ -28834,7 +29264,7 @@
    "title": "Win 1 of 600 Swag Prizes in BuzzBallz Sip & Send Holiday Sweeps!",
    "source_url": "https://thefreebieguy.com/sweepstakes/win-1-of-600-swag-prizes-in-buzzballz-sip-send-holiday-sweeps/",
    "entry_url": "https://www.buzzballzholiday.com/",
-   "rules_url": null,
+   "rules_url": "https://www.mdmgames.com/MDMAdmin/RulesPolicies/buzzballzholiday_OfficialRules.html",
    "ends_guess": "2027-01-01",
    "ends_text": "ENDING – \nJanuary 1, 2027",
    "frequency_guess": "once",
@@ -28852,19 +29282,21 @@
    "key": "https://buzzballzholiday.com/",
    "source": "thefreebieguy",
    "first_seen": "2026-11-03",
-   "last_seen": "2026-11-03"
+   "last_seen": "2026-12-19",
+   "ends_how": "explicit",
+   "review_flags": []
   },
   "https://survey.walmart.com/": {
    "title": "755 Win Walmart Gift Cards in Their November",
    "source_url": "https://thefreebieguy.com/sweepstakes/walmart-quarterly-sweepstakes/",
    "entry_url": "https://survey.walmart.com/?walmart-store-core",
-   "rules_url": null,
+   "rules_url": "https://corporate.walmart.com/walmart-customer-satisfaction-sweepstakes-rules",
    "ends_guess": "2027-01-29",
    "ends_text": "ENDING – \nJanuary 29, 2027",
    "frequency_guess": "daily",
    "min_age_guess": 21,
    "value_guess": 1000,
-   "category_guess": "cash",
+   "category_guess": "gift_card",
    "flags": {
     "us_mentioned": true,
     "foreign_only": false,
@@ -28876,7 +29308,9 @@
    "key": "https://survey.walmart.com/",
    "source": "thefreebieguy",
    "first_seen": "2026-11-03",
-   "last_seen": "2026-11-03"
+   "last_seen": "2026-12-19",
+   "ends_how": "explicit",
+   "review_flags": []
   },
   "https://starbucks.promo.eprize.com/survey/public/COMPILED/en/fulfillment/rules_2021.ae83bf2ad04b5fa42cfdec81f0c8479d.pdf": {
    "title": "1.2K Win a GC in The Starbucks Customer Experience Sweeps!",
@@ -28903,10 +29337,10 @@
    "last_seen": "2026-11-03"
   },
   "https://uncapstars.starbucks.com/": {
-   "title": "Starbuck's is Giving Away 300,000+ Instant Win Prizes!",
+   "title": "Starbucks is Giving Away 300,000+ Instant Win Prizes!",
    "source_url": "https://thefreebieguy.com/sweepstakes/starbucks-is-giving-away-300000-instant-win-prizes/",
    "entry_url": "https://uncapstars.starbucks.com/",
-   "rules_url": null,
+   "rules_url": "https://starbucks.promo.eprize.com/uncapscanwin2026/public/fulfillment/rules.pdf",
    "ends_guess": "2026-12-31",
    "ends_text": "ENDING – \nDecember 31, 2026",
    "frequency_guess": "daily",
@@ -28924,7 +29358,9 @@
    "key": "https://uncapstars.starbucks.com/",
    "source": "thefreebieguy",
    "first_seen": "2026-11-03",
-   "last_seen": "2026-11-03"
+   "last_seen": "2026-12-19",
+   "ends_how": "explicit",
+   "review_flags": []
   },
   "https://calisqueeze.com/win-a-cali-squeeze-yeti-cooler": {
    "title": "Win a Custom Cali Squeeze YETI Cooler!",
@@ -28948,7 +29384,9 @@
    "key": "https://calisqueeze.com/win-a-cali-squeeze-yeti-cooler",
    "source": "thefreebieguy",
    "first_seen": "2026-11-03",
-   "last_seen": "2026-11-03"
+   "last_seen": "2026-12-19",
+   "ends_how": "explicit",
+   "review_flags": []
   },
   "https://takeflightwithpepsi.com/": {
    "title": "Win a Trip for Two to Super Bowl LXI and Weekly Prizes!",
@@ -28960,7 +29398,7 @@
    "frequency_guess": "daily",
    "min_age_guess": 18,
    "value_guess": 11400,
-   "category_guess": "cash",
+   "category_guess": "trip",
    "flags": {
     "us_mentioned": true,
     "foreign_only": false,
@@ -28972,7 +29410,9 @@
    "key": "https://takeflightwithpepsi.com/",
    "source": "thefreebieguy",
    "first_seen": "2026-11-03",
-   "last_seen": "2026-11-03"
+   "last_seen": "2026-12-19",
+   "ends_how": "explicit",
+   "review_flags": []
   },
   "https://happyholi-lays.com/rules": {
    "title": "1,279 Will Win Lay's Merch + More in the Happy Holi",
@@ -29020,7 +29460,9 @@
    "key": "https://foodnetwork.com/sponsored/sweepstakes/home-for-the-holidays",
    "source": "thefreebieguy",
    "first_seen": "2026-11-03",
-   "last_seen": "2026-11-03"
+   "last_seen": "2026-12-19",
+   "ends_how": "explicit",
+   "review_flags": []
   },
   "https://michelobultra.com/rules": {
    "title": "Win a Fanatics Gift Card in The Michelob Ultra Rinkside ’26",
@@ -29142,7 +29584,9 @@
    "key": "https://dixxon.com/pages/free-flannels-for-year-giveaway",
    "source": "thefreebieguy",
    "first_seen": "2026-11-03",
-   "last_seen": "2026-11-03"
+   "last_seen": "2026-12-19",
+   "ends_how": "explicit",
+   "review_flags": []
   },
   "https://ramseysolutions.com/company/policies/ramsey-cash-giveaway-official-rules": {
    "title": "9 Winners Get $500 Cash or More in the Ramsey Cash Giveaway!!",
@@ -29178,7 +29622,7 @@
    "frequency_guess": "once",
    "min_age_guess": 18,
    "value_guess": 12950,
-   "category_guess": "cash",
+   "category_guess": "trip",
    "flags": {
     "us_mentioned": true,
     "foreign_only": false,
@@ -29190,7 +29634,9 @@
    "key": "https://alwaysdiscreetsweepstakes.com/",
    "source": "thefreebieguy",
    "first_seen": "2026-11-03",
-   "last_seen": "2026-11-03"
+   "last_seen": "2026-12-19",
+   "ends_how": "explicit",
+   "review_flags": []
   },
   "https://news.iheart.com/rules": {
    "title": "Win a Trip to NYC for Jingle Ball, JCPenney Gift Cards & More!",
@@ -29217,15 +29663,15 @@
    "last_seen": "2026-11-03"
   },
   "https://ahxlegoland.com/en/gate": {
-   "title": "Win a Trip to LEGOLAND in The Arm & Hammer Sweepstakes!",
-   "source_url": "https://thefreebieguy.com/sweepstakes/win-a-trip-to-legoland-in-the-arm-hammer-sweepstakes/",
+   "title": "Win a Trip for Four to Legoland!",
+   "source_url": "https://thefreebieguy.com/sweepstakes/win-a-trip-for-four-to-legoland/",
    "entry_url": "https://www.ahxlegoland.com/en/gate",
    "rules_url": null,
    "ends_guess": "2026-12-31",
    "ends_text": "ENDING – \nDecember 31, 2026",
    "frequency_guess": "once",
    "min_age_guess": 18,
-   "value_guess": 5000,
+   "value_guess": 5,
    "category_guess": "trip",
    "flags": {
     "us_mentioned": true,
@@ -29238,7 +29684,7 @@
    "key": "https://ahxlegoland.com/en/gate",
    "source": "thefreebieguy",
    "first_seen": "2026-11-03",
-   "last_seen": "2026-11-11",
+   "last_seen": "2026-12-19",
    "ends_how": "explicit",
    "review_flags": []
   },
@@ -29294,7 +29740,7 @@
    "title": "300 Winners Score Popcorn, a Blanket + More in The Snack Watch & Win Sweeps!",
    "source_url": "https://thefreebieguy.com/sweepstakes/300-winners-score-popcorn-a-blanket-more-in-the-snack-watch-win-sweeps/",
    "entry_url": "https://snackwatchandwin.com/Home/Landing",
-   "rules_url": null,
+   "rules_url": "https://snackwatchandwin.com/Info/OfficialRules/#main",
    "ends_guess": "2026-12-31",
    "ends_text": "ENDING – \nDecember 31, 2026",
    "frequency_guess": "daily",
@@ -29312,11 +29758,13 @@
    "key": "https://snackwatchandwin.com/Home/Landing",
    "source": "thefreebieguy",
    "first_seen": "2026-11-03",
-   "last_seen": "2026-11-03"
+   "last_seen": "2026-12-19",
+   "ends_how": "explicit",
+   "review_flags": []
   },
   "https://sweepstakes.roundisnow.com/mightyswellsolostove2026": {
-   "title": "Win a Solo Stove in The Mighty Swell Solo Stove Sweepstakes",
-   "source_url": "https://thefreebieguy.com/sweepstakes/win-a-solo-stove-in-the-mighty-swell-solo-stove-sweepstakes/",
+   "title": "Win a Custom Solo Stove in the Mighty Swell Solo Stove Sweepstakes!",
+   "source_url": "https://thefreebieguy.com/sweepstakes/win-a-custom-solo-stove-in-the-mighty-swell-solo-stove-sweepstakes/",
    "entry_url": "https://sweepstakes.roundisnow.com/mightyswellsolostove2026/",
    "rules_url": null,
    "ends_guess": "2026-12-31",
@@ -29336,7 +29784,7 @@
    "key": "https://sweepstakes.roundisnow.com/mightyswellsolostove2026",
    "source": "thefreebieguy",
    "first_seen": "2026-11-03",
-   "last_seen": "2026-11-18",
+   "last_seen": "2026-12-19",
    "ends_how": "explicit",
    "review_flags": []
   },
