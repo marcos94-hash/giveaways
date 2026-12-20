@@ -1,32 +1,32 @@
 {
- "run_at": "2026-12-19T21:17:02+00:00",
+ "run_at": "2026-12-20T11:17:01+00:00",
  "sources": {
   "freestufftimes": {
    "listing_pages": 4,
    "detail_links": 41,
-   "parsed": 6,
-   "skipped_seen": 35,
-   "kept": 6,
+   "parsed": 14,
+   "skipped_seen": 27,
+   "kept": 14,
    "dropped": {},
    "errors": [],
    "samples": [
     {
-     "title": "Kraft Mac & Cheese Blue Box Pictures Cheese Powder Giveaway",
-     "entry_url": "https://www.kraftheinz.com/kraft-mac-and-cheese/cheesepowdersweepstakes",
+     "title": "Drake x Simmons Sporting Goods Giveaway",
+     "entry_url": "https://m.shortstack.page/xjcl86?sre=KxGpX3t4xJpjLSA",
      "rules_url": null,
-     "ends_guess": "2026-12-26",
-     "ends_text": "Last day to enter: Sat, Dec 26",
+     "ends_guess": "2026-12-20",
+     "ends_text": "Last day to enter: Sun, Dec 20",
      "frequency_guess": "once",
      "min_age_guess": null,
      "snippet": "Skip to the contests\n Free Stuff\nBirthday Freebies\nClass Action Settlements\nKids Eat Free\n Contests\nOne Entry\nDaily\nInstant Win Games\nWeekly\nOther\nUnlimited\nMonthly\n10 entries\nMy Saved Posts\n Hot Deals\n Money\nHigh Interest Savings\nBank Account Bonuses\nCredit Card Bonuses\n What I Got\n About\nAbout Free Stuff Times\nContact\nSocial\nFacebook\nInstagram\nTelegram\nPinterest\nFacebook Contests\nFree Stuff RSS Feed\nApps\niPhone\niPad\nAndroid\nEmail\nSubscribe to the Free Stuff Newsletter\n Search for:\n Dark mode\n Menu\n Search for:\nFree Stuff\nBirthday Freebies\nClass Action Settlements\nKids Eat Free\nMoney\nHigh Interest Savings\nBank Account Bonuses\nCredit Card Bonuses\nContests\nOne Entry\nDaily\nInstant Win Games\nWe"
     },
     {
-     "title": "FocusFuel 7 Days Of Giving, Day 3",
-     "entry_url": "https://gleam.io/OXTUB/focusfuel-7-days-of-giving-day3",
+     "title": "iHeartRadio Jingle Ball x JCPenney Sweepstakes",
+     "entry_url": "https://news.iheart.com/promotions/iheartradio-jingle-ball-x-jcpenney-sweepstakes-1925115/",
      "rules_url": null,
-     "ends_guess": "2026-12-23",
-     "ends_text": "Last day to enter: Wed, Dec 23",
-     "frequency_guess": "once",
+     "ends_guess": "2026-12-20",
+     "ends_text": "Last day to enter: Sun, Dec 20",
+     "frequency_guess": "daily",
      "min_age_guess": null,
      "snippet": "Skip to the contests\n Free Stuff\nBirthday Freebies\nClass Action Settlements\nKids Eat Free\n Contests\nOne Entry\nDaily\nInstant Win Games\nWeekly\nOther\nUnlimited\nMonthly\n10 entries\nMy Saved Posts\n Hot Deals\n Money\nHigh Interest Savings\nBank Account Bonuses\nCredit Card Bonuses\n What I Got\n About\nAbout Free Stuff Times\nContact\nSocial\nFacebook\nInstagram\nTelegram\nPinterest\nFacebook Contests\nFree Stuff RSS Feed\nApps\niPhone\niPad\nAndroid\nEmail\nSubscribe to the Free Stuff Newsletter\n Search for:\n Dark mode\n Menu\n Search for:\nFree Stuff\nBirthday Freebies\nClass Action Settlements\nKids Eat Free\nMoney\nHigh Interest Savings\nBank Account Bonuses\nCredit Card Bonuses\nContests\nOne Entry\nDaily\nInstant Win Games\nWe"
     }
@@ -34,75 +34,57 @@
   },
   "thefreebieguy": {
    "listing_pages": 2,
-   "detail_links": 228,
-   "parsed": 29,
-   "skipped_seen": 199,
-   "kept": 28,
-   "dropped": {
-    "ended": 1
-   },
+   "detail_links": 226,
+   "parsed": 0,
+   "skipped_seen": 226,
+   "kept": 0,
+   "dropped": {},
    "errors": [],
-   "samples": [
-    {
-     "title": "Chewy Claus is BACK! 14,000 Win a Goodie Box from Chewy!",
-     "entry_url": "https://go.magik.ly/ml/4hyl7/",
-     "rules_url": null,
-     "ends_guess": "2026-12-24",
-     "ends_text": "ENDING – \nDecember 24, 2026",
-     "frequency_guess": "once",
-     "min_age_guess": 18,
-     "snippet": "Home\nContact Us\nJoin Our Facebook Group\nJoin Our Telegram Group\nTFG Instagram\nEmail Newsletter\nSubmit a Deal\nTips\nMake Money from Home\nClass Action Settlements\nBest Cash Back Apps\nGrocery Surplus Stores Near Me (HUGE LIST)\nStudent Discounts\nWalmart Shopping Tips & Tricks\nWhere To Sell Used Stuff\nDeals\nAll Category Deals\nAll Store Deals\nBlack Friday & Cyber Monday Deals\nAdidas Deals\nAmazon Deals\nAmazon Deals\nAmazon Prime Membership Benefits + Free 30-Day Trial\nFree Amazon Prime Student 6-Month Trial\nAmazon Baby Registry\nAmazon Wedding Registry\nAmazon Pet Deals\nAmazon Snack Deals\nBaby Deals\nBack To School Deals\nBeauty & Personal Care Deals\nBest Buy Deals\nClearance Shopping\nCoach Deals\nCrocs De"
-    },
-    {
-     "title": "64 Win a BIG GC in The Eddie Bauer Red Rocks and Roam Giveaway!",
-     "entry_url": "https://ebacamoe.com/",
-     "rules_url": "https://ebacamoe.com/official-rules",
-     "ends_guess": "2027-01-12",
-     "ends_text": "ENDING – \nJanuary 12, 2027",
-     "frequency_guess": "daily",
-     "min_age_guess": null,
-     "snippet": "Home\nContact Us\nJoin Our Facebook Group\nJoin Our Telegram Group\nTFG Instagram\nEmail Newsletter\nSubmit a Deal\nTips\nMake Money from Home\nClass Action Settlements\nBest Cash Back Apps\nGrocery Surplus Stores Near Me (HUGE LIST)\nStudent Discounts\nWalmart Shopping Tips & Tricks\nWhere To Sell Used Stuff\nDeals\nAll Category Deals\nAll Store Deals\nBlack Friday & Cyber Monday Deals\nAdidas Deals\nAmazon Deals\nAmazon Deals\nAmazon Prime Membership Benefits + Free 30-Day Trial\nFree Amazon Prime Student 6-Month Trial\nAmazon Baby Registry\nAmazon Wedding Registry\nAmazon Pet Deals\nAmazon Snack Deals\nBaby Deals\nBack To School Deals\nBeauty & Personal Care Deals\nBest Buy Deals\nClearance Shopping\nCoach Deals\nCrocs De"
-    }
-   ]
+   "samples": []
   },
   "winprizesonline": {
    "listing_pages": 2,
-   "detail_links": 22,
-   "parsed": 10,
+   "detail_links": 21,
+   "parsed": 9,
    "skipped_seen": 12,
-   "kept": 2,
+   "kept": 4,
    "dropped": {},
    "errors": [],
    "samples": [
     {
-     "title": "Engwe Christmas Giveaway",
+     "title": "Holiday Adventure Giveaway",
+     "entry_url": "https://madisoncreekoutfitters.com/pages/hari-mari-giveaway",
+     "rules_url": null,
+     "ends_guess": "2027-01-15",
+     "ends_text": "Expires\n 01-15-2027",
+     "frequency_guess": "daily",
+     "min_age_guess": 18,
+     "snippet": "﻿\nSkip to content\n Community\n |\n Tips & Blog\n |\n Power Sweeper\n WinPrizesOnline\n All Sweepstakes\n Ending Soon\n New Entries\n Most Popular\n Instant Win\n Winners Circle\n Tips & Blog\n Community\n ★ Power Sweeper\n Log In\n Join Free →\n Power Sweeper — your personal sweepstakes manager. Track entries, set reminders and win more. \n Upgrade Now → \n ✕\nJoin WinPrizesOnline — Enter More Sweepstakes\n ×\nSign up free and enjoy:\nEntry Tracking\n — know exactly when you can enter again\nDaily Newsletter\n with the latest sweepstakes & picks\nSave Favorites\n to your personal list\nJoin the \nWPO community\n — comment, rate & more\n Already a member? Log In\n Register Free →\n No thanks\n Home\n ›\n Sweepstakes\n ›\n Holiday "
+    },
+    {
+     "title": "Sur La Table Hestan Cookware Giveaway",
      "entry_url": null,
      "rules_url": null,
      "ends_guess": "2026-12-21",
      "ends_text": "Expires\n 12-21-2026",
      "frequency_guess": "daily",
      "min_age_guess": 18,
-     "snippet": "﻿\nSkip to content\n Community\n |\n Tips & Blog\n |\n Power Sweeper\n WinPrizesOnline\n All Sweepstakes\n Ending Soon\n New Entries\n Most Popular\n Instant Win\n Winners Circle\n Tips & Blog\n Community\n ★ Power Sweeper\n Log In\n Join Free →\n Power Sweeper — your personal sweepstakes manager. Track entries, set reminders and win more. \n Upgrade Now → \n ✕\nJoin WinPrizesOnline — Enter More Sweepstakes\n ×\nSign up free and enjoy:\nEntry Tracking\n — know exactly when you can enter again\nDaily Newsletter\n with the latest sweepstakes & picks\nSave Favorites\n to your personal list\nJoin the \nWPO community\n — comment, rate & more\n Already a member? Log In\n Register Free →\n No thanks\n Home\n ›\n Sweepstakes\n ›\n Engwe Ch"
-    },
-    {
-     "title": "Gather Round the Table Sweepstakes",
-     "entry_url": null,
-     "rules_url": null,
-     "ends_guess": "2027-01-05",
-     "ends_text": "Expires\n 01-05-2027",
-     "frequency_guess": "daily",
-     "min_age_guess": 18,
-     "snippet": "﻿\nSkip to content\n Community\n |\n Tips & Blog\n |\n Power Sweeper\n WinPrizesOnline\n All Sweepstakes\n Ending Soon\n New Entries\n Most Popular\n Instant Win\n Winners Circle\n Tips & Blog\n Community\n ★ Power Sweeper\n Log In\n Join Free →\n Power Sweeper — your personal sweepstakes manager. Track entries, set reminders and win more. \n Upgrade Now → \n ✕\nJoin WinPrizesOnline — Enter More Sweepstakes\n ×\nSign up free and enjoy:\nEntry Tracking\n — know exactly when you can enter again\nDaily Newsletter\n with the latest sweepstakes & picks\nSave Favorites\n to your personal list\nJoin the \nWPO community\n — comment, rate & more\n Already a member? Log In\n Register Free →\n No thanks\n Home\n ›\n Sweepstakes\n ›\n Gather R"
+     "snippet": "﻿\nSkip to content\n Community\n |\n Tips & Blog\n |\n Power Sweeper\n WinPrizesOnline\n All Sweepstakes\n Ending Soon\n New Entries\n Most Popular\n Instant Win\n Winners Circle\n Tips & Blog\n Community\n ★ Power Sweeper\n Log In\n Join Free →\n Power Sweeper — your personal sweepstakes manager. Track entries, set reminders and win more. \n Upgrade Now → \n ✕\nJoin WinPrizesOnline — Enter More Sweepstakes\n ×\nSign up free and enjoy:\nEntry Tracking\n — know exactly when you can enter again\nDaily Newsletter\n with the latest sweepstakes & picks\nSave Favorites\n to your personal list\nJoin the \nWPO community\n — comment, rate & more\n Already a member? Log In\n Register Free →\n No thanks\n Home\n ›\n Sweepstakes\n ›\n Sur La T"
     }
    ],
    "retry_later": {
-    "no entry link found": 8
+    "no entry link found": 5
    },
    "no_entry_samples": [
     {
-     "source_url": "https://www.winprizesonline.com/Engwe-Christmas-Giveaway/",
-     "title": "Engwe Christmas Giveaway",
+     "source_url": "https://www.winprizesonline.com/Sur-La-Table-Hestan-Cookware-Giveaway/",
+     "title": "Sur La Table Hestan Cookware Giveaway",
      "entry_link_hints": [
+      {
+       "href": "https://www.winprizesonline.com/Official-Crimson-Dynasty-Sweepstakes/",
+       "text": "Official Crimson Dynasty Sweep...",
+       "onsite": true
+      },
       {
        "href": "https://www.winprizesonline.com/daily/sweepstakes/",
        "text": "Daily Entry",
@@ -116,9 +98,24 @@
      ]
     },
     {
-     "source_url": "https://www.winprizesonline.com/Gather-Round-the-Table-Sweepstakes/",
-     "title": "Gather Round the Table Sweepstakes",
+     "source_url": "https://www.winprizesonline.com/Crunch-Time-2027-Sweepstakes/",
+     "title": "Crunch Time 2027 Sweepstakes",
      "entry_link_hints": [
+      {
+       "href": "https://porkrinds.com",
+       "text": "Rudolph Foods Company",
+       "onsite": false
+      },
+      {
+       "href": "https://porkrinds.com",
+       "text": "porkrinds.com",
+       "onsite": false
+      },
+      {
+       "href": "https://www.winprizesonline.com/Official-Crimson-Dynasty-Sweepstakes/",
+       "text": "Official Crimson Dynasty Sweep...",
+       "onsite": true
+      },
       {
        "href": "https://www.winprizesonline.com/daily/sweepstakes/",
        "text": "Daily Entry",
@@ -134,6 +131,6 @@
    ]
   }
  },
- "total_candidates": 1113,
- "details_budget_left": 105
+ "total_candidates": 1101,
+ "details_budget_left": 127
 }
