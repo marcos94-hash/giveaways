@@ -1,34 +1,34 @@
 {
- "run_at": "2026-12-20T21:17:02+00:00",
+ "run_at": "2026-12-21T11:17:01+00:00",
  "sources": {
   "freestufftimes": {
    "listing_pages": 4,
    "detail_links": 41,
-   "parsed": 9,
-   "skipped_seen": 32,
-   "kept": 8,
+   "parsed": 17,
+   "skipped_seen": 24,
+   "kept": 14,
    "dropped": {
-    "social-media-only entry": 1
+    "social-media-only entry": 3
    },
    "errors": [],
    "samples": [
     {
-     "title": "Golf Canada x Levelwear Golf Wardrobe Giveaway",
-     "entry_url": "https://ca.levelwear.com/pages/golf-canada-contest",
+     "title": "Professional Fighters League Road to Dubai Sweepstakes",
+     "entry_url": "https://pflmma.com/roadtodubai",
      "rules_url": null,
      "ends_guess": "2026-12-21",
      "ends_text": "Last day to enter: Mon, Dec 21",
-     "frequency_guess": "once",
+     "frequency_guess": "daily",
      "min_age_guess": null,
      "snippet": "Skip to the contests\n Free Stuff\nBirthday Freebies\nClass Action Settlements\nKids Eat Free\n Contests\nOne Entry\nDaily\nInstant Win Games\nWeekly\nOther\nUnlimited\nMonthly\n10 entries\nMy Saved Posts\n Hot Deals\n Money\nHigh Interest Savings\nBank Account Bonuses\nCredit Card Bonuses\n What I Got\n About\nAbout Free Stuff Times\nContact\nSocial\nFacebook\nInstagram\nTelegram\nPinterest\nFacebook Contests\nFree Stuff RSS Feed\nApps\niPhone\niPad\nAndroid\nEmail\nSubscribe to the Free Stuff Newsletter\n Search for:\n Dark mode\n Menu\n Search for:\nFree Stuff\nBirthday Freebies\nClass Action Settlements\nKids Eat Free\nMoney\nHigh Interest Savings\nBank Account Bonuses\nCredit Card Bonuses\nContests\nOne Entry\nDaily\nInstant Win Games\nWe"
     },
     {
-     "title": "Carnival Sail Away Giveaway",
-     "entry_url": "https://www.instagram.com/p/Dgu2f_quqLB/",
+     "title": "Win a Signed Ukulele from Pernikoff Brothers",
+     "entry_url": "https://www.tunespeak.com/campaign/6b23f9b0dbb19b0001570765",
      "rules_url": null,
-     "ends_guess": "2026-12-23",
-     "ends_text": "Last day to enter: Wed, Dec 23",
-     "frequency_guess": "once",
+     "ends_guess": "2027-02-16",
+     "ends_text": "Last day to enter: Tue, Feb 16, 2027",
+     "frequency_guess": "daily",
      "min_age_guess": null,
      "snippet": "Skip to the contests\n Free Stuff\nBirthday Freebies\nClass Action Settlements\nKids Eat Free\n Contests\nOne Entry\nDaily\nInstant Win Games\nWeekly\nOther\nUnlimited\nMonthly\n10 entries\nMy Saved Posts\n Hot Deals\n Money\nHigh Interest Savings\nBank Account Bonuses\nCredit Card Bonuses\n What I Got\n About\nAbout Free Stuff Times\nContact\nSocial\nFacebook\nInstagram\nTelegram\nPinterest\nFacebook Contests\nFree Stuff RSS Feed\nApps\niPhone\niPad\nAndroid\nEmail\nSubscribe to the Free Stuff Newsletter\n Search for:\n Dark mode\n Menu\n Search for:\nFree Stuff\nBirthday Freebies\nClass Action Settlements\nKids Eat Free\nMoney\nHigh Interest Savings\nBank Account Bonuses\nCredit Card Bonuses\nContests\nOne Entry\nDaily\nInstant Win Games\nWe"
     }
@@ -36,29 +36,19 @@
   },
   "thefreebieguy": {
    "listing_pages": 2,
-   "detail_links": 226,
-   "parsed": 24,
-   "skipped_seen": 202,
-   "kept": 24,
+   "detail_links": 222,
+   "parsed": 1,
+   "skipped_seen": 221,
+   "kept": 1,
    "dropped": {},
    "errors": [],
    "samples": [
     {
-     "title": "31 Winners get FREE Shape Tape in the Shape Tape A Day Giveaway!!",
-     "entry_url": "https://rstyle.me/+GgmYS7YGaIEsZCvux8QU6w",
-     "rules_url": null,
-     "ends_guess": "2026-12-31",
-     "ends_text": "ENDING – \nDecember 31, 2026",
-     "frequency_guess": "once",
-     "min_age_guess": 18,
-     "snippet": "Home\nContact Us\nJoin Our Facebook Group\nJoin Our Telegram Group\nTFG Instagram\nEmail Newsletter\nSubmit a Deal\nTips\nMake Money from Home\nClass Action Settlements\nBest Cash Back Apps\nGrocery Surplus Stores Near Me (HUGE LIST)\nStudent Discounts\nWalmart Shopping Tips & Tricks\nWhere To Sell Used Stuff\nDeals\nAll Category Deals\nAll Store Deals\nBlack Friday & Cyber Monday Deals\nAdidas Deals\nAmazon Deals\nAmazon Deals\nAmazon Prime Membership Benefits + Free 30-Day Trial\nFree Amazon Prime Student 6-Month Trial\nAmazon Baby Registry\nAmazon Wedding Registry\nAmazon Pet Deals\nAmazon Snack Deals\nBaby Deals\nBack To School Deals\nBeauty & Personal Care Deals\nBest Buy Deals\nClearance Shopping\nCoach Deals\nCrocs De"
-    },
-    {
-     "title": "Win a $1,500 Amazon Gift Card in The Baby Bump Giveaway!",
-     "entry_url": "https://register.whattoexpect.com/baby-bump-giveaway",
-     "rules_url": "https://www.whattoexpect.com/community/baby-bump-giveaway-rules/",
-     "ends_guess": "2026-12-31",
-     "ends_text": "ENDING – \nDecember 31, 2026",
+     "title": "Win Kraft Mac & Cheese in the Blue Box Pictures Giveaway!",
+     "entry_url": "https://www.kraftheinz.com/kraft-mac-and-cheese/cheesepowdersweepstakes",
+     "rules_url": "https://www.kraftheinz.com/kraft-mac-and-cheese/cheesepowdersweepstakes/rules",
+     "ends_guess": "2026-12-26",
+     "ends_text": "ENDING – \nDecember 26, 2026",
      "frequency_guess": "once",
      "min_age_guess": 18,
      "snippet": "Home\nContact Us\nJoin Our Facebook Group\nJoin Our Telegram Group\nTFG Instagram\nEmail Newsletter\nSubmit a Deal\nTips\nMake Money from Home\nClass Action Settlements\nBest Cash Back Apps\nGrocery Surplus Stores Near Me (HUGE LIST)\nStudent Discounts\nWalmart Shopping Tips & Tricks\nWhere To Sell Used Stuff\nDeals\nAll Category Deals\nAll Store Deals\nBlack Friday & Cyber Monday Deals\nAdidas Deals\nAmazon Deals\nAmazon Deals\nAmazon Prime Membership Benefits + Free 30-Day Trial\nFree Amazon Prime Student 6-Month Trial\nAmazon Baby Registry\nAmazon Wedding Registry\nAmazon Pet Deals\nAmazon Snack Deals\nBaby Deals\nBack To School Deals\nBeauty & Personal Care Deals\nBest Buy Deals\nClearance Shopping\nCoach Deals\nCrocs De"
@@ -67,47 +57,42 @@
   },
   "winprizesonline": {
    "listing_pages": 2,
-   "detail_links": 21,
-   "parsed": 5,
-   "skipped_seen": 16,
-   "kept": 1,
+   "detail_links": 22,
+   "parsed": 10,
+   "skipped_seen": 12,
+   "kept": 5,
    "dropped": {},
    "errors": [],
    "samples": [
     {
-     "title": "Ultimate Tailgate Pickup Truck Sweepstakes",
-     "entry_url": "https://www.whiteclaw.com/sweepstakes/surgetailgate",
-     "rules_url": null,
-     "ends_guess": "2026-12-31",
-     "ends_text": "Expires\n 12-31-2026",
-     "frequency_guess": "daily",
-     "min_age_guess": 21,
-     "snippet": "﻿\nSkip to content\n Community\n |\n Tips & Blog\n |\n Power Sweeper\n WinPrizesOnline\n All Sweepstakes\n Ending Soon\n New Entries\n Most Popular\n Instant Win\n Winners Circle\n Tips & Blog\n Community\n ★ Power Sweeper\n Log In\n Join Free →\n Power Sweeper — your personal sweepstakes manager. Track entries, set reminders and win more. \n Upgrade Now → \n ✕\nJoin WinPrizesOnline — Enter More Sweepstakes\n ×\nSign up free and enjoy:\nEntry Tracking\n — know exactly when you can enter again\nDaily Newsletter\n with the latest sweepstakes & picks\nSave Favorites\n to your personal list\nJoin the \nWPO community\n — comment, rate & more\n Already a member? Log In\n Register Free →\n No thanks\n Home\n ›\n Sweepstakes\n ›\n Ultimate"
-    },
-    {
-     "title": "Plato x Waggle Giveaway",
+     "title": "Beatbox Beverages Mini Fridge Giveaway",
      "entry_url": null,
      "rules_url": null,
-     "ends_guess": "2026-12-20",
-     "ends_text": "Expires\n 12-20-2026",
+     "ends_guess": "2026-12-25",
+     "ends_text": "Expires\n 12-25-2026",
+     "frequency_guess": "daily",
+     "min_age_guess": 21,
+     "snippet": "﻿\nSkip to content\n Community\n |\n Tips & Blog\n |\n Power Sweeper\n WinPrizesOnline\n All Sweepstakes\n Ending Soon\n New Entries\n Most Popular\n Instant Win\n Winners Circle\n Tips & Blog\n Community\n ★ Power Sweeper\n Log In\n Join Free →\n Power Sweeper — your personal sweepstakes manager. Track entries, set reminders and win more. \n Upgrade Now → \n ✕\nJoin WinPrizesOnline — Enter More Sweepstakes\n ×\nSign up free and enjoy:\nEntry Tracking\n — know exactly when you can enter again\nDaily Newsletter\n with the latest sweepstakes & picks\nSave Favorites\n to your personal list\nJoin the \nWPO community\n — comment, rate & more\n Already a member? Log In\n Register Free →\n No thanks\n Home\n ›\n Sweepstakes\n ›\n Beatbox "
+    },
+    {
+     "title": "NUVO INT Complete Reef System Giveaway",
+     "entry_url": null,
+     "rules_url": null,
+     "ends_guess": "2027-01-31",
+     "ends_text": "Expires\n 01-31-2027",
      "frequency_guess": "daily",
      "min_age_guess": 18,
-     "snippet": "﻿\nSkip to content\n Community\n |\n Tips & Blog\n |\n Power Sweeper\n WinPrizesOnline\n All Sweepstakes\n Ending Soon\n New Entries\n Most Popular\n Instant Win\n Winners Circle\n Tips & Blog\n Community\n ★ Power Sweeper\n Log In\n Join Free →\n Power Sweeper — your personal sweepstakes manager. Track entries, set reminders and win more. \n Upgrade Now → \n ✕\nJoin WinPrizesOnline — Enter More Sweepstakes\n ×\nSign up free and enjoy:\nEntry Tracking\n — know exactly when you can enter again\nDaily Newsletter\n with the latest sweepstakes & picks\nSave Favorites\n to your personal list\nJoin the \nWPO community\n — comment, rate & more\n Already a member? Log In\n Register Free →\n No thanks\n Home\n ›\n Sweepstakes\n ›\n Plato x "
+     "snippet": "﻿\nSkip to content\n Community\n |\n Tips & Blog\n |\n Power Sweeper\n WinPrizesOnline\n All Sweepstakes\n Ending Soon\n New Entries\n Most Popular\n Instant Win\n Winners Circle\n Tips & Blog\n Community\n ★ Power Sweeper\n Log In\n Join Free →\n Power Sweeper — your personal sweepstakes manager. Track entries, set reminders and win more. \n Upgrade Now → \n ✕\nJoin WinPrizesOnline — Enter More Sweepstakes\n ×\nSign up free and enjoy:\nEntry Tracking\n — know exactly when you can enter again\nDaily Newsletter\n with the latest sweepstakes & picks\nSave Favorites\n to your personal list\nJoin the \nWPO community\n — comment, rate & more\n Already a member? Log In\n Register Free →\n No thanks\n Home\n ›\n Sweepstakes\n ›\n NUVO INT"
     }
    ],
    "retry_later": {
-    "no entry link found": 4
+    "no entry link found": 5
    },
    "no_entry_samples": [
     {
-     "source_url": "https://www.winprizesonline.com/Plato-x-Waggle-Giveaway/",
-     "title": "Plato x Waggle Giveaway",
+     "source_url": "https://www.winprizesonline.com/Beatbox-Beverages-Mini-Fridge-Giveaway/",
+     "title": "Beatbox Beverages Mini Fridge Giveaway",
      "entry_link_hints": [
-      {
-       "href": "https://www.winprizesonline.com/Official-Crimson-Dynasty-Sweepstakes/",
-       "text": "Official Crimson Dynasty Sweep...",
-       "onsite": true
-      },
       {
        "href": "https://www.winprizesonline.com/daily/sweepstakes/",
        "text": "Daily Entry",
@@ -121,13 +106,18 @@
      ]
     },
     {
-     "source_url": "https://www.winprizesonline.com/SENIX-Snow-Blower-Sweepstakes/",
-     "title": "SENIX Snow Blower Sweepstakes",
+     "source_url": "https://www.winprizesonline.com/NUVO-INT-Complete-Reef-System-Giveaway/",
+     "title": "NUVO INT Complete Reef System Giveaway",
      "entry_link_hints": [
       {
-       "href": "https://www.winprizesonline.com/Official-Crimson-Dynasty-Sweepstakes/",
-       "text": "Official Crimson Dynasty Sweep...",
-       "onsite": true
+       "href": "https://innovative-marine.com",
+       "text": "Innovative Marine",
+       "onsite": false
+      },
+      {
+       "href": "https://innovative-marine.com",
+       "text": "innovative-marine.com",
+       "onsite": false
       },
       {
        "href": "https://www.winprizesonline.com/daily/sweepstakes/",
@@ -144,6 +134,6 @@
    ]
   }
  },
- "total_candidates": 1111,
- "details_budget_left": 112
+ "total_candidates": 1074,
+ "details_budget_left": 122
 }
