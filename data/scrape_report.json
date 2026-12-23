@@ -1,32 +1,34 @@
 {
- "run_at": "2026-12-22T21:17:02+00:00",
+ "run_at": "2026-12-23T11:17:01+00:00",
  "sources": {
   "freestufftimes": {
    "listing_pages": 4,
    "detail_links": 41,
-   "parsed": 4,
-   "skipped_seen": 37,
-   "kept": 4,
-   "dropped": {},
+   "parsed": 25,
+   "skipped_seen": 16,
+   "kept": 23,
+   "dropped": {
+    "social-media-only entry": 2
+   },
    "errors": [],
    "samples": [
     {
-     "title": "RYZE VIP Giveaway",
-     "entry_url": "https://shop.ryzesuperfoods.com/giveaway?ref=ZAAA5B",
+     "title": "Igloo Holiday Giveaway",
+     "entry_url": "https://www.instagram.com/igloocoolers/p/Dg8c6QJTMmt/",
      "rules_url": null,
-     "ends_guess": "2027-01-03",
-     "ends_text": "Last day to enter: Sun, Jan 3, 2027",
-     "frequency_guess": "once",
+     "ends_guess": null,
+     "ends_text": null,
+     "frequency_guess": "daily",
      "min_age_guess": null,
      "snippet": "Skip to the contests\n Free Stuff\nBirthday Freebies\nClass Action Settlements\nKids Eat Free\n Contests\nOne Entry\nDaily\nInstant Win Games\nWeekly\nOther\nUnlimited\nMonthly\n10 entries\nMy Saved Posts\n Hot Deals\n Money\nHigh Interest Savings\nBank Account Bonuses\nCredit Card Bonuses\n What I Got\n About\nAbout Free Stuff Times\nContact\nSocial\nFacebook\nInstagram\nTelegram\nPinterest\nFacebook Contests\nFree Stuff RSS Feed\nApps\niPhone\niPad\nAndroid\nEmail\nSubscribe to the Free Stuff Newsletter\n Search for:\n Dark mode\n Menu\n Search for:\nFree Stuff\nBirthday Freebies\nClass Action Settlements\nKids Eat Free\nMoney\nHigh Interest Savings\nBank Account Bonuses\nCredit Card Bonuses\nContests\nOne Entry\nDaily\nInstant Win Games\nWe"
     },
     {
-     "title": "2026-2027 PCMag Survey",
-     "entry_url": "https://survey.alchemer.com/s3/8985153/cg",
-     "rules_url": null,
-     "ends_guess": "2027-01-03",
-     "ends_text": "Last day to enter: Sun, Jan 3, 2027",
-     "frequency_guess": "once",
+     "title": "Amped Riders E-Bike Giveaway",
+     "entry_url": "https://ampedridersusa.com/pages/giveaway-rules",
+     "rules_url": "https://ampedridersusa.com/pages/giveaway-rules",
+     "ends_guess": null,
+     "ends_text": null,
+     "frequency_guess": "daily",
      "min_age_guess": null,
      "snippet": "Skip to the contests\n Free Stuff\nBirthday Freebies\nClass Action Settlements\nKids Eat Free\n Contests\nOne Entry\nDaily\nInstant Win Games\nWeekly\nOther\nUnlimited\nMonthly\n10 entries\nMy Saved Posts\n Hot Deals\n Money\nHigh Interest Savings\nBank Account Bonuses\nCredit Card Bonuses\n What I Got\n About\nAbout Free Stuff Times\nContact\nSocial\nFacebook\nInstagram\nTelegram\nPinterest\nFacebook Contests\nFree Stuff RSS Feed\nApps\niPhone\niPad\nAndroid\nEmail\nSubscribe to the Free Stuff Newsletter\n Search for:\n Dark mode\n Menu\n Search for:\nFree Stuff\nBirthday Freebies\nClass Action Settlements\nKids Eat Free\nMoney\nHigh Interest Savings\nBank Account Bonuses\nCredit Card Bonuses\nContests\nOne Entry\nDaily\nInstant Win Games\nWe"
     }
@@ -34,30 +36,30 @@
   },
   "thefreebieguy": {
    "listing_pages": 2,
-   "detail_links": 229,
-   "parsed": 18,
-   "skipped_seen": 211,
-   "kept": 18,
+   "detail_links": 230,
+   "parsed": 2,
+   "skipped_seen": 228,
+   "kept": 2,
    "dropped": {},
    "errors": [],
    "samples": [
     {
-     "title": "Win a $2,000 Spa Gift Card in the Icy Hot Winter Recovery Sweepstakes!",
-     "entry_url": "https://recoveryspacredit.com",
-     "rules_url": "https://recoveryspacredit.com/rules.pdf",
-     "ends_guess": "2026-12-31",
-     "ends_text": "ENDING – \nDecember 31, 2026",
+     "title": "Win a Snowboard or Electric Guitar in the 2 Towns Ciderhouse Shred the Holiday Sweepstakes!",
+     "entry_url": "https://hp2win.com/2-towns-ciderhouse-shred-the-holiday-sweepstakes-2townsshred-12312026/",
+     "rules_url": null,
+     "ends_guess": "2027-01-01",
+     "ends_text": "ENDING – \nJanuary 1, 2027",
      "frequency_guess": "once",
-     "min_age_guess": 18,
+     "min_age_guess": 21,
      "snippet": "Home\nContact Us\nJoin Our Facebook Group\nJoin Our Telegram Group\nTFG Instagram\nEmail Newsletter\nSubmit a Deal\nTips\nMake Money from Home\nClass Action Settlements\nBest Cash Back Apps\nGrocery Surplus Stores Near Me (HUGE LIST)\nStudent Discounts\nWalmart Shopping Tips & Tricks\nWhere To Sell Used Stuff\nDeals\nAll Category Deals\nAll Store Deals\nBlack Friday & Cyber Monday Deals\nAdidas Deals\nAmazon Deals\nAmazon Deals\nAmazon Prime Membership Benefits + Free 30-Day Trial\nFree Amazon Prime Student 6-Month Trial\nAmazon Baby Registry\nAmazon Wedding Registry\nAmazon Pet Deals\nAmazon Snack Deals\nBaby Deals\nBack To School Deals\nBeauty & Personal Care Deals\nBest Buy Deals\nClearance Shopping\nCoach Deals\nCrocs De"
     },
     {
-     "title": "Win a Raised Garden Bed & Trellis Package in the Gardenary December Giveaway!",
-     "entry_url": "https://www.gardenary.com/giveaway",
-     "rules_url": "https://www.gardenary.com/giveaway-rules",
+     "title": "Win $5,000 Cash, a Year's Supply of Popcorn & More!",
+     "entry_url": "https://snackwatchandwin.com/",
+     "rules_url": "https://snackwatchandwin.com/Info/OfficialRules/#main",
      "ends_guess": "2026-12-31",
      "ends_text": "ENDING – \nDecember 31, 2026",
-     "frequency_guess": "once",
+     "frequency_guess": "daily",
      "min_age_guess": 18,
      "snippet": "Home\nContact Us\nJoin Our Facebook Group\nJoin Our Telegram Group\nTFG Instagram\nEmail Newsletter\nSubmit a Deal\nTips\nMake Money from Home\nClass Action Settlements\nBest Cash Back Apps\nGrocery Surplus Stores Near Me (HUGE LIST)\nStudent Discounts\nWalmart Shopping Tips & Tricks\nWhere To Sell Used Stuff\nDeals\nAll Category Deals\nAll Store Deals\nBlack Friday & Cyber Monday Deals\nAdidas Deals\nAmazon Deals\nAmazon Deals\nAmazon Prime Membership Benefits + Free 30-Day Trial\nFree Amazon Prime Student 6-Month Trial\nAmazon Baby Registry\nAmazon Wedding Registry\nAmazon Pet Deals\nAmazon Snack Deals\nBaby Deals\nBack To School Deals\nBeauty & Personal Care Deals\nBest Buy Deals\nClearance Shopping\nCoach Deals\nCrocs De"
     }
@@ -65,10 +67,10 @@
   },
   "winprizesonline": {
    "listing_pages": 2,
-   "detail_links": 19,
-   "parsed": 6,
-   "skipped_seen": 13,
-   "kept": 3,
+   "detail_links": 20,
+   "parsed": 10,
+   "skipped_seen": 10,
+   "kept": 4,
    "dropped": {},
    "errors": [],
    "samples": [
@@ -83,18 +85,18 @@
      "snippet": "﻿\nSkip to content\n Community\n |\n Tips & Blog\n |\n Power Sweeper\n WinPrizesOnline\n All Sweepstakes\n Ending Soon\n New Entries\n Most Popular\n Instant Win\n Winners Circle\n Tips & Blog\n Community\n ★ Power Sweeper\n Log In\n Join Free →\n Power Sweeper — your personal sweepstakes manager. Track entries, set reminders and win more. \n Upgrade Now → \n ✕\nJoin WinPrizesOnline — Enter More Sweepstakes\n ×\nSign up free and enjoy:\nEntry Tracking\n — know exactly when you can enter again\nDaily Newsletter\n with the latest sweepstakes & picks\nSave Favorites\n to your personal list\nJoin the \nWPO community\n — comment, rate & more\n Already a member? Log In\n Register Free →\n No thanks\n Home\n ›\n Sweepstakes\n ›\n Big Sipz"
     },
     {
-     "title": "Hills Pet of the Month Sweepstakes",
-     "entry_url": "https://petofthemonth.hillspet.com",
+     "title": "Holiday Milwaukee x YETI Giveaway",
+     "entry_url": null,
      "rules_url": null,
-     "ends_guess": "2026-12-31",
-     "ends_text": "Expires\n 12-31-2026",
+     "ends_guess": "2027-01-15",
+     "ends_text": "Expires\n 01-15-2027",
      "frequency_guess": "daily",
      "min_age_guess": 18,
-     "snippet": "﻿\nSkip to content\n Community\n |\n Tips & Blog\n |\n Power Sweeper\n WinPrizesOnline\n All Sweepstakes\n Ending Soon\n New Entries\n Most Popular\n Instant Win\n Winners Circle\n Tips & Blog\n Community\n ★ Power Sweeper\n Log In\n Join Free →\n Power Sweeper — your personal sweepstakes manager. Track entries, set reminders and win more. \n Upgrade Now → \n ✕\nJoin WinPrizesOnline — Enter More Sweepstakes\n ×\nSign up free and enjoy:\nEntry Tracking\n — know exactly when you can enter again\nDaily Newsletter\n with the latest sweepstakes & picks\nSave Favorites\n to your personal list\nJoin the \nWPO community\n — comment, rate & more\n Already a member? Log In\n Register Free →\n No thanks\n Home\n ›\n Sweepstakes\n ›\n Hills Pe"
+     "snippet": "﻿\nSkip to content\n Community\n |\n Tips & Blog\n |\n Power Sweeper\n WinPrizesOnline\n All Sweepstakes\n Ending Soon\n New Entries\n Most Popular\n Instant Win\n Winners Circle\n Tips & Blog\n Community\n ★ Power Sweeper\n Log In\n Join Free →\n Power Sweeper — your personal sweepstakes manager. Track entries, set reminders and win more. \n Upgrade Now → \n ✕\nJoin WinPrizesOnline — Enter More Sweepstakes\n ×\nSign up free and enjoy:\nEntry Tracking\n — know exactly when you can enter again\nDaily Newsletter\n with the latest sweepstakes & picks\nSave Favorites\n to your personal list\nJoin the \nWPO community\n — comment, rate & more\n Already a member? Log In\n Register Free →\n No thanks\n Home\n ›\n Sweepstakes\n ›\n Holiday "
     }
    ],
    "retry_later": {
-    "no entry link found": 3
+    "no entry link found": 6
    },
    "no_entry_samples": [
     {
@@ -144,8 +146,8 @@
      ]
     },
     {
-     "source_url": "https://www.winprizesonline.com/Hive-Week-Day-7-Giveaway/",
-     "title": "Hive Week Day 7 Giveaway",
+     "source_url": "https://www.winprizesonline.com/Holiday-Milwaukee-x-YETI-Giveaway/",
+     "title": "Holiday Milwaukee x YETI Giveaway",
      "entry_link_hints": [
       {
        "href": "https://www.winprizesonline.com/daily/sweepstakes/",
@@ -162,6 +164,6 @@
    ]
   }
  },
- "total_candidates": 1087,
- "details_budget_left": 122
+ "total_candidates": 1081,
+ "details_budget_left": 113
 }
