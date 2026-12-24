@@ -1,34 +1,32 @@
 {
- "run_at": "2026-12-23T21:17:02+00:00",
+ "run_at": "2026-12-24T11:17:02+00:00",
  "sources": {
   "freestufftimes": {
    "listing_pages": 4,
    "detail_links": 41,
-   "parsed": 7,
-   "skipped_seen": 34,
-   "kept": 6,
-   "dropped": {
-    "social-media-only entry": 1
-   },
+   "parsed": 20,
+   "skipped_seen": 21,
+   "kept": 20,
+   "dropped": {},
    "errors": [],
    "samples": [
     {
-     "title": "Dialed Kit Giveaway",
-     "entry_url": "https://dialedtruck.com/?ref=N78F4",
-     "rules_url": "https://dialedtruck.com/?ref=N78F4",
-     "ends_guess": "2027-09-30",
-     "ends_text": "Last day to enter: Thu, Sep 30, 2027",
+     "title": "Charstone Grand Opening Giveaway",
+     "entry_url": "https://app.viralsweep.com/sweeps/full/35feac-244107?framed=1#f1816646",
+     "rules_url": null,
+     "ends_guess": "2026-12-25",
+     "ends_text": "Last day to enter: Fri, Dec 25",
      "frequency_guess": "once",
      "min_age_guess": null,
      "snippet": "Skip to the contests\n Free Stuff\nBirthday Freebies\nFree Kindle Books\nClass Action Settlements\nKids Eat Free\n Contests\nOne Entry\nDaily\nInstant Win Games\nWeekly\nOther\nUnlimited\nMonthly\n10 entries\nMy Saved Posts\n Hot Deals\n Money\nHigh Interest Savings\nBank Account Bonuses\nCredit Card Bonuses\n What I Got\n About\nAbout Free Stuff Times\nContact\nSocial\nFacebook\nInstagram\nTelegram\nPinterest\nFacebook Contests\nFree Stuff RSS Feed\nApps\niPhone\niPad\nAndroid\nEmail\nSubscribe to the Free Stuff Newsletter\n Search for:\n Dark mode\n Menu\n Search for:\nFree Stuff\nBirthday Freebies\nFree Kindle Books\nClass Action Settlements\nKids Eat Free\nMoney\nHigh Interest Savings\nBank Account Bonuses\nCredit Card Bonuses\nContests\n"
     },
     {
-     "title": "Win an Epiphone Inspired by Gibson Custom Eric Clapton 1964 ES-335TDC Reissue",
-     "entry_url": "https://app.viralsweep.com/sweeps/full/91681b-235505",
+     "title": "Inuvations  CHRISTMAS GIVEAWAY",
+     "entry_url": "https://kingsumo.com/g/1yp20o1/christmas-giveaway/25eo6yn",
      "rules_url": null,
-     "ends_guess": "2027-07-31",
-     "ends_text": "Last day to enter: Sat, Jul 31, 2027",
-     "frequency_guess": "once",
+     "ends_guess": "2026-12-26",
+     "ends_text": "Last day to enter: Sat, Dec 26",
+     "frequency_guess": "daily",
      "min_age_guess": null,
      "snippet": "Skip to the contests\n Free Stuff\nBirthday Freebies\nFree Kindle Books\nClass Action Settlements\nKids Eat Free\n Contests\nOne Entry\nDaily\nInstant Win Games\nWeekly\nOther\nUnlimited\nMonthly\n10 entries\nMy Saved Posts\n Hot Deals\n Money\nHigh Interest Savings\nBank Account Bonuses\nCredit Card Bonuses\n What I Got\n About\nAbout Free Stuff Times\nContact\nSocial\nFacebook\nInstagram\nTelegram\nPinterest\nFacebook Contests\nFree Stuff RSS Feed\nApps\niPhone\niPad\nAndroid\nEmail\nSubscribe to the Free Stuff Newsletter\n Search for:\n Dark mode\n Menu\n Search for:\nFree Stuff\nBirthday Freebies\nFree Kindle Books\nClass Action Settlements\nKids Eat Free\nMoney\nHigh Interest Savings\nBank Account Bonuses\nCredit Card Bonuses\nContests\n"
     }
@@ -36,30 +34,30 @@
   },
   "thefreebieguy": {
    "listing_pages": 2,
-   "detail_links": 237,
-   "parsed": 9,
-   "skipped_seen": 228,
-   "kept": 9,
+   "detail_links": 239,
+   "parsed": 6,
+   "skipped_seen": 233,
+   "kept": 6,
    "dropped": {},
    "errors": [],
    "samples": [
     {
-     "title": "Win a Trip for 2 to Finland or OREO Cookies for a Year!",
-     "entry_url": "https://www.oreo.com/holiday",
-     "rules_url": "https://mondelez.promo.eprize.com/oreoholiday/public/fulfillment/rules.pdf",
-     "ends_guess": "2027-01-03",
-     "ends_text": "ENDING – \nJanuary 3, 2027",
-     "frequency_guess": "once",
-     "min_age_guess": 18,
+     "title": "You Could Win a Disney World Vacation in the Visit Orlando Vacation Sweepstakes",
+     "entry_url": "https://www.visitorlando.com/win-a-trip/",
+     "rules_url": "https://www.visitorlando.com/win-a-trip/sweepstakes-rules/",
+     "ends_guess": "2027-01-18",
+     "ends_text": "ENDING – \nJanuary 18, 2027",
+     "frequency_guess": "daily",
+     "min_age_guess": 21,
      "snippet": "Home\nContact Us\nJoin Our Facebook Group\nJoin Our Telegram Group\nTFG Instagram\nEmail Newsletter\nSubmit a Deal\nTips\nMake Money from Home\nClass Action Settlements\nBest Cash Back Apps\nGrocery Surplus Stores Near Me (HUGE LIST)\nStudent Discounts\nWalmart Shopping Tips & Tricks\nWhere To Sell Used Stuff\nDeals\nAll Category Deals\nAll Store Deals\nBlack Friday & Cyber Monday Deals\nAdidas Deals\nAmazon Deals\nAmazon Deals\nAmazon Prime Membership Benefits + Free 30-Day Trial\nFree Amazon Prime Student 6-Month Trial\nAmazon Baby Registry\nAmazon Wedding Registry\nAmazon Pet Deals\nAmazon Snack Deals\nBaby Deals\nBack To School Deals\nBeauty & Personal Care Deals\nBest Buy Deals\nClearance Shopping\nCoach Deals\nCrocs De"
     },
     {
-     "title": "229 Will Win Cash or Gift Cards in the Real Rewards Wrapped in Wins Sweeps & IWG!",
-     "entry_url": "https://wrappedinwinssweeps.com/login",
-     "rules_url": "https://synchrony.promo.eprize.com/wrappedinwinssweeps/public/fulfillment/rules.pdf",
-     "ends_guess": "2026-12-31",
-     "ends_text": "ENDING – \nDecember 31, 2026",
-     "frequency_guess": "unknown",
+     "title": "Win a Winter Prize Package in the Setlist Shop Winter Sweepstakes!",
+     "entry_url": "https://m.cmpgn.page/Sj4gP7",
+     "rules_url": null,
+     "ends_guess": "2027-01-13",
+     "ends_text": "ENDING – \nJanuary 13, 2027",
+     "frequency_guess": "daily",
      "min_age_guess": 18,
      "snippet": "Home\nContact Us\nJoin Our Facebook Group\nJoin Our Telegram Group\nTFG Instagram\nEmail Newsletter\nSubmit a Deal\nTips\nMake Money from Home\nClass Action Settlements\nBest Cash Back Apps\nGrocery Surplus Stores Near Me (HUGE LIST)\nStudent Discounts\nWalmart Shopping Tips & Tricks\nWhere To Sell Used Stuff\nDeals\nAll Category Deals\nAll Store Deals\nBlack Friday & Cyber Monday Deals\nAdidas Deals\nAmazon Deals\nAmazon Deals\nAmazon Prime Membership Benefits + Free 30-Day Trial\nFree Amazon Prime Student 6-Month Trial\nAmazon Baby Registry\nAmazon Wedding Registry\nAmazon Pet Deals\nAmazon Snack Deals\nBaby Deals\nBack To School Deals\nBeauty & Personal Care Deals\nBest Buy Deals\nClearance Shopping\nCoach Deals\nCrocs De"
     }
@@ -67,57 +65,87 @@
   },
   "winprizesonline": {
    "listing_pages": 2,
-   "detail_links": 21,
-   "parsed": 5,
-   "skipped_seen": 16,
-   "kept": 1,
+   "detail_links": 19,
+   "parsed": 8,
+   "skipped_seen": 11,
+   "kept": 3,
    "dropped": {},
    "errors": [],
    "samples": [
     {
-     "title": "Wrap Up and Save Sweepstakes",
+     "title": "Big Sipz 16k Giveaway",
      "entry_url": null,
      "rules_url": null,
-     "ends_guess": "2026-12-24",
-     "ends_text": "Expires\n 12-24-2026",
+     "ends_guess": "2026-12-31",
+     "ends_text": "Expires\n 12-31-2026",
      "frequency_guess": "daily",
-     "min_age_guess": 18,
-     "snippet": "﻿\nSkip to content\n Community\n |\n Tips & Blog\n |\n Power Sweeper\n WinPrizesOnline\n All Sweepstakes\n Ending Soon\n New Entries\n Most Popular\n Instant Win\n Winners Circle\n Tips & Blog\n Community\n ★ Power Sweeper\n Log In\n Join Free →\n Power Sweeper — your personal sweepstakes manager. Track entries, set reminders and win more. \n Upgrade Now → \n ✕\nJoin WinPrizesOnline — Enter More Sweepstakes\n ×\nSign up free and enjoy:\nEntry Tracking\n — know exactly when you can enter again\nDaily Newsletter\n with the latest sweepstakes & picks\nSave Favorites\n to your personal list\nJoin the \nWPO community\n — comment, rate & more\n Already a member? Log In\n Register Free →\n No thanks\n Home\n ›\n Sweepstakes\n ›\n Wrap Up "
+     "min_age_guess": 21,
+     "snippet": "﻿\nSkip to content\n Community\n |\n Tips & Blog\n |\n Power Sweeper\n WinPrizesOnline\n All Sweepstakes\n Ending Soon\n New Entries\n Most Popular\n Instant Win\n Winners Circle\n Tips & Blog\n Community\n ★ Power Sweeper\n Log In\n Join Free →\n Power Sweeper — your personal sweepstakes manager. Track entries, set reminders and win more. \n Upgrade Now → \n ✕\nJoin WinPrizesOnline — Enter More Sweepstakes\n ×\nSign up free and enjoy:\nEntry Tracking\n — know exactly when you can enter again\nDaily Newsletter\n with the latest sweepstakes & picks\nSave Favorites\n to your personal list\nJoin the \nWPO community\n — comment, rate & more\n Already a member? Log In\n Register Free →\n No thanks\n Home\n ›\n Sweepstakes\n ›\n Big Sipz"
     },
     {
-     "title": "FNBO 31 Days of JOY Sweepstakes Day 22",
+     "title": "Navimow Robotic Lawn Mower Giveaway",
      "entry_url": null,
      "rules_url": null,
-     "ends_guess": "2027-01-04",
-     "ends_text": "Expires\n 01-04-2027",
+     "ends_guess": "2027-01-20",
+     "ends_text": "Expires\n 01-20-2027",
      "frequency_guess": "daily",
      "min_age_guess": 18,
-     "snippet": "﻿\nSkip to content\n Community\n |\n Tips & Blog\n |\n Power Sweeper\n WinPrizesOnline\n All Sweepstakes\n Ending Soon\n New Entries\n Most Popular\n Instant Win\n Winners Circle\n Tips & Blog\n Community\n ★ Power Sweeper\n Log In\n Join Free →\n Power Sweeper — your personal sweepstakes manager. Track entries, set reminders and win more. \n Upgrade Now → \n ✕\nJoin WinPrizesOnline — Enter More Sweepstakes\n ×\nSign up free and enjoy:\nEntry Tracking\n — know exactly when you can enter again\nDaily Newsletter\n with the latest sweepstakes & picks\nSave Favorites\n to your personal list\nJoin the \nWPO community\n — comment, rate & more\n Already a member? Log In\n Register Free →\n No thanks\n Home\n ›\n Sweepstakes\n ›\n FNBO 31 "
+     "snippet": "﻿\nSkip to content\n Community\n |\n Tips & Blog\n |\n Power Sweeper\n WinPrizesOnline\n All Sweepstakes\n Ending Soon\n New Entries\n Most Popular\n Instant Win\n Winners Circle\n Tips & Blog\n Community\n ★ Power Sweeper\n Log In\n Join Free →\n Power Sweeper — your personal sweepstakes manager. Track entries, set reminders and win more. \n Upgrade Now → \n ✕\nJoin WinPrizesOnline — Enter More Sweepstakes\n ×\nSign up free and enjoy:\nEntry Tracking\n — know exactly when you can enter again\nDaily Newsletter\n with the latest sweepstakes & picks\nSave Favorites\n to your personal list\nJoin the \nWPO community\n — comment, rate & more\n Already a member? Log In\n Register Free →\n No thanks\n Home\n ›\n Sweepstakes\n ›\n Navimow "
     }
    ],
    "retry_later": {
-    "no entry link found": 4
+    "no entry link found": 5
    },
    "no_entry_samples": [
     {
-     "source_url": "https://www.winprizesonline.com/Wrap-Up-and-Save-Sweepstakes/",
-     "title": "Wrap Up and Save Sweepstakes",
+     "source_url": "https://www.winprizesonline.com/Big-Sipz-16k-Giveaway/",
+     "title": "Big Sipz 16k Giveaway",
      "entry_link_hints": [
       {
-       "href": "https://www.winprizesonline.com/daily/sweepstakes/",
-       "text": "Daily Entry",
+       "href": "https://2026bigsipz16k.com",
+       "text": "Big Sipz",
+       "onsite": false
+      },
+      {
+       "href": "https://2026bigsipz16k.com",
+       "text": "2026bigsipz16k.com",
+       "onsite": false
+      },
+      {
+       "href": "https://www.winprizesonline.com/profile.php?u=40037",
+       "text": "@sweepsscou...",
        "onsite": true
       },
       {
-       "href": "https://www.winprizesonline.com/weekly/sweepstakes/",
-       "text": "Weekly Entry",
+       "href": "https://www.winprizesonline.com/profile.php?u=39865",
+       "text": "@laryblak",
+       "onsite": true
+      },
+      {
+       "href": "https://www.winprizesonline.com/profile.php?u=39863",
+       "text": "@sweepsscou...",
+       "onsite": true
+      },
+      {
+       "href": "https://www.winprizesonline.com/profile.php?u=39862",
+       "text": "@karmjones1...",
+       "onsite": true
+      },
+      {
+       "href": "https://www.winprizesonline.com/profile.php?u=39839",
+       "text": "@sweepsscou...",
+       "onsite": true
+      },
+      {
+       "href": "https://www.winprizesonline.com/profile.php?u=39838",
+       "text": "@sherrichst...",
        "onsite": true
       }
      ]
     },
     {
-     "source_url": "https://www.winprizesonline.com/FNBO-31-Days-of-JOY-Sweepstakes-Day-22/",
-     "title": "FNBO 31 Days of JOY Sweepstakes Day 22",
+     "source_url": "https://www.winprizesonline.com/Navimow-Robotic-Lawn-Mower-Giveaway/",
+     "title": "Navimow Robotic Lawn Mower Giveaway",
      "entry_link_hints": [
       {
        "href": "https://www.winprizesonline.com/daily/sweepstakes/",
@@ -134,6 +162,6 @@
    ]
   }
  },
- "total_candidates": 1092,
- "details_budget_left": 129
+ "total_candidates": 1083,
+ "details_budget_left": 116
 }
