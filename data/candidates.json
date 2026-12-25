@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-25T11:17:01+00:00",
- "count": 1075,
+ "updated": "2026-12-25T21:17:01+00:00",
+ "count": 1077,
  "candidates": {
   "https://basementoperator.com/giveaway": {
    "title": "Basement Operator Giveaway",
@@ -679,6 +679,58 @@
    "first_seen": "2026-12-25",
    "last_seen": "2026-12-25"
   },
+  "https://melissaanddoug.attn.tv/": {
+   "title": "Melissa and Doug December Sweepstakes",
+   "source_url": "https://www.winprizesonline.com/Melissa-and-Doug-December-Sweepstakes/",
+   "entry_url": "https://melissaanddoug.attn.tv",
+   "rules_url": null,
+   "ends_guess": "2026-12-30",
+   "ends_text": "Expires\n 12-30-2026",
+   "ends_how": "explicit",
+   "frequency_guess": "daily",
+   "min_age_guess": 18,
+   "value_guess": 18000,
+   "category_guess": "gift_card",
+   "flags": {
+    "us_mentioned": false,
+    "foreign_only": false,
+    "nj_excluded": false,
+    "purchase_required": false,
+    "local_only": false,
+    "social_entry": false
+   },
+   "review_flags": [],
+   "key": "https://melissaanddoug.attn.tv/",
+   "source": "winprizesonline",
+   "first_seen": "2026-12-25",
+   "last_seen": "2026-12-25"
+  },
+  "https://tacklewarehouse.blitzrock.et/berkley_abugarcia_mega_2026_giveaway": {
+   "title": "Tackle Warehouse MEGA Christmas Giveaway",
+   "source_url": "https://www.winprizesonline.com/Tackle-Warehouse-MEGA-Christmas-Giveaway/",
+   "entry_url": "https://tacklewarehouse.blitzrock.et/berkley_abugarcia_mega_2026_giveaway",
+   "rules_url": null,
+   "ends_guess": "2027-01-01",
+   "ends_text": "Expires\n 01-01-2027",
+   "ends_how": "explicit",
+   "frequency_guess": "daily",
+   "min_age_guess": 18,
+   "value_guess": 18000,
+   "category_guess": "other",
+   "flags": {
+    "us_mentioned": false,
+    "foreign_only": false,
+    "nj_excluded": false,
+    "purchase_required": false,
+    "local_only": false,
+    "social_entry": false
+   },
+   "review_flags": [],
+   "key": "https://tacklewarehouse.blitzrock.et/berkley_abugarcia_mega_2026_giveaway",
+   "source": "winprizesonline",
+   "first_seen": "2026-12-25",
+   "last_seen": "2026-12-25"
+  },
   "https://app.viralsweep.com/sweeps/full/35feac-244107?framed=1": {
    "title": "Charstone Grand Opening Giveaway",
    "source_url": "https://www.freestufftimes.com/contests/24/charstone-grand-opening-giveaway/",
@@ -843,15 +895,15 @@
   },
   "https://gleam.io/vBYpY/ruflesscat-ps5-holiday-giveaway-": {
    "title": "RuflessCat PS5 Holiday Giveaway",
-   "source_url": "https://www.freestufftimes.com/contests/24/ruflesscat-ps5-holiday-giveaway/",
+   "source_url": "https://www.winprizesonline.com/RuflessCat-PS5-Holiday-Giveaway/",
    "entry_url": "https://gleam.io/vBYpY/ruflesscat-ps5-holiday-giveaway-",
    "rules_url": null,
-   "ends_guess": "2027-01-05",
-   "ends_text": "Last day to enter: Tue, Jan 5, 2027",
+   "ends_guess": "2027-01-31",
+   "ends_text": "Expires\n 01-31-2027",
    "ends_how": "explicit",
-   "frequency_guess": "once",
-   "min_age_guess": null,
-   "value_guess": 3000,
+   "frequency_guess": "daily",
+   "min_age_guess": 18,
+   "value_guess": 18000,
    "category_guess": "electronics",
    "flags": {
     "us_mentioned": false,
@@ -863,9 +915,9 @@
    },
    "review_flags": [],
    "key": "https://gleam.io/vBYpY/ruflesscat-ps5-holiday-giveaway-",
-   "source": "freestufftimes",
+   "source": "winprizesonline",
    "first_seen": "2026-12-24",
-   "last_seen": "2026-12-24"
+   "last_seen": "2026-12-25"
   },
   "https://gleam.io/5VjXl/traxxas-x-wheelmates-sweepstakes": {
    "title": "Traxxas x WheelMates Sweepstakes",
@@ -23456,7 +23508,7 @@
    "key": "https://heineken.com/us/en/promos/holiday",
    "source": "thefreebieguy",
    "first_seen": "2026-11-09",
-   "last_seen": "2026-11-09"
+   "last_seen": "2026-12-25"
   },
   "https://waterdog-usa.com/pages/giveaway": {
    "title": "Water Dog Kennel Giveaway",
@@ -23485,17 +23537,17 @@
    "last_seen": "2026-11-09"
   },
   "https://dosequis.com/en-us/xx-sweepstakes/gofordos2026": {
-   "title": "College Football Go for Dos Sweepstakes",
-   "source_url": "https://www.winprizesonline.com/College-Football-Go-for-Dos-Sweepstakes/",
+   "title": "Win $200 Gift Cards or Over 525 Instant Prizes from Dos Equis!",
+   "source_url": "https://thefreebieguy.com/sweepstakes/win-200-gift-cards-or-over-525-instant-prizes-from-dos-equis/",
    "entry_url": "https://www.dosequis.com/en-us/xx-sweepstakes/gofordos2026/",
    "rules_url": null,
-   "ends_guess": "2027-12-31",
-   "ends_text": "Expires\n 12-31-2027",
+   "ends_guess": "2026-12-31",
+   "ends_text": "ENDING – \nDecember 31, 2026",
    "ends_how": "explicit",
    "frequency_guess": "daily",
    "min_age_guess": 21,
-   "value_guess": 40000,
-   "category_guess": "other",
+   "value_guess": 65000,
+   "category_guess": "gift_card",
    "flags": {
     "us_mentioned": true,
     "foreign_only": false,
@@ -23506,9 +23558,9 @@
    },
    "review_flags": [],
    "key": "https://dosequis.com/en-us/xx-sweepstakes/gofordos2026",
-   "source": "winprizesonline",
+   "source": "thefreebieguy",
    "first_seen": "2026-11-08",
-   "last_seen": "2026-12-07"
+   "last_seen": "2026-12-25"
   },
   "https://tunespeak.com/campaign/69fa0e95538bce0001557eb7": {
    "title": "Win a Signed Guitar from Beartooth + Signed Drumhead",
@@ -23852,7 +23904,7 @@
    "key": "https://modelousa.com/pages/college-football-bucket-promotion",
    "source": "thefreebieguy",
    "first_seen": "2026-11-07",
-   "last_seen": "2026-11-09"
+   "last_seen": "2026-12-25"
   },
   "https://rockthechampionship.com/": {
    "title": "Win Tickets to the College Football National Championship or Instant Prizes!",
@@ -24038,7 +24090,7 @@
    "key": "https://rewards.bing.com/sweeps/promotion",
    "source": "thefreebieguy",
    "first_seen": "2026-11-06",
-   "last_seen": "2026-11-09"
+   "last_seen": "2026-12-25"
   },
   "https://camel.com/?resource=%2Fsecure%2Fpromotions%2Fouttheregiveaway.html": {
    "title": "Camel “Out There” Instant Win Game",
@@ -24397,7 +24449,7 @@
    "frequency_guess": "once",
    "min_age_guess": 18,
    "value_guess": 10000,
-   "category_guess": "cash",
+   "category_guess": "gift_card",
    "flags": {
     "us_mentioned": false,
     "foreign_only": false,
@@ -24410,7 +24462,7 @@
    "key": "https://jordans.com/winter-wishes",
    "source": "thefreebieguy",
    "first_seen": "2026-11-06",
-   "last_seen": "2026-11-09"
+   "last_seen": "2026-12-25"
   },
   "https://fitice.shop/?njref=4ZQ5O9": {
    "title": "Fit Ice $1000 AMAZON GIFT CARD GIVEAWAY",
@@ -24441,15 +24493,15 @@
    "last_seen": "2026-11-06"
   },
   "https://news.iheart.com/promotions/win-a-2027-ski-doo-summit-1931388": {
-   "title": "Win a NEW Ski-Doo in the Ski-Doo Summit Edge Sweepstakes!!",
-   "source_url": "https://thefreebieguy.com/sweepstakes/win-a-new-ski-doo-in-the-ski-doo-summit-edge-sweepstakes/",
+   "title": "Win a 2027 Ski-Doo Summit Edge Snowmobile Worth $13,730!",
+   "source_url": "https://thefreebieguy.com/sweepstakes/win-a-2027-ski-doo-summit-edge-snowmobile-worth-13730/",
    "entry_url": "https://news.iheart.com/promotions/win-a-2027-ski-doo-summit-1931388/",
-   "rules_url": "https://campaign.aptivada.com/terms/1931388",
+   "rules_url": "https://news.iheart.com/rules/",
    "ends_guess": "2026-12-31",
    "ends_text": "ENDING – \nDecember 31, 2026",
    "ends_how": "explicit",
    "frequency_guess": "once",
-   "min_age_guess": 18,
+   "min_age_guess": 21,
    "value_guess": 13730,
    "category_guess": "cash",
    "flags": {
@@ -24464,7 +24516,7 @@
    "key": "https://news.iheart.com/promotions/win-a-2027-ski-doo-summit-1931388",
    "source": "thefreebieguy",
    "first_seen": "2026-11-06",
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-25"
   },
   "https://stagheaddesigns.com/pages/giveaway": {
    "title": "Custom Engagement Ring Giveaway",
