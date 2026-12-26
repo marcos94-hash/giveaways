@@ -1,84 +1,120 @@
 {
- "run_at": "2026-12-25T21:17:01+00:00",
+ "run_at": "2026-12-26T11:17:02+00:00",
  "sources": {
   "freestufftimes": {
    "listing_pages": 4,
-   "detail_links": 41,
+   "detail_links": 40,
+   "parsed": 30,
+   "skipped_seen": 10,
+   "kept": 30,
+   "dropped": {},
+   "errors": [],
+   "samples": [
+    {
+     "title": "Tasty Rewards Sweepstakes",
+     "entry_url": "https://www.tastyrewards.com/en-us/?signup=true&unique_code=P3A3KT6MCY",
+     "rules_url": null,
+     "ends_guess": "2026-12-26",
+     "ends_text": "Last day to enter: Sat, Dec 26",
+     "frequency_guess": "daily",
+     "min_age_guess": null,
+     "snippet": "Skip to the contests\n Free Stuff\nBirthday Freebies\nFree Kindle Books\nClass Action Settlements\nKids Eat Free\n Contests\nOne Entry\nDaily\nInstant Win Games\nWeekly\nOther\nUnlimited\nMonthly\n10 entries\nMy Saved Posts\n Hot Deals\n Money\nHigh Interest Savings\nBank Account Bonuses\nCredit Card Bonuses\n What I Got\n About\nAbout Free Stuff Times\nContact\nSocial\nFacebook\nInstagram\nTelegram\nPinterest\nFacebook Contests\nFree Stuff RSS Feed\nApps\niPhone\niPad\nAndroid\nEmail\nSubscribe to the Free Stuff Newsletter\n Search for:\n Dark mode\n Menu\n Search for:\nFree Stuff\nBirthday Freebies\nFree Kindle Books\nClass Action Settlements\nKids Eat Free\nMoney\nHigh Interest Savings\nBank Account Bonuses\nCredit Card Bonuses\nContests\n"
+    },
+    {
+     "title": "HiFiGo × HiFiZoo Christmas & New Year Giveaway",
+     "entry_url": "https://gleam.io/C86OW/-hifigo-x-hifizoo-christmas-new-year-giveaway-",
+     "rules_url": null,
+     "ends_guess": "2027-01-04",
+     "ends_text": "Last day to enter: Mon, Jan 4, 2027",
+     "frequency_guess": "once",
+     "min_age_guess": null,
+     "snippet": "Skip to the contests\n Free Stuff\nBirthday Freebies\nFree Kindle Books\nClass Action Settlements\nKids Eat Free\n Contests\nOne Entry\nDaily\nInstant Win Games\nWeekly\nOther\nUnlimited\nMonthly\n10 entries\nMy Saved Posts\n Hot Deals\n Money\nHigh Interest Savings\nBank Account Bonuses\nCredit Card Bonuses\n What I Got\n About\nAbout Free Stuff Times\nContact\nSocial\nFacebook\nInstagram\nTelegram\nPinterest\nFacebook Contests\nFree Stuff RSS Feed\nApps\niPhone\niPad\nAndroid\nEmail\nSubscribe to the Free Stuff Newsletter\n Search for:\n Dark mode\n Menu\n Search for:\nFree Stuff\nBirthday Freebies\nFree Kindle Books\nClass Action Settlements\nKids Eat Free\nMoney\nHigh Interest Savings\nBank Account Bonuses\nCredit Card Bonuses\nContests\n"
+    }
+   ]
+  },
+  "thefreebieguy": {
+   "listing_pages": 2,
+   "detail_links": 241,
    "parsed": 0,
-   "skipped_seen": 41,
+   "skipped_seen": 241,
    "kept": 0,
    "dropped": {},
    "errors": [],
    "samples": []
   },
-  "thefreebieguy": {
-   "listing_pages": 2,
-   "detail_links": 245,
-   "parsed": 6,
-   "skipped_seen": 239,
-   "kept": 6,
-   "dropped": {},
-   "errors": [],
-   "samples": [
-    {
-     "title": "20K+ Prizes! Win a Record Player or More in the Heineken Holiday IWG!",
-     "entry_url": "https://www.heineken.com/us/en/promos/holiday",
-     "rules_url": null,
-     "ends_guess": "2026-12-31",
-     "ends_text": "ENDING – \nDecember 31, 2026",
-     "frequency_guess": "daily",
-     "min_age_guess": 21,
-     "snippet": "Home\nContact Us\nJoin Our Facebook Group\nJoin Our Telegram Group\nTFG Instagram\nEmail Newsletter\nSubmit a Deal\nTips\nMake Money from Home\nClass Action Settlements\nBest Cash Back Apps\nGrocery Surplus Stores Near Me (HUGE LIST)\nStudent Discounts\nWalmart Shopping Tips & Tricks\nWhere To Sell Used Stuff\nDeals\nAll Category Deals\nAll Store Deals\nBlack Friday & Cyber Monday Deals\nAdidas Deals\nAmazon Deals\nAmazon Deals\nAmazon Prime Membership Benefits + Free 30-Day Trial\nFree Amazon Prime Student 6-Month Trial\nAmazon Baby Registry\nAmazon Wedding Registry\nAmazon Pet Deals\nAmazon Snack Deals\nBaby Deals\nBack To School Deals\nBeauty & Personal Care Deals\nBest Buy Deals\nClearance Shopping\nCoach Deals\nCrocs De"
-    },
-    {
-     "title": "Win $200 Gift Cards or Over 525 Instant Prizes from Dos Equis!",
-     "entry_url": "https://www.dosequis.com/en-us/xx-sweepstakes/gofordos2026/",
-     "rules_url": null,
-     "ends_guess": "2026-12-31",
-     "ends_text": "ENDING – \nDecember 31, 2026",
-     "frequency_guess": "daily",
-     "min_age_guess": 21,
-     "snippet": "Home\nContact Us\nJoin Our Facebook Group\nJoin Our Telegram Group\nTFG Instagram\nEmail Newsletter\nSubmit a Deal\nTips\nMake Money from Home\nClass Action Settlements\nBest Cash Back Apps\nGrocery Surplus Stores Near Me (HUGE LIST)\nStudent Discounts\nWalmart Shopping Tips & Tricks\nWhere To Sell Used Stuff\nDeals\nAll Category Deals\nAll Store Deals\nBlack Friday & Cyber Monday Deals\nAdidas Deals\nAmazon Deals\nAmazon Deals\nAmazon Prime Membership Benefits + Free 30-Day Trial\nFree Amazon Prime Student 6-Month Trial\nAmazon Baby Registry\nAmazon Wedding Registry\nAmazon Pet Deals\nAmazon Snack Deals\nBaby Deals\nBack To School Deals\nBeauty & Personal Care Deals\nBest Buy Deals\nClearance Shopping\nCoach Deals\nCrocs De"
-    }
-   ]
-  },
   "winprizesonline": {
    "listing_pages": 2,
-   "detail_links": 21,
-   "parsed": 4,
-   "skipped_seen": 17,
-   "kept": 3,
+   "detail_links": 20,
+   "parsed": 9,
+   "skipped_seen": 11,
+   "kept": 4,
    "dropped": {},
    "errors": [],
    "samples": [
     {
-     "title": "Melissa and Doug December Sweepstakes",
-     "entry_url": "https://melissaanddoug.attn.tv",
+     "title": "Home Holiday Makeover Sweepstakes",
+     "entry_url": null,
      "rules_url": null,
-     "ends_guess": "2026-12-30",
-     "ends_text": "Expires\n 12-30-2026",
+     "ends_guess": "2026-12-31",
+     "ends_text": "Expires\n 12-31-2026",
      "frequency_guess": "daily",
-     "min_age_guess": 18,
-     "snippet": "﻿\nSkip to content\n Community\n |\n Tips & Blog\n |\n Power Sweeper\n WinPrizesOnline\n All Sweepstakes\n Ending Soon\n New Entries\n Most Popular\n Instant Win\n Winners Circle\n Tips & Blog\n Community\n ★ Power Sweeper\n Log In\n Join Free →\n Power Sweeper — your personal sweepstakes manager. Track entries, set reminders and win more. \n Upgrade Now → \n ✕\nJoin WinPrizesOnline — Enter More Sweepstakes\n ×\nSign up free and enjoy:\nEntry Tracking\n — know exactly when you can enter again\nDaily Newsletter\n with the latest sweepstakes & picks\nSave Favorites\n to your personal list\nJoin the \nWPO community\n — comment, rate & more\n Already a member? Log In\n Register Free →\n No thanks\n Home\n ›\n Sweepstakes\n ›\n Melissa "
+     "min_age_guess": 21,
+     "snippet": "﻿\nSkip to content\n Community\n |\n Tips & Blog\n |\n Power Sweeper\n WinPrizesOnline\n All Sweepstakes\n Ending Soon\n New Entries\n Most Popular\n Instant Win\n Winners Circle\n Tips & Blog\n Community\n ★ Power Sweeper\n Log In\n Join Free →\n Power Sweeper — your personal sweepstakes manager. Track entries, set reminders and win more. \n Upgrade Now → \n ✕\nJoin WinPrizesOnline — Enter More Sweepstakes\n ×\nSign up free and enjoy:\nEntry Tracking\n — know exactly when you can enter again\nDaily Newsletter\n with the latest sweepstakes & picks\nSave Favorites\n to your personal list\nJoin the \nWPO community\n — comment, rate & more\n Already a member? Log In\n Register Free →\n No thanks\n Home\n ›\n Sweepstakes\n ›\n Home Hol"
     },
     {
-     "title": "RuflessCat PS5 Holiday Giveaway",
-     "entry_url": "https://gleam.io/vBYpY/ruflesscat-ps5-holiday-giveaway-",
+     "title": "A Very Bookish Christmas Giveaway",
+     "entry_url": "https://www.bookthrone.com/a-very-bookish-christmas-giveaway",
      "rules_url": null,
-     "ends_guess": "2027-01-31",
-     "ends_text": "Expires\n 01-31-2027",
+     "ends_guess": "2027-01-01",
+     "ends_text": "Expires\n 01-01-2027",
      "frequency_guess": "daily",
      "min_age_guess": 18,
-     "snippet": "﻿\nSkip to content\n Community\n |\n Tips & Blog\n |\n Power Sweeper\n WinPrizesOnline\n All Sweepstakes\n Ending Soon\n New Entries\n Most Popular\n Instant Win\n Winners Circle\n Tips & Blog\n Community\n ★ Power Sweeper\n Log In\n Join Free →\n Power Sweeper — your personal sweepstakes manager. Track entries, set reminders and win more. \n Upgrade Now → \n ✕\nJoin WinPrizesOnline — Enter More Sweepstakes\n ×\nSign up free and enjoy:\nEntry Tracking\n — know exactly when you can enter again\nDaily Newsletter\n with the latest sweepstakes & picks\nSave Favorites\n to your personal list\nJoin the \nWPO community\n — comment, rate & more\n Already a member? Log In\n Register Free →\n No thanks\n Home\n ›\n Sweepstakes\n ›\n RuflessC"
+     "snippet": "﻿\nSkip to content\n Community\n |\n Tips & Blog\n |\n Power Sweeper\n WinPrizesOnline\n All Sweepstakes\n Ending Soon\n New Entries\n Most Popular\n Instant Win\n Winners Circle\n Tips & Blog\n Community\n ★ Power Sweeper\n Log In\n Join Free →\n Power Sweeper — your personal sweepstakes manager. Track entries, set reminders and win more. \n Upgrade Now → \n ✕\nJoin WinPrizesOnline — Enter More Sweepstakes\n ×\nSign up free and enjoy:\nEntry Tracking\n — know exactly when you can enter again\nDaily Newsletter\n with the latest sweepstakes & picks\nSave Favorites\n to your personal list\nJoin the \nWPO community\n — comment, rate & more\n Already a member? Log In\n Register Free →\n No thanks\n Home\n ›\n Sweepstakes\n ›\n A Very B"
     }
    ],
    "retry_later": {
-    "no entry link found": 1
+    "no entry link found": 5
    },
    "no_entry_samples": [
     {
-     "source_url": "https://www.winprizesonline.com/Bake-From-Scratch-Giveaway/",
-     "title": "Bake From Scratch Giveaway",
+     "source_url": "https://www.winprizesonline.com/Home-Holiday-Makeover-Sweepstakes/",
+     "title": "Home Holiday Makeover Sweepstakes",
+     "entry_link_hints": [
+      {
+       "href": "https://cutwaterspirits.com",
+       "text": "Cutwater Spirits",
+       "onsite": false
+      },
+      {
+       "href": "https://cutwaterspirits.com",
+       "text": "cutwaterspirits.com",
+       "onsite": false
+      },
+      {
+       "href": "https://www.winprizesonline.com/profile.php?u=39993",
+       "text": "@sweepsscou...",
+       "onsite": true
+      },
+      {
+       "href": "https://www.winprizesonline.com/profile.php?u=39991",
+       "text": "@rdavis23",
+       "onsite": true
+      },
+      {
+       "href": "https://www.winprizesonline.com/daily/sweepstakes/",
+       "text": "Daily Entry",
+       "onsite": true
+      },
+      {
+       "href": "https://www.winprizesonline.com/weekly/sweepstakes/",
+       "text": "Weekly Entry",
+       "onsite": true
+      }
+     ]
+    },
+    {
+     "source_url": "https://www.winprizesonline.com/Timex-Holiday-Giveaway/",
+     "title": "Timex Holiday Giveaway",
      "entry_link_hints": [
       {
        "href": "https://www.winprizesonline.com/daily/sweepstakes/",
@@ -95,6 +131,6 @@
    ]
   }
  },
- "total_candidates": 1077,
- "details_budget_left": 140
+ "total_candidates": 1060,
+ "details_budget_left": 111
 }
