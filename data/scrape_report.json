@@ -1,31 +1,31 @@
 {
- "run_at": "2026-12-29T11:17:01+00:00",
+ "run_at": "2026-12-29T21:17:01+00:00",
  "sources": {
   "freestufftimes": {
    "listing_pages": 4,
    "detail_links": 41,
-   "parsed": 8,
-   "skipped_seen": 33,
-   "kept": 8,
+   "parsed": 10,
+   "skipped_seen": 31,
+   "kept": 10,
    "dropped": {},
    "errors": [],
    "samples": [
     {
-     "title": "Hallmark Channel Countdown to Christmas Movie Game Sweepstakes",
-     "entry_url": "https://christmasmoviegame.hallmarkchannel.com/",
+     "title": "Wise Big Game Sweepstakes",
+     "entry_url": "https://wisegameday.com/",
      "rules_url": null,
-     "ends_guess": null,
-     "ends_text": null,
-     "frequency_guess": "daily",
+     "ends_guess": "2027-02-14",
+     "ends_text": "Last day to enter: Sun, Feb 14, 2027",
+     "frequency_guess": "once",
      "min_age_guess": null,
      "snippet": "Skip to the contests\n Free Stuff\nBirthday Freebies\nFree Kindle Books\nClass Action Settlements\nKids Eat Free\n Contests\nOne Entry\nDaily\nInstant Win Games\nWeekly\nOther\nUnlimited\nMonthly\n10 entries\nMy Saved Posts\n Hot Deals\n Money\nHigh Interest Savings\nBank Account Bonuses\nCredit Card Bonuses\n What I Got\n About\nAbout Free Stuff Times\nContact\nSocial\nFacebook\nInstagram\nTelegram\nPinterest\nFacebook Contests\nFree Stuff RSS Feed\nApps\niPhone\niPad\nAndroid\nEmail\nSubscribe to the Free Stuff Newsletter\n Search for:\n Dark mode\n Menu\n Search for:\nFree Stuff\nBirthday Freebies\nFree Kindle Books\nClass Action Settlements\nKids Eat Free\nMoney\nHigh Interest Savings\nBank Account Bonuses\nCredit Card Bonuses\nContests\n"
     },
     {
-     "title": "Coinweek Prime Vault Box Giveaway",
-     "entry_url": "https://contests.coinweek.com/giveaway/coin-giveaway-673/",
+     "title": "PetAlli Go-Go Giveaway",
+     "entry_url": "https://petalli.app/wins/the-adventure-dog?r=MRDYXG6D",
      "rules_url": null,
-     "ends_guess": "2027-01-02",
-     "ends_text": "Last day to enter: Sat, Jan 2, 2027",
+     "ends_guess": "2026-12-31",
+     "ends_text": "Last day to enter: Thu, Dec 31",
      "frequency_guess": "once",
      "min_age_guess": null,
      "snippet": "Skip to the contests\n Free Stuff\nBirthday Freebies\nFree Kindle Books\nClass Action Settlements\nKids Eat Free\n Contests\nOne Entry\nDaily\nInstant Win Games\nWeekly\nOther\nUnlimited\nMonthly\n10 entries\nMy Saved Posts\n Hot Deals\n Money\nHigh Interest Savings\nBank Account Bonuses\nCredit Card Bonuses\n What I Got\n About\nAbout Free Stuff Times\nContact\nSocial\nFacebook\nInstagram\nTelegram\nPinterest\nFacebook Contests\nFree Stuff RSS Feed\nApps\niPhone\niPad\nAndroid\nEmail\nSubscribe to the Free Stuff Newsletter\n Search for:\n Dark mode\n Menu\n Search for:\nFree Stuff\nBirthday Freebies\nFree Kindle Books\nClass Action Settlements\nKids Eat Free\nMoney\nHigh Interest Savings\nBank Account Bonuses\nCredit Card Bonuses\nContests\n"
@@ -34,31 +34,31 @@
   },
   "thefreebieguy": {
    "listing_pages": 2,
-   "detail_links": 246,
-   "parsed": 7,
-   "skipped_seen": 239,
-   "kept": 6,
+   "detail_links": 256,
+   "parsed": 13,
+   "skipped_seen": 243,
+   "kept": 12,
    "dropped": {
     "ended": 1
    },
    "errors": [],
    "samples": [
     {
-     "title": "Win a Greenland & Labrador Expedition Cruise for 2!",
-     "entry_url": "https://www.adventurecanada.com/registration/contest-enter-to-win-an-expedition-to-greenland-and-labrador",
+     "title": "Win a $500 Giftogram Gift Card from Snap Finance!",
+     "entry_url": "https://snapfinance.com/sweepstakes",
      "rules_url": null,
-     "ends_guess": "2026-05-31",
-     "ends_text": "ENDING – \nMay 31, 2026",
+     "ends_guess": "2026-12-31",
+     "ends_text": "ENDING – \nDecember 31, 2026",
      "frequency_guess": "once",
      "min_age_guess": 18,
      "snippet": "Home\nContact Us\nJoin Our Facebook Group\nJoin Our Telegram Group\nTFG Instagram\nEmail Newsletter\nSubmit a Deal\nTips\nMake Money from Home\nClass Action Settlements\nBest Cash Back Apps\nGrocery Surplus Stores Near Me (HUGE LIST)\nStudent Discounts\nWalmart Shopping Tips & Tricks\nWhere To Sell Used Stuff\nDeals\nAll Category Deals\nAll Store Deals\nBlack Friday & Cyber Monday Deals\nAdidas Deals\nAmazon Deals\nAmazon Deals\nAmazon Prime Membership Benefits + Free 30-Day Trial\nFree Amazon Prime Student 6-Month Trial\nAmazon Baby Registry\nAmazon Wedding Registry\nAmazon Pet Deals\nAmazon Snack Deals\nBaby Deals\nBack To School Deals\nBeauty & Personal Care Deals\nBest Buy Deals\nClearance Shopping\nCoach Deals\nCrocs De"
     },
     {
-     "title": "Win $5,000 in College Tuition from Valpak & Southern New Hampshire University!",
-     "entry_url": "https://degrees.snhu.edu/lp/giveaway",
-     "rules_url": "https://degrees.snhu.edu/lp/giveaway/terms-and-conditions",
-     "ends_guess": "2027-04-30",
-     "ends_text": "ENDING – \nApril 30, 2027",
+     "title": "Win Free Cutco Cutlery in the Cutco Monthly Giveaway!",
+     "entry_url": "https://www.cutco.com/promotions/contests",
+     "rules_url": null,
+     "ends_guess": "2026-12-25",
+     "ends_text": "ENDING – \nDecember 25, 2026",
      "frequency_guess": "once",
      "min_age_guess": 18,
      "snippet": "Home\nContact Us\nJoin Our Facebook Group\nJoin Our Telegram Group\nTFG Instagram\nEmail Newsletter\nSubmit a Deal\nTips\nMake Money from Home\nClass Action Settlements\nBest Cash Back Apps\nGrocery Surplus Stores Near Me (HUGE LIST)\nStudent Discounts\nWalmart Shopping Tips & Tricks\nWhere To Sell Used Stuff\nDeals\nAll Category Deals\nAll Store Deals\nBlack Friday & Cyber Monday Deals\nAdidas Deals\nAmazon Deals\nAmazon Deals\nAmazon Prime Membership Benefits + Free 30-Day Trial\nFree Amazon Prime Student 6-Month Trial\nAmazon Baby Registry\nAmazon Wedding Registry\nAmazon Pet Deals\nAmazon Snack Deals\nBaby Deals\nBack To School Deals\nBeauty & Personal Care Deals\nBest Buy Deals\nClearance Shopping\nCoach Deals\nCrocs De"
@@ -68,40 +68,40 @@
   "winprizesonline": {
    "listing_pages": 2,
    "detail_links": 21,
-   "parsed": 10,
-   "skipped_seen": 11,
+   "parsed": 8,
+   "skipped_seen": 13,
    "kept": 4,
    "dropped": {},
    "errors": [],
    "samples": [
     {
-     "title": "Mingua Jerky Giveaway Day 4",
+     "title": "Doc Chair Giveaway",
      "entry_url": null,
      "rules_url": null,
-     "ends_guess": "2026-12-29",
-     "ends_text": "Expires\n 12-29-2026",
+     "ends_guess": "2027-01-04",
+     "ends_text": "Expires\n 01-04-2027",
      "frequency_guess": "daily",
      "min_age_guess": 18,
-     "snippet": "﻿\nSkip to content\n Community\n |\n Tips & Blog\n |\n Power Sweeper\n WinPrizesOnline\n All Sweepstakes\n Ending Soon\n New Entries\n Most Popular\n Instant Win\n Winners Circle\n Tips & Blog\n Community\n ★ Power Sweeper\n Log In\n Join Free →\n Power Sweeper — your personal sweepstakes manager. Track entries, set reminders and win more. \n Upgrade Now → \n ✕\nJoin WinPrizesOnline — Enter More Sweepstakes\n ×\nSign up free and enjoy:\nEntry Tracking\n — know exactly when you can enter again\nDaily Newsletter\n with the latest sweepstakes & picks\nSave Favorites\n to your personal list\nJoin the \nWPO community\n — comment, rate & more\n Already a member? Log In\n Register Free →\n No thanks\n Home\n ›\n Sweepstakes\n ›\n Mingua J"
+     "snippet": "﻿\nSkip to content\n Community\n |\n Tips & Blog\n |\n Power Sweeper\n WinPrizesOnline\n All Sweepstakes\n Ending Soon\n New Entries\n Most Popular\n Instant Win\n Winners Circle\n Tips & Blog\n Community\n ★ Power Sweeper\n Log In\n Join Free →\n Power Sweeper — your personal sweepstakes manager. Track entries, set reminders and win more. \n Upgrade Now → \n ✕\nJoin WinPrizesOnline — Enter More Sweepstakes\n ×\nSign up free and enjoy:\nEntry Tracking\n — know exactly when you can enter again\nDaily Newsletter\n with the latest sweepstakes & picks\nSave Favorites\n to your personal list\nJoin the \nWPO community\n — comment, rate & more\n Already a member? Log In\n Register Free →\n No thanks\n Home\n ›\n Sweepstakes\n ›\n Doc Chai"
     },
     {
-     "title": "Winter Full of Jerky Giveaway Day 5",
+     "title": "Danger Coffee x Linear Bars Giveaway",
      "entry_url": null,
      "rules_url": null,
-     "ends_guess": "2026-12-30",
-     "ends_text": "Expires\n 12-30-2026",
+     "ends_guess": "2027-01-04",
+     "ends_text": "Expires\n 01-04-2027",
      "frequency_guess": "daily",
      "min_age_guess": 18,
-     "snippet": "﻿\nSkip to content\n Community\n |\n Tips & Blog\n |\n Power Sweeper\n WinPrizesOnline\n All Sweepstakes\n Ending Soon\n New Entries\n Most Popular\n Instant Win\n Winners Circle\n Tips & Blog\n Community\n ★ Power Sweeper\n Log In\n Join Free →\n Power Sweeper — your personal sweepstakes manager. Track entries, set reminders and win more. \n Upgrade Now → \n ✕\nJoin WinPrizesOnline — Enter More Sweepstakes\n ×\nSign up free and enjoy:\nEntry Tracking\n — know exactly when you can enter again\nDaily Newsletter\n with the latest sweepstakes & picks\nSave Favorites\n to your personal list\nJoin the \nWPO community\n — comment, rate & more\n Already a member? Log In\n Register Free →\n No thanks\n Home\n ›\n Sweepstakes\n ›\n Winter F"
+     "snippet": "﻿\nSkip to content\n Community\n |\n Tips & Blog\n |\n Power Sweeper\n WinPrizesOnline\n All Sweepstakes\n Ending Soon\n New Entries\n Most Popular\n Instant Win\n Winners Circle\n Tips & Blog\n Community\n ★ Power Sweeper\n Log In\n Join Free →\n Power Sweeper — your personal sweepstakes manager. Track entries, set reminders and win more. \n Upgrade Now → \n ✕\nJoin WinPrizesOnline — Enter More Sweepstakes\n ×\nSign up free and enjoy:\nEntry Tracking\n — know exactly when you can enter again\nDaily Newsletter\n with the latest sweepstakes & picks\nSave Favorites\n to your personal list\nJoin the \nWPO community\n — comment, rate & more\n Already a member? Log In\n Register Free →\n No thanks\n Home\n ›\n Sweepstakes\n ›\n Danger C"
     }
    ],
    "retry_later": {
-    "no entry link found": 6
+    "no entry link found": 4
    },
    "no_entry_samples": [
     {
-     "source_url": "https://www.winprizesonline.com/Mingua-Jerky-Giveaway-Day-4/",
-     "title": "Mingua Jerky Giveaway Day 4",
+     "source_url": "https://www.winprizesonline.com/Doc-Chair-Giveaway/",
+     "title": "Doc Chair Giveaway",
      "entry_link_hints": [
       {
        "href": "https://www.winprizesonline.com/daily/sweepstakes/",
@@ -116,8 +116,8 @@
      ]
     },
     {
-     "source_url": "https://www.winprizesonline.com/Winter-Full-of-Jerky-Giveaway-Day-5/",
-     "title": "Winter Full of Jerky Giveaway Day 5",
+     "source_url": "https://www.winprizesonline.com/Danger-Coffee-x-Linear-Bars-Giveaway/",
+     "title": "Danger Coffee x Linear Bars Giveaway",
      "entry_link_hints": [
       {
        "href": "https://www.winprizesonline.com/daily/sweepstakes/",
@@ -134,6 +134,6 @@
    ]
   }
  },
- "total_candidates": 1043,
- "details_budget_left": 125
+ "total_candidates": 1060,
+ "details_budget_left": 119
 }
